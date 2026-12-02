@@ -1,5 +1,27 @@
 [
  {
+  "id": "119-sjres213",
+  "congress": 119,
+  "bill": "S.J.Res. 213",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+  "policy_area": "Immigration",
+  "failed_on": "2026-12-02",
+  "kind": "blocked",
+  "chamber": "Senate",
+  "later_became_law": null,
+  "support_color": {
+   "side": "D",
+   "share": 0.977,
+   "r_support": 1,
+   "d_support": 43,
+   "shade": 0.955,
+   "party_line": null
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
   "id": "119-hconres93",
   "congress": 119,
   "bill": "H.Con.Res. 93",
