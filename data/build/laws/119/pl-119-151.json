@@ -1,0 +1,140 @@
+{
+ "id": "pl-119-151",
+ "congress": 119,
+ "public_law": "119-151",
+ "bill": "HR 2400",
+ "title": "Pit River Land Transfer Act of 2026",
+ "enacted": "2026-12-02",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Native Americans",
+ "sponsor": "Rep. LaMalfa, Doug [R-CA-1]",
+ "official_summary": "<p><strong>Pit River Land Transfer Act of 2026</strong></p><p>This bill takes approximately 557 acres of specified federal land in Shasta County, California, into trust for the benefit of the Pit River Tribe.</p><p>The land, known as the Four Corners Property, is currently administered and managed by the Forest Service.&nbsp;Administrative jurisdiction over the land must be transferred to the Department of the Interior. Interior must then take the land into trust for the benefit of the Tribe. The land taken into trust shall be part of the Tribe's reservation.</p><p>The bill also prohibits gaming on the land taken into trust.</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400eas.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400eas.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400eas.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rfs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rfs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rfs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2400/BILLS-119hr2400ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "About 557 acres of Forest Service land in Shasta County, California, will be held in trust for the Pit River Tribe and added to its reservation.",
+  "what_it_does": "The law moves control of about 557 acres of federal land, called the Four Corners Property, from the Forest Service to the Department of the Interior. Interior must then take the land into trust for the Pit River Tribe, and the land becomes part of the Tribe's reservation. Gaming, such as casinos, is not allowed on this land.",
+  "who_it_affects": [
+   {
+    "group": "Members of the Pit River Tribe",
+    "how": "Their tribe gains about 557 acres held in federal trust as part of its reservation, but cannot use it for gaming."
+   },
+   {
+    "group": "The Forest Service",
+    "how": "It no longer manages the Four Corners Property and must hand control of it to the Department of the Interior."
+   },
+   {
+    "group": "The Department of the Interior",
+    "how": "It must take over the land and place it into trust for the Pit River Tribe."
+   },
+   {
+    "group": "People in Shasta County, California",
+    "how": "About 557 acres of nearby national forest land will no longer be managed by the Forest Service and will become part of the Tribe's reservation."
+   }
+  ],
+  "when_it_takes_effect": "The law was enacted on December 2, 2026; the summary does not give a deadline for the land transfer.",
+  "ceremonial": false,
+  "confidence": "high",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-04"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "New law shields tech vendors that store child sexual abuse evidence for police from lawsuits and charges, with security rules attached.",
+ "what_it_does": "The law protects companies that contract with federal, state, or local police to store and process child sexual abuse material (CSAM) used as evidence in online child exploitation cases. These companies cannot be sued or criminally charged in federal or state court for this work, unless they acted on purpose, carelessly, with malice or reckless disregard, or for reasons outside their contract. Before this law, only vendors working directly with the National Center for Missing & Exploited Children had this kind of protection. Vendors must follow cybersecurity rules and evidence storage rules to handle this material.",
+ "who_it_affects": [
+  {
+   "group": "Cloud storage and tech companies that contract with law enforcement",
+   "how": "They gain protection from lawsuits and criminal charges for storing this evidence, but must meet cybersecurity and evidence storage requirements."
+  },
+  {
+   "group": "Federal, state, and local law enforcement agencies",
+   "how": "They can hire outside digital storage vendors to hold and process this evidence in child exploitation investigations, with those vendors now protected from liability."
+  },
+  {
+   "group": "People who might sue or bring charges against these vendors",
+   "how": "They can only bring claims if the vendor acted intentionally, negligently, with malice or reckless disregard, or outside its contract duties."
+  }
+ ],
+ "when_it_takes_effect": "Enacted December 2, 2026; the summary does not give a separate start date.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "pl-119-153",
+ "congress": 119,
+ "public_law": "119-153",
+ "bill": "HR 7834",
+ "title": "Safe Cloud Storage Act",
+ "enacted": "2026-12-02",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Crime and Law Enforcement",
+ "sponsor": "Rep. Lee, Laurel M. [R-FL-15]",
+ "official_summary": "<p><strong>Safe Cloud Storage Act</strong></p><p>This bill limits the civil and criminal liability of vendors that contract with law enforcement agencies to provide digital storage services (e.g., cloud-based storage) for storing, maintaining, and processing child sexual abuse material (CSAM) in investigations of online child sexual exploitation.</p><p>Under current law, the National Center for Missing &amp; Exploited Children (NCMEC) receives reports of online child sexual exploitation via its CyberTipline, evaluates and prioritizes the reports, and refers the reports to law enforcement agencies to investigate. Currently, federal law limits the liability of vendors that contract directly with the NCMEC to store and transfer CSAM. However, federal law does not limit the liability of vendors that contract with law enforcement agencies to assist&nbsp;in investigations.</p><p>This bill establishes liability protections for vendors that contract with&nbsp;federal, state, and local law enforcement agencies to store, maintain, and process CSAM in investigations of online child sexual exploitation. Specifically, the bill prohibits a civil claim or criminal charge in federal or state court against such a vendor, so long as the vendor has not engaged in intentional misconduct or negligent conduct, acted with malice or reckless disregard, or acted for a purpose unrelated to its contractual duties.</p><p>The bill requires vendors to comply with cybersecurity requirements for&nbsp;CSAM that is stored, maintained, or processed. The bill also requires vendors to comply with storage requirements for CSAM that is retained as evidence.</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834rds.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834rds.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834rds.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr7834/BILLS-119hr7834ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/7834",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "New law shields tech vendors that store child sexual abuse evidence for police from lawsuits and charges, with security rules attached.",
+  "what_it_does": "The law protects companies that contract with federal, state, or local police to store and process child sexual abuse material (CSAM) used as evidence in online child exploitation cases. These companies cannot be sued or criminally charged in federal or state court for this work, unless they acted on purpose, carelessly, with malice or reckless disregard, or for reasons outside their contract. Before this law, only vendors working directly with the National Center for Missing & Exploited Children had this kind of protection. Vendors must follow cybersecurity rules and evidence storage rules to handle this material.",
+  "who_it_affects": [
+   {
+    "group": "Cloud storage and tech companies that contract with law enforcement",
+    "how": "They gain protection from lawsuits and criminal charges for storing this evidence, but must meet cybersecurity and evidence storage requirements."
+   },
+   {
+    "group": "Federal, state, and local law enforcement agencies",
+    "how": "They can hire outside digital storage vendors to hold and process this evidence in child exploitation investigations, with those vendors now protected from liability."
+   },
+   {
+    "group": "People who might sue or bring charges against these vendors",
+    "how": "They can only bring claims if the vendor acted intentionally, negligently, with malice or reckless disregard, or outside its contract duties."
+   }
+  ],
+  "when_it_takes_effect": "Enacted December 2, 2026; the summary does not give a separate start date.",
+  "ceremonial": false,
+  "confidence": "high",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-04"
+ }
+}
