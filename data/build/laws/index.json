@@ -1,5 +1,35 @@
 [
  {
+  "id": "pl-119-155",
+  "congress": 119,
+  "public_law": "119-155",
+  "bill": "HR 2347",
+  "title": "Bipartisan American Affordability and Jobs Act of 2026",
+  "enacted": "2026-12-03",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Environmental Protection",
+  "recorded_vote": true,
+  "party_color": {
+   "side": "R",
+   "share": 0.77,
+   "r_yeas": 47,
+   "d_yeas": 14,
+   "shade": 0.541,
+   "party_line": null,
+   "zero_yeas_by_chamber": {
+    "Senate": []
+   }
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
   "id": "pl-119-154",
   "congress": 119,
   "public_law": "119-154",

@@ -1,0 +1,985 @@
+{
+ "id": "pl-119-155",
+ "congress": 119,
+ "public_law": "119-155",
+ "bill": "HR 2347",
+ "title": "Bipartisan American Affordability and Jobs Act of 2026",
+ "enacted": "2026-12-03",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Environmental Protection",
+ "sponsor": "Rep. Smucker, Lloyd [R-PA-11]",
+ "official_summary": "<p><strong>Bipartisan American Affordability and Jobs Act of 2026</strong></p><p>This bill modifies federal permitting processes to expedite a wide range of projects. It also excludes from federal income tax certain damages from lawsuits relating to sexual acts.</p><p>The bill limits the scope of the National Environmental Policy Act, including by&nbsp;</p><ul><li>further limiting the&nbsp;types of federal actions that trigger environmental review, and</li><li>exempting additional types of projects from environmental review.</li></ul><p>The bill also limits permit obligations under&nbsp;the Clean Water Act, including by</p><ul><li>narrowing the scope of review for water quality certifications,</li><li>extending the term for permits issued under the National Pollutant Discharge Elimination System, and</li><li>limiting the time period for review of permits for discharges of dredged or fill materials.</li></ul><p>It also shortens timelines for certain requirements&nbsp;concerning threatened or endangered species to expedite permits.</p><p>Additionally, the bill addresses numerous aspects of energy infrastructure permitting, including by&nbsp;</p><ul><li>expanding the authority of the Federal Energy Regulatory Commission (FERC) to issue construction permits for certain interstate electricity transmission projects;&nbsp;</li><li>directing&nbsp;FERC to establish ratepayer protections related to certain large computational loads (e.g. data centers);&nbsp;</li><li>removing permit requirements for onshore oil and gas drilling on nonfederal land; and</li><li>accelerating renewable energy, geothermal, hydropower, nuclear, or offshore energy projects.</li></ul><p>It also limits the types of projects that trigger review&nbsp;under the National Historic Preservation Act.</p><p>Finally, the bill excludes from an individual's federal income tax certain damages received due to sexual acts or contact, regardless of whether there are medical records or observable injuries.&nbsp;</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eas.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eas.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eas.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347pcs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347pcs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347pcs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+ "votes": [
+  {
+   "chamber": "Senate",
+   "roll": 929,
+   "date": "2026-11-19",
+   "question": "On Passage of the Bill",
+   "result": "Bill Passed",
+   "yea": 62,
+   "nay": 33,
+   "by_party": {
+    "R": {
+     "yea": 47,
+     "not voting": 4,
+     "nay": 2
+    },
+    "D": {
+     "nay": 30,
+     "yea": 14,
+     "not voting": 1
+    },
+    "I": {
+     "nay": 1,
+     "yea": 1
+    }
+   },
+   "majority_party": "R",
+   "members": [
+    {
+     "icpsr": "14226",
+     "bioguide": "G000386",
+     "name": "GRASSLEY, Charles Ernest",
+     "party": "R",
+     "state": "IA",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "14435",
+     "bioguide": "M000133",
+     "name": "MARKEY, Edward John",
+     "party": "D",
+     "state": "MA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "14858",
+     "bioguide": "S000148",
+     "name": "SCHUMER, Charles Ellis (Chuck)",
+     "party": "D",
+     "state": "NY",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "14871",
+     "bioguide": "W000779",
+     "name": "WYDEN, Ronald Lee",
+     "party": "D",
+     "state": "OR",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "14921",
+     "bioguide": "M000355",
+     "name": "MCCONNELL, Addison Mitchell (Mitch)",
+     "party": "R",
+     "state": "KY",
+     "vote": "not voting"
+    },
+    {
+     "icpsr": "15021",
+     "bioguide": "D000563",
+     "name": "DURBIN, Richard Joseph",
+     "party": "D",
+     "state": "IL",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20101",
+     "bioguide": "B001236",
+     "name": "BOOZMAN, John",
+     "party": "R",
+     "state": "AR",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "20104",
+     "bioguide": "S001150",
+     "name": "SCHIFF, Adam",
+     "party": "D",
+     "state": "CA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20146",
+     "bioguide": "C001047",
+     "name": "CAPITO, Shelley Moore",
+     "party": "R",
+     "state": "WV",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "20330",
+     "bioguide": "V000128",
+     "name": "VAN HOLLEN, Christopher",
+     "party": "D",
+     "state": "MD",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20351",
+     "bioguide": "B001243",
+     "name": "BLACKBURN, Marsha",
+     "party": "R",
+     "state": "TN",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "20707",
+     "bioguide": "M001169",
+     "name": "MURPHY, Christopher",
+     "party": "D",
+     "state": "CT",
+     "vote": "not voting"
+    },
+    {
+     "icpsr": "20713",
+     "bioguide": "H001042",
+     "name": "HIRONO, Mazie",
+     "party": "D",
+     "state": "HI",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20735",
+     "bioguide": "G000555",
+     "name": "GILLIBRAND, Kirsten",
+     "party": "D",
+     "state": "NY",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20750",
+     "bioguide": "W000800",
+     "name": "WELCH, Peter",
+     "party": "D",
+     "state": "VT",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20919",
+     "bioguide": "C001075",
+     "name": "CASSIDY, Bill",
+     "party": "R",
+     "state": "LA",
+     "vote": "not voting"
+    },
+    {
+     "icpsr": "20923",
+     "bioguide": "P000595",
+     "name": "PETERS, Gary C.",
+     "party": "D",
+     "state": "MI",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "20930",
+     "bioguide": "H001046",
+     "name": "HEINRICH, Martin",
+     "party": "D",
+     "state": "NM",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "20932",
+     "bioguide": "L000570",
+     "name": "LUJÁN, Ben Ray",
+     "party": "D",
+     "state": "NM",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20953",
+     "bioguide": "L000571",
+     "name": "LUMMIS, Cynthia M.",
+     "party": "R",
+     "state": "WY",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21133",
+     "bioguide": "Y000064",
+     "name": "YOUNG, Todd",
+     "party": "R",
+     "state": "IN",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21166",
+     "bioguide": "L000575",
+     "name": "LANKFORD, James",
+     "party": "R",
+     "state": "OK",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21173",
+     "bioguide": "S001184",
+     "name": "SCOTT, Tim",
+     "party": "R",
+     "state": "SC",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21301",
+     "bioguide": "C001095",
+     "name": "COTTON, Thomas Bryant (Tom)",
+     "party": "R",
+     "state": "AR",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21325",
+     "bioguide": "D000622",
+     "name": "DUCKWORTH, Tammy",
+     "party": "D",
+     "state": "IL",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "21338",
+     "bioguide": "D000618",
+     "name": "DAINES, Steve",
+     "party": "R",
+     "state": "MT",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21350",
+     "bioguide": "C001096",
+     "name": "CRAMER, Kevin",
+     "party": "R",
+     "state": "ND",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21502",
+     "bioguide": "G000574",
+     "name": "GALLEGO, Ruben",
+     "party": "D",
+     "state": "AZ",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21702",
+     "bioguide": "B001299",
+     "name": "BANKS, James E.",
+     "party": "R",
+     "state": "IN",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21706",
+     "bioguide": "B001303",
+     "name": "BLUNT ROCHESTER, Lisa",
+     "party": "D",
+     "state": "DE",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "21708",
+     "bioguide": "B001305",
+     "name": "BUDD, Theodore Paul",
+     "party": "R",
+     "state": "NC",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21734",
+     "bioguide": "M001198",
+     "name": "MARSHALL, Roger Wayne",
+     "party": "R",
+     "state": "KS",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21743",
+     "bioguide": "R000608",
+     "name": "ROSEN, Jacklyn Sheryl",
+     "party": "D",
+     "state": "NV",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21755",
+     "bioguide": "C001114",
+     "name": "CURTIS, John R.",
+     "party": "R",
+     "state": "UT",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "21937",
+     "bioguide": "K000394",
+     "name": "KIM, Andy",
+     "party": "D",
+     "state": "NJ",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "21965",
+     "bioguide": "S001208",
+     "name": "SLOTKIN, Elissa",
+     "party": "D",
+     "state": "MI",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "29142",
+     "bioguide": "R000122",
+     "name": "REED, John F. (Jack)",
+     "party": "D",
+     "state": "RI",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "29147",
+     "bioguide": "S000033",
+     "name": "SANDERS, Bernard",
+     "party": "I",
+     "state": "VT",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "29345",
+     "bioguide": "C000880",
+     "name": "CRAPO, Michael Dean",
+     "party": "R",
+     "state": "ID",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "29534",
+     "bioguide": "W000437",
+     "name": "WICKER, Roger F.",
+     "party": "R",
+     "state": "MS",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "29722",
+     "bioguide": "M000934",
+     "name": "MORAN, Jerry",
+     "party": "R",
+     "state": "KS",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "29754",
+     "bioguide": "T000250",
+     "name": "THUNE, John",
+     "party": "R",
+     "state": "SD",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "29940",
+     "bioguide": "B001230",
+     "name": "BALDWIN, Tammy",
+     "party": "D",
+     "state": "WI",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "39310",
+     "bioguide": "C000127",
+     "name": "CANTWELL, Maria E.",
+     "party": "D",
+     "state": "WA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "40300",
+     "bioguide": "M001153",
+     "name": "MURKOWSKI, Lisa",
+     "party": "R",
+     "state": "AK",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "40305",
+     "bioguide": "C001056",
+     "name": "CORNYN, John",
+     "party": "R",
+     "state": "TX",
+     "vote": "not voting"
+    },
+    {
+     "icpsr": "40700",
+     "bioguide": "K000367",
+     "name": "KLOBUCHAR, Amy",
+     "party": "D",
+     "state": "MN",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "40704",
+     "bioguide": "W000802",
+     "name": "WHITEHOUSE, Sheldon",
+     "party": "D",
+     "state": "RI",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "40707",
+     "bioguide": "B001261",
+     "name": "BARRASSO, John A.",
+     "party": "R",
+     "state": "WY",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "40902",
+     "bioguide": "R000584",
+     "name": "RISCH, James",
+     "party": "R",
+     "state": "ID",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "40906",
+     "bioguide": "S001181",
+     "name": "SHAHEEN, Jeanne",
+     "party": "D",
+     "state": "NH",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "40908",
+     "bioguide": "M001176",
+     "name": "MERKLEY, Jeff",
+     "party": "D",
+     "state": "OR",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "40909",
+     "bioguide": "W000805",
+     "name": "WARNER, Mark R.",
+     "party": "D",
+     "state": "VA",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "40910",
+     "bioguide": "B001267",
+     "name": "BENNET, Michael F.",
+     "party": "D",
+     "state": "CO",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "40916",
+     "bioguide": "C001088",
+     "name": "COONS, Christopher A.",
+     "party": "D",
+     "state": "DE",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41101",
+     "bioguide": "B001277",
+     "name": "BLUMENTHAL, Richard",
+     "party": "D",
+     "state": "CT",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41104",
+     "bioguide": "P000603",
+     "name": "PAUL, Rand",
+     "party": "R",
+     "state": "KY",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41107",
+     "bioguide": "H001061",
+     "name": "HOEVEN, John",
+     "party": "R",
+     "state": "ND",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41110",
+     "bioguide": "L000577",
+     "name": "LEE, Mike",
+     "party": "R",
+     "state": "UT",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41111",
+     "bioguide": "J000293",
+     "name": "JOHNSON, Ron",
+     "party": "R",
+     "state": "WI",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41112",
+     "bioguide": "S001194",
+     "name": "SCHATZ, Brian Emanuel",
+     "party": "D",
+     "state": "HI",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41300",
+     "bioguide": "K000383",
+     "name": "KING, Angus Stanley, Jr.",
+     "party": "I",
+     "state": "ME",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41301",
+     "bioguide": "W000817",
+     "name": "WARREN, Elizabeth",
+     "party": "D",
+     "state": "MA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41302",
+     "bioguide": "F000463",
+     "name": "FISCHER, Debra (Deb)",
+     "party": "R",
+     "state": "NE",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41304",
+     "bioguide": "C001098",
+     "name": "CRUZ, Rafael Edward (Ted)",
+     "party": "R",
+     "state": "TX",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41305",
+     "bioguide": "K000384",
+     "name": "KAINE, Timothy Michael (Tim)",
+     "party": "D",
+     "state": "VA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41308",
+     "bioguide": "B001288",
+     "name": "BOOKER, Cory Anthony",
+     "party": "D",
+     "state": "NJ",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41500",
+     "bioguide": "S001198",
+     "name": "SULLIVAN, Daniel Scott",
+     "party": "R",
+     "state": "AK",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41502",
+     "bioguide": "E000295",
+     "name": "ERNST, Joni",
+     "party": "R",
+     "state": "IA",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41504",
+     "bioguide": "T000476",
+     "name": "TILLIS, Thomas Roland (Thom)",
+     "party": "R",
+     "state": "NC",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41505",
+     "bioguide": "R000605",
+     "name": "ROUNDS, Marion Michael (Mike)",
+     "party": "R",
+     "state": "SD",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41700",
+     "bioguide": "C001113",
+     "name": "CORTEZ MASTO, Catherine Marie",
+     "party": "D",
+     "state": "NV",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41702",
+     "bioguide": "H001076",
+     "name": "HASSAN, Margaret Wood (Maggie)",
+     "party": "D",
+     "state": "NH",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41703",
+     "bioguide": "K000393",
+     "name": "KENNEDY, John Neely",
+     "party": "R",
+     "state": "LA",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41706",
+     "bioguide": "S001203",
+     "name": "SMITH, Tina",
+     "party": "D",
+     "state": "MN",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41707",
+     "bioguide": "H001079",
+     "name": "HYDE-SMITH, Cindy",
+     "party": "R",
+     "state": "MS",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41901",
+     "bioguide": "H001089",
+     "name": "HAWLEY, Joshua David",
+     "party": "R",
+     "state": "MO",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "41903",
+     "bioguide": "S001217",
+     "name": "SCOTT, Richard Lynn (Rick)",
+     "party": "R",
+     "state": "FL",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "41905",
+     "bioguide": "K000377",
+     "name": "KELLY, Mark Edward",
+     "party": "D",
+     "state": "AZ",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "42100",
+     "bioguide": "H000601",
+     "name": "HAGERTY, William Francis (Bill)",
+     "party": "R",
+     "state": "TN",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42101",
+     "bioguide": "H000273",
+     "name": "HICKENLOOPER, John Wright",
+     "party": "D",
+     "state": "CO",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42102",
+     "bioguide": "T000278",
+     "name": "TUBERVILLE, Thomas Hawley (Tommy)",
+     "party": "R",
+     "state": "AL",
+     "vote": "not voting"
+    },
+    {
+     "icpsr": "42103",
+     "bioguide": "O000174",
+     "name": "OSSOFF, Thomas Jonathan (Jon)",
+     "party": "D",
+     "state": "GA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "42104",
+     "bioguide": "P000145",
+     "name": "PADILLA, Alejandro (Alex)",
+     "party": "D",
+     "state": "CA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "42105",
+     "bioguide": "W000790",
+     "name": "WARNOCK, Raphael Gamaliel",
+     "party": "D",
+     "state": "GA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "42300",
+     "bioguide": "B001319",
+     "name": "BRITT, Katie Elizabeth",
+     "party": "R",
+     "state": "AL",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42301",
+     "bioguide": "F000479",
+     "name": "FETTERMAN, John Karl",
+     "party": "D",
+     "state": "PA",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42302",
+     "bioguide": "R000618",
+     "name": "RICKETTS, John Peter (Pete)",
+     "party": "R",
+     "state": "NE",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42303",
+     "bioguide": "S001227",
+     "name": "SCHMITT, Eric Stephen",
+     "party": "R",
+     "state": "MO",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42500",
+     "bioguide": "A000382",
+     "name": "ALSOBROOKS, Angela Deneece",
+     "party": "D",
+     "state": "MD",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "42501",
+     "bioguide": "M001243",
+     "name": "MCCORMICK, David Harold",
+     "party": "R",
+     "state": "PA",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42502",
+     "bioguide": "M001242",
+     "name": "MORENO, Bernardo (Bernie)",
+     "party": "R",
+     "state": "OH",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42503",
+     "bioguide": "S001232",
+     "name": "SHEEHY, Timothy Patrick",
+     "party": "R",
+     "state": "MT",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42504",
+     "bioguide": "J000312",
+     "name": "JUSTICE, James Conley, II",
+     "party": "R",
+     "state": "WV",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42505",
+     "bioguide": "H001104",
+     "name": "HUSTED, Jon Allen",
+     "party": "R",
+     "state": "OH",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42506",
+     "bioguide": "M001244",
+     "name": "MOODY, Ashley Brooke",
+     "party": "R",
+     "state": "FL",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42507",
+     "bioguide": "A000383",
+     "name": "ARMSTRONG, Alan",
+     "party": "R",
+     "state": "OK",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "42508",
+     "bioguide": "G000608",
+     "name": "GRAHAM, Darline",
+     "party": "R",
+     "state": "SC",
+     "vote": "yea"
+    },
+    {
+     "icpsr": "49308",
+     "bioguide": "M001111",
+     "name": "MURRAY, Patty",
+     "party": "D",
+     "state": "WA",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "49703",
+     "bioguide": "C001035",
+     "name": "COLLINS, Susan Margaret",
+     "party": "R",
+     "state": "ME",
+     "vote": "yea"
+    }
+   ]
+  }
+ ],
+ "recorded_vote": true,
+ "party_color": {
+  "side": "R",
+  "share": 0.77,
+  "r_yeas": 47,
+  "d_yeas": 14,
+  "shade": 0.541,
+  "party_line": null,
+  "zero_yeas_by_chamber": {
+   "Senate": []
+  }
+ },
+ "control": {
+  "Senate": "R"
+ },
+ "summary": {
+  "headline": "New law speeds up federal permits for energy and building projects and makes certain sexual abuse lawsuit damages tax-free.",
+  "what_it_does": "The law narrows federal environmental, water, endangered species, and historic preservation reviews so many projects can get permits faster or skip review. It gives federal energy regulators more power to approve interstate power lines, asks them to protect electricity customers from costs tied to large users like data centers, and drops federal permit requirements for oil and gas drilling on non-federal land. It also speeds up renewable, geothermal, hydropower, nuclear, and offshore energy projects. Separately, it makes certain lawsuit damages for sexual acts or contact free from federal income tax, even without medical records or visible injuries.",
+  "who_it_affects": [
+   {
+    "group": "Energy, infrastructure, and construction companies",
+    "how": "They may face fewer federal reviews and shorter permit timelines for their projects."
+   },
+   {
+    "group": "Oil and gas companies drilling onshore on private or state land",
+    "how": "They no longer need certain federal permits to drill on land the federal government does not own."
+   },
+   {
+    "group": "Electric transmission line developers",
+    "how": "The Federal Energy Regulatory Commission gains more power to issue construction permits for certain interstate power lines."
+   },
+   {
+    "group": "Electricity customers",
+    "how": "Federal regulators must set protections related to costs from very large power users such as data centers."
+   },
+   {
+    "group": "Data center operators",
+    "how": "They may be subject to new federal rules on how their large power needs affect other customers' rates."
+   },
+   {
+    "group": "Businesses that discharge into waterways",
+    "how": "Their water pollution permits can last longer, and some water permit reviews must be finished faster or are narrower in scope."
+   },
+   {
+    "group": "People living near proposed projects",
+    "how": "Fewer projects will go through full federal environmental or historic preservation review."
+   },
+   {
+    "group": "Survivors of sexual abuse or assault who win lawsuit damages",
+    "how": "Certain damages they receive will not count as federal taxable income, even without medical records or visible injuries."
+   }
+  ],
+  "when_it_takes_effect": "Enacted December 3, 2026; the summary does not list specific effective dates for each part.",
+  "ceremonial": false,
+  "confidence": "medium",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-04"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "headline": "New law speeds up federal permits for energy and building projects and makes certain sexual abuse lawsuit damages tax-free.",
+ "what_it_does": "The law narrows federal environmental, water, endangered species, and historic preservation reviews so many projects can get permits faster or skip review. It gives federal energy regulators more power to approve interstate power lines, asks them to protect electricity customers from costs tied to large users like data centers, and drops federal permit requirements for oil and gas drilling on non-federal land. It also speeds up renewable, geothermal, hydropower, nuclear, and offshore energy projects. Separately, it makes certain lawsuit damages for sexual acts or contact free from federal income tax, even without medical records or visible injuries.",
+ "who_it_affects": [
+  {
+   "group": "Energy, infrastructure, and construction companies",
+   "how": "They may face fewer federal reviews and shorter permit timelines for their projects."
+  },
+  {
+   "group": "Oil and gas companies drilling onshore on private or state land",
+   "how": "They no longer need certain federal permits to drill on land the federal government does not own."
+  },
+  {
+   "group": "Electric transmission line developers",
+   "how": "The Federal Energy Regulatory Commission gains more power to issue construction permits for certain interstate power lines."
+  },
+  {
+   "group": "Electricity customers",
+   "how": "Federal regulators must set protections related to costs from very large power users such as data centers."
+  },
+  {
+   "group": "Data center operators",
+   "how": "They may be subject to new federal rules on how their large power needs affect other customers' rates."
+  },
+  {
+   "group": "Businesses that discharge into waterways",
+   "how": "Their water pollution permits can last longer, and some water permit reviews must be finished faster or are narrower in scope."
+  },
+  {
+   "group": "People living near proposed projects",
+   "how": "Fewer projects will go through full federal environmental or historic preservation review."
+  },
+  {
+   "group": "Survivors of sexual abuse or assault who win lawsuit damages",
+   "how": "Certain damages they receive will not count as federal taxable income, even without medical records or visible injuries."
+  }
+ ],
+ "when_it_takes_effect": "Enacted December 3, 2026; the summary does not list specific effective dates for each part.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04"
+}
