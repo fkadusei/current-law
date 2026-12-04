@@ -1,0 +1,20 @@
+{
+ "headline": "Failed Senate resolution would have canceled a federal wildlife rule that removed the definition of \"harm\" under the Endangered Species Act.",
+ "what_it_does": "This resolution would have used the Congressional Review Act to overturn a rule from the U.S. Fish and Wildlife Service and the National Oceanic and Atmospheric Administration. That rule removed the official regulatory definition of \"harm\" under the Endangered Species Act. If the resolution had passed and become law, the rule would have had no effect, and the agencies could not have issued a substantially similar rule without new approval from Congress. The Senate voted 36 to 51 against taking up the resolution.",
+ "who_it_affects": [
+  {
+   "group": "Federal wildlife agencies (Fish and Wildlife Service and NOAA)",
+   "how": "They would have been blocked from using their rule removing the definition of \"harm,\" and from issuing a substantially similar rule later."
+  },
+  {
+   "group": "Landowners, builders, and businesses whose projects touch endangered species or their surroundings",
+   "how": "The rules on what counts as illegally harming a protected species would have stayed as they were before the agencies' rule."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04"
+}

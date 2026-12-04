@@ -1,5 +1,27 @@
 [
  {
+  "id": "119-sjres204",
+  "congress": 119,
+  "bill": "S.J.Res. 204",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to \"Rescinding the Definition of 'Harm' Under the Endangered Species Act\".",
+  "policy_area": "Environmental Protection",
+  "failed_on": "2026-12-03",
+  "kind": "blocked",
+  "chamber": "Senate",
+  "later_became_law": null,
+  "support_color": {
+   "side": "D",
+   "share": 1.0,
+   "r_support": 0,
+   "d_support": 34,
+   "shade": 1.0,
+   "party_line": "D"
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
   "id": "119-sjres213",
   "congress": 119,
   "bill": "S.J.Res. 213",
