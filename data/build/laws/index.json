@@ -144,6 +144,24 @@
   "control": {}
  },
  {
+  "id": "pl-119-144",
+  "congress": 119,
+  "public_law": "119-144",
+  "bill": "HR 5284",
+  "title": "Claiming Age Clarity Act",
+  "enacted": "2026-11-20",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Social Welfare",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
   "id": "pl-119-146",
   "congress": 119,
   "public_law": "119-146",
@@ -175,24 +193,6 @@
   },
   "became_law": "signed",
   "policy_area": "Law",
-  "recorded_vote": false,
-  "party_color": null,
-  "control": {}
- },
- {
-  "id": "pl-119-144",
-  "congress": 119,
-  "public_law": "119-144",
-  "bill": "HR 5284",
-  "title": "Claiming Age Clarity Act",
-  "enacted": "2026-11-20",
-  "president": {
-   "id": "trump-2",
-   "name": "Donald Trump",
-   "party": "Republican"
-  },
-  "became_law": "signed",
-  "policy_area": "Social Welfare",
   "recorded_vote": false,
   "party_color": null,
   "control": {}
