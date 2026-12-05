@@ -29,13 +29,13 @@
    "nay": 52,
    "support": "yea",
    "by_party": {
-    "D": {
-     "yea": 43,
-     "not voting": 2
-    },
     "R": {
      "nay": 52,
      "yea": 1
+    },
+    "D": {
+     "yea": 43,
+     "not voting": 2
     },
     "I": {
      "yea": 2
@@ -188,6 +188,14 @@
      "vote": "yea"
     },
     {
+     "icpsr": "20932",
+     "bioguide": "L000570",
+     "name": "LUJÁN, Ben Ray",
+     "party": "D",
+     "state": "NM",
+     "vote": "yea"
+    },
+    {
      "icpsr": "20953",
      "bioguide": "L000571",
      "name": "LUMMIS, Cynthia M.",
@@ -305,6 +313,14 @@
      "name": "CURTIS, John R.",
      "party": "R",
      "state": "UT",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "21760",
+     "bioguide": "H001082",
+     "name": "HERN, Kevin",
+     "party": "R",
+     "state": "OK",
      "vote": "nay"
     },
     {
@@ -826,22 +842,6 @@
      "party": "R",
      "state": "ME",
      "vote": "yea"
-    },
-    {
-     "icpsr": "new-S409",
-     "bioguide": null,
-     "name": "LUJAN, Ben",
-     "party": "D",
-     "state": "NM",
-     "vote": "yea"
-    },
-    {
-     "icpsr": "new-S442",
-     "bioguide": null,
-     "name": "HERN, Kevin",
-     "party": "R",
-     "state": "OK",
-     "vote": "nay"
     }
    ]
   }

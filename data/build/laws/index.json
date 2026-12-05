@@ -16,16 +16,18 @@
   "recorded_vote": true,
   "party_color": {
    "side": "R",
-   "share": 0.77,
-   "r_yeas": 47,
-   "d_yeas": 14,
-   "shade": 0.541,
+   "share": 0.806,
+   "r_yeas": 249,
+   "d_yeas": 60,
+   "shade": 0.612,
    "party_line": null,
    "zero_yeas_by_chamber": {
+    "House": [],
     "Senate": []
    }
   },
   "control": {
+   "House": "R",
    "Senate": "R"
   }
  },
