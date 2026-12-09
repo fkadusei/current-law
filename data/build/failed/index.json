@@ -1,5 +1,27 @@
 [
  {
+  "id": "119-sjres221",
+  "congress": 119,
+  "bill": "S.J.Res. 221",
+  "title": "A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.",
+  "policy_area": "International Affairs",
+  "failed_on": "2026-12-08",
+  "kind": "blocked",
+  "chamber": "Senate",
+  "later_became_law": null,
+  "support_color": {
+   "side": "D",
+   "share": 0.936,
+   "r_support": 3,
+   "d_support": 44,
+   "shade": 0.872,
+   "party_line": null
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
   "id": "119-sjres204",
   "congress": 119,
   "bill": "S.J.Res. 204",

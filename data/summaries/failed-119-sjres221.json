@@ -1,0 +1,20 @@
+{
+ "headline": "Failed Senate resolution would have blocked a civilian nuclear cooperation agreement between the United States and Saudi Arabia.",
+ "what_it_does": "This resolution would have stated that Congress disapproves of a deal for the United States and Saudi Arabia to work together on civilian nuclear energy. Under Section 123 of the Atomic Energy Act of 1954, such deals are reviewed by Congress, which can pass a resolution to stop them. If passed and signed into law, this resolution would have kept the agreement from taking effect. The Senate voted 49 to 50 against taking it up, so it did not move forward.",
+ "who_it_affects": [
+  {
+   "group": "US nuclear energy companies",
+   "how": "They would have been blocked from selling nuclear materials, equipment, or technology to Saudi Arabia under this agreement."
+  },
+  {
+   "group": "The government of Saudi Arabia",
+   "how": "It would not have received US civilian nuclear cooperation under the terms of this agreement."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-09"
+}
