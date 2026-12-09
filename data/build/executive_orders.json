@@ -54678,5 +54678,32 @@
    "model": "claude-opus-5-5",
    "written": "2026-11-27"
   }
+ },
+ {
+  "id": "eo-14440",
+  "number": "14440",
+  "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+  "signed": "2026-12-04",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
+  "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25042.pdf",
+  "citation": "91 FR 80833",
+  "status_notes": null,
+  "abstract": null,
+  "summary": {
+   "headline": "Executive order renames one or more geographic features in California to honor actor John Wayne.",
+   "what_it_does": "This executive order renames certain geographic features in California in honor of film actor John Wayne. No summary was provided, so the specific features and any other details are not known from the title alone.",
+   "who_it_affects": [],
+   "when_it_takes_effect": null,
+   "ceremonial": true,
+   "confidence": "low",
+   "ai_generated": true,
+   "model": "claude-opus-5-5",
+   "written": "2026-12-09"
+  }
  }
 ]
