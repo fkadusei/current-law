@@ -1,5 +1,49 @@
 [
  {
+  "id": "119-hres1692",
+  "congress": 119,
+  "bill": "H.Res. 1692",
+  "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+  "policy_area": "Congress",
+  "failed_on": "2026-12-10",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.99,
+   "r_support": 202,
+   "d_support": 2,
+   "shade": 0.98,
+   "party_line": null
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "119-hres1691",
+  "congress": 119,
+  "bill": "H.Res. 1691",
+  "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+  "policy_area": "Congress",
+  "failed_on": "2026-12-10",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 1.0,
+   "r_support": 196,
+   "d_support": 0,
+   "shade": 1.0,
+   "party_line": "R"
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
   "id": "119-hres1690",
   "congress": 119,
   "bill": "H.Res. 1690",
