@@ -1,5 +1,49 @@
 [
  {
+  "id": "119-hres1690",
+  "congress": 119,
+  "bill": "H.Res. 1690",
+  "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors",
+  "policy_area": null,
+  "failed_on": "2026-12-09",
+  "kind": "set_aside",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "D",
+   "share": 1.0,
+   "r_support": 0,
+   "d_support": 149,
+   "shade": 1.0,
+   "party_line": "D"
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "119-hr11236",
+  "congress": 119,
+  "bill": "H.R. 11236",
+  "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+  "policy_area": "Government Operations and Politics",
+  "failed_on": "2026-12-09",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.643,
+   "r_support": 155,
+   "d_support": 86,
+   "shade": 0.286,
+   "party_line": null
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
   "id": "119-sconres40",
   "congress": 119,
   "bill": "S.Con.Res. 40",
@@ -13,6 +57,28 @@
    "side": "R",
    "share": 1.0,
    "r_support": 40,
+   "d_support": 0,
+   "shade": 1.0,
+   "party_line": "R"
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
+  "id": "119-hr2913",
+  "congress": 119,
+  "bill": "H.R. 2913",
+  "title": "Ukraine Support Act",
+  "policy_area": "International Affairs",
+  "failed_on": "2026-12-09",
+  "kind": "blocked",
+  "chamber": "Senate",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 1.0,
+   "r_support": 45,
    "d_support": 0,
    "shade": 1.0,
    "party_line": "R"

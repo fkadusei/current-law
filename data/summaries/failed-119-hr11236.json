@@ -1,0 +1,32 @@
+{
+ "headline": "Failed House bill would have barred members of Congress, federal judges, the President, and top officials from buying stocks and crypto.",
+ "what_it_does": "The bill would have banned members of Congress, Supreme Court justices and federal judges, the President, the Vice President, Cabinet members, other senior officials, and their spouses and dependent children from buying stocks, cryptocurrency, commodities, futures, and similar investments. It would also have banned them from making contracts that pay out based on whether a specific event happens. They could sell such investments only with a waiver for a qualifying life event and after posting a public notice 7 to 14 days before the sale. Widely held investment funds would have been exempt, and violators would have faced a fine of 10% of the investment's value plus loss of any profits.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress",
+   "how": "They would have been barred from buying covered investments and could not use campaign money or office allowances to pay fines."
+  },
+  {
+   "group": "Supreme Court justices and federal judges",
+   "how": "They would have been barred from buying stocks, crypto, and similar investments and would have needed a waiver and public notice to sell."
+  },
+  {
+   "group": "The President, Vice President, Cabinet members, and other senior federal officials",
+   "how": "They would have faced the same ban on buying covered investments and the same limits on selling."
+  },
+  {
+   "group": "Spouses and dependent children of these officials",
+   "how": "They would have been covered by the same trading ban and penalties."
+  },
+  {
+   "group": "Federal ethics offices",
+   "how": "They would have had to post notices of planned sales and information about fines online."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-10"
+}
