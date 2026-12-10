@@ -3,10 +3,14 @@
  "congress": 119,
  "bill": "H.Res. 1690",
  "bill_type": "HRES",
- "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors",
+ "title": "Impeaching Donald John Trump for high crimes and misdemeanors in the House of Representatives.",
  "policy_area": null,
- "sponsor": null,
- "latest_action": null,
+ "sponsor": "Rep. Green, Al [D-TX-9]",
+ "latest_action": {
+  "actionDate": "2026-12-09",
+  "actionTime": "17:35:37",
+  "text": "On motion to table Agreed to by the Yeas and Nays: 232 - 149, 44 Present (Roll no. 344)."
+ },
  "official_summary": null,
  "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1690",
  "failed_on": "2026-12-09",
