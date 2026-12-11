@@ -1,0 +1,32 @@
+{
+ "headline": "New law allows private Unified Boxing Organizations and adds health, pay, and drug-testing rules for professional boxing.",
+ "what_it_does": "The law lets private companies set up Unified Boxing Organizations (UBOs) that can organize matches for boxers under contract with them. UBOs must follow extra safety rules, such as drug testing before matches, extra physical exams for boxers 40 and older, two ambulances at every match, and training and rehab facilities for their boxers. The law also expands required health insurance coverage and minimum pay for all professional boxers. State boxing commissions must make sure drug tests happen for title matches and at random for other matches.",
+ "who_it_affects": [
+  {
+   "group": "Professional boxers",
+   "how": "They get expanded required health insurance coverage and minimum pay, and they face drug testing at title matches and random testing at other matches."
+  },
+  {
+   "group": "Boxers age 40 and older in UBO matches",
+   "how": "They must get extra physical exams."
+  },
+  {
+   "group": "Companies that form Unified Boxing Organizations",
+   "how": "They may organize matches with their contracted boxers but must run anti-doping programs, have two ambulances on site, provide training and rehab facilities, and work under state boxing commissions."
+  },
+  {
+   "group": "State boxing commissions",
+   "how": "They must set up procedures to make sure drug tests are given for title matches and at random for all other matches."
+  },
+  {
+   "group": "Existing boxing organizations such as the World Boxing Council",
+   "how": "They keep operating, now alongside the new UBOs."
+  }
+ ],
+ "when_it_takes_effect": null,
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-11"
+}

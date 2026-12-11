@@ -1,5 +1,23 @@
 [
  {
+  "id": "pl-119-162",
+  "congress": 119,
+  "public_law": "119-162",
+  "bill": "HR 4624",
+  "title": "Muhammad Ali American Boxing Revival Act of 2026",
+  "enacted": "2026-12-10",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Sports and Recreation",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
   "id": "pl-119-161",
   "congress": 119,
   "public_law": "119-161",

@@ -1,0 +1,132 @@
+{
+ "id": "pl-119-162",
+ "congress": 119,
+ "public_law": "119-162",
+ "bill": "HR 4624",
+ "title": "Muhammad Ali American Boxing Revival Act of 2026",
+ "enacted": "2026-12-10",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Sports and Recreation",
+ "sponsor": "Rep. Jack, Brian [R-GA-3]",
+ "official_summary": "<p><strong>Muhammad Ali American Boxing Revival Act of 2026</strong></p><p>This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing. (See <a href=\"https://www.congress.gov/crs-product/IF12982\">CRS Report IF12982</a>&nbsp;for an overview of the federal regulation of professional boxing in the United States.)</p><p>Under the bill, UBOs&nbsp;may organize matches involving boxers contracted with the UBO and must comply with other regulations with respect to such matches (e.g., conduct matches under the authority of a state boxing commission). UBOs also operate alongside existing professional boxing organizations (e.g., World Boxing Council (WBC)).</p><p>UBOs must meet certain additional requirements, for example</p><ul><li>the UBO must implement an anti-doping program that includes drug testing in advance of matches,</li><li>boxers age 40 or older must receive supplemental physical examinations,</li><li>each match must have at least two ambulances on site, and</li><li>boxers must have access to equipment and facilities that are operated by the UBO for training and rehabilitation.</li></ul><p>The bill also expands the required health insurance coverage and minimum pay for all professional boxers.</p><p>Further, the bill requires state boxing commissions to establish procedures to ensure that drug tests are administered for title matches and at random for all other matches.</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eas.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eas.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eas.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rfs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rfs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rfs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "New law allows private Unified Boxing Organizations and adds health, pay, and drug-testing rules for professional boxing.",
+  "what_it_does": "The law lets private companies set up Unified Boxing Organizations (UBOs) that can organize matches for boxers under contract with them. UBOs must follow extra safety rules, such as drug testing before matches, extra physical exams for boxers 40 and older, two ambulances at every match, and training and rehab facilities for their boxers. The law also expands required health insurance coverage and minimum pay for all professional boxers. State boxing commissions must make sure drug tests happen for title matches and at random for other matches.",
+  "who_it_affects": [
+   {
+    "group": "Professional boxers",
+    "how": "They get expanded required health insurance coverage and minimum pay, and they face drug testing at title matches and random testing at other matches."
+   },
+   {
+    "group": "Boxers age 40 and older in UBO matches",
+    "how": "They must get extra physical exams."
+   },
+   {
+    "group": "Companies that form Unified Boxing Organizations",
+    "how": "They may organize matches with their contracted boxers but must run anti-doping programs, have two ambulances on site, provide training and rehab facilities, and work under state boxing commissions."
+   },
+   {
+    "group": "State boxing commissions",
+    "how": "They must set up procedures to make sure drug tests are given for title matches and at random for all other matches."
+   },
+   {
+    "group": "Existing boxing organizations such as the World Boxing Council",
+    "how": "They keep operating, now alongside the new UBOs."
+   }
+  ],
+  "when_it_takes_effect": null,
+  "ceremonial": false,
+  "confidence": "medium",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-11"
+ }
+}
