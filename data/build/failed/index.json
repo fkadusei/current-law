@@ -44,6 +44,28 @@
   }
  },
  {
+  "id": "119-sres932",
+  "congress": 119,
+  "bill": "S.Res. 932",
+  "title": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+  "policy_area": "International Affairs",
+  "failed_on": "2026-12-10",
+  "kind": "blocked",
+  "chamber": "Senate",
+  "later_became_law": null,
+  "support_color": {
+   "side": "D",
+   "share": 0.977,
+   "r_support": 1,
+   "d_support": 43,
+   "shade": 0.955,
+   "party_line": null
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
   "id": "119-hres1690",
   "congress": 119,
   "bill": "H.Res. 1690",
