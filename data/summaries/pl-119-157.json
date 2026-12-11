@@ -1,0 +1,20 @@
+{
+ "headline": "New law lets taxpayers get a replacement for a lost or stolen paper tax refund check by direct deposit.",
+ "what_it_does": "The law requires the Treasury Department to set up a process so eligible taxpayers can choose to get their replacement refund by direct deposit. This applies when a federal tax refund was first sent as a paper check and that check was lost or stolen. Right now, people in this situation usually get another paper check.",
+ "who_it_affects": [
+  {
+   "group": "Taxpayers whose paper federal tax refund check was lost or stolen",
+   "how": "They will be able to choose to get their replacement refund deposited directly into a bank account instead of waiting for another paper check."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "It must create procedures that let eligible taxpayers request direct deposit for replacement refunds."
+  }
+ ],
+ "when_it_takes_effect": null,
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-11"
+}

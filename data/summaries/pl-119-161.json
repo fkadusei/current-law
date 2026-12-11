@@ -1,0 +1,24 @@
+{
+ "headline": "New law pauses federal tax deadlines for Americans held hostage or wrongfully detained abroad and refunds related penalties.",
+ "what_it_does": "The time a U.S. national spends held hostage or wrongfully detained abroad does not count toward many federal tax deadlines, such as filing returns, paying taxes, and claiming refunds. The IRS must cancel and refund extra taxes, interest, and penalties charged for missing deadlines during that time. The State and Justice Departments must give the IRS yearly lists of people who qualify. The IRS must also set up a program so people detained from 2021 until the law's enactment can claim refunds of such charges.",
+ "who_it_affects": [
+  {
+   "group": "U.S. nationals held hostage or wrongfully detained abroad",
+   "how": "Their federal tax deadlines are paused while they are held, and penalties and interest for missed deadlines must be canceled and refunded."
+  },
+  {
+   "group": "Spouses and dependents of detained or hostage Americans",
+   "how": "Spouses also get extended deadlines, and spouses or dependents can claim refunds of penalties for past detention periods."
+  },
+  {
+   "group": "IRS, State Department, and Justice Department",
+   "how": "State and Justice must send the IRS yearly lists of qualifying people, and the IRS must issue refunds and run a claims program for detentions since 2021."
+  }
+ ],
+ "when_it_takes_effect": "Enacted December 9, 2026; the refund program covers detention periods from 2021 up to that date.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-11"
+}

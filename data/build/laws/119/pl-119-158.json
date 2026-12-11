@@ -1,0 +1,108 @@
+{
+ "id": "pl-119-158",
+ "congress": 119,
+ "public_law": "119-158",
+ "bill": "HR 1190",
+ "title": "Expanding Access to Capital for Rural Job Creators Act",
+ "enacted": "2026-12-09",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Finance and Financial Sector",
+ "sponsor": "Rep. Downing, Troy [R-MT-2]",
+ "official_summary": "<p><strong>Expanding Access to Capital for Rural Job Creators Act</strong></p><p>This bill requires the Office of the Advocate for Small Business Capital Formation within the Securities and Exchange Commission to report on issues encountered by rural-area small businesses.</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190rfs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190rfs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190rfs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1190/BILLS-119hr1190ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1190",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "New law requires an SEC small business office to report on problems rural small businesses face in raising money.",
+  "what_it_does": "This law directs the Office of the Advocate for Small Business Capital Formation, part of the Securities and Exchange Commission (SEC), to include issues faced by small businesses in rural areas in its reports. The office studies how small businesses raise money from investors. The law adds a reporting duty and does not create new funding or rules for businesses.",
+  "who_it_affects": [
+   {
+    "group": "Small businesses in rural areas",
+    "how": "Their challenges in raising money from investors will be studied and described in SEC reports."
+   },
+   {
+    "group": "Securities and Exchange Commission staff",
+    "how": "The SEC's small business advocate office must take on the added task of reporting on rural small businesses."
+   }
+  ],
+  "when_it_takes_effect": "Enacted December 9, 2026; the summary does not give a specific start date or report deadline.",
+  "ceremonial": false,
+  "confidence": "medium",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-11"
+ }
+}

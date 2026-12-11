@@ -1,0 +1,116 @@
+{
+ "id": "pl-119-160",
+ "congress": 119,
+ "public_law": "119-160",
+ "bill": "HR 5235",
+ "title": "Skills-Based Federal Contracting Act of 2025",
+ "enacted": "2026-12-09",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Government Operations and Politics",
+ "sponsor": "Rep. Mace, Nancy [R-SC-1]",
+ "official_summary": "<p><strong>Skills-Based Federal Contracting Act</strong></p><p>This bill prohibits federal contract bid solicitations for contractor personnel from including minimum educational requirements unless the contracting officer justifies the requirements.&nbsp;The prohibition applies to educational requirements that may be met through education alone, education or experience, or a combination of education and experience.</p><p>The bill also requires the Office of Management and Budget to issue implementing guidance to federal agencies, including instructions for contracting officers that encourage using alternatives to education requirements.</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rfs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rfs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rfs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5235",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "New law limits college degree and other education requirements for workers on federal contracts unless officials justify them.",
+  "what_it_does": "Federal agencies can no longer list minimum education requirements for contractor workers in requests for bids unless the contracting officer gives a justification. This applies whether the requirement can be met by education alone, by education or experience, or by a mix of both. The Office of Management and Budget must issue guidance to agencies, including instructions that encourage contracting officers to use alternatives to education requirements.",
+  "who_it_affects": [
+   {
+    "group": "Companies that bid on federal contracts",
+    "how": "Their bid requests from agencies will generally not set minimum education levels for the staff they propose, unless the agency explains why."
+   },
+   {
+    "group": "Workers without college degrees seeking jobs with federal contractors",
+    "how": "They may face fewer degree requirements when contractors staff federal projects."
+   },
+   {
+    "group": "Federal contracting officers",
+    "how": "They must justify any minimum education requirement they include and follow new OMB guidance."
+   },
+   {
+    "group": "Office of Management and Budget",
+    "how": "It must write guidance telling agencies how to carry out the new rule."
+   }
+  ],
+  "when_it_takes_effect": "Enacted December 9, 2026; the summary does not give a separate start date or a deadline for OMB guidance.",
+  "ceremonial": false,
+  "confidence": "medium",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-11"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "New law requires federal safety rules for lithium-ion batteries used in e-bikes, e-scooters, and similar devices.",
+ "what_it_does": "The law tells the Consumer Product Safety Commission to issue a final safety rule for rechargeable lithium-ion batteries used in micromobility devices like electric bikes and electric scooters. The rule must require makers and distributors of these products to follow existing safety standards set jointly by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
+ "who_it_affects": [
+  {
+   "group": "Companies that make or distribute e-bikes, e-scooters, and their batteries",
+   "how": "They will have to meet the named safety standards for the lithium-ion batteries in these products."
+  },
+  {
+   "group": "People who buy or ride e-bikes and e-scooters",
+   "how": "The batteries in products they buy will be required to meet a federal safety rule."
+  },
+  {
+   "group": "Consumer Product Safety Commission",
+   "how": "The agency must write and issue a final safety rule for these batteries."
+  }
+ ],
+ "when_it_takes_effect": "Enacted December 9, 2026; the requirements apply once the Consumer Product Safety Commission issues its final rule. The summary does not give a deadline for the rule.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-11"
+}

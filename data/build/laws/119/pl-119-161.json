@@ -1,0 +1,112 @@
+{
+ "id": "pl-119-161",
+ "congress": 119,
+ "public_law": "119-161",
+ "bill": "HR 9496",
+ "title": "End Tax Penalties on American Hostages Act",
+ "enacted": "2026-12-09",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Taxation",
+ "sponsor": "Rep. Tenney, Claudia [R-NY-24]",
+ "official_summary": "<p><strong>End Tax Penalties on American Hostages Act</strong></p><p>This bill extends certain federal tax deadlines for U.S. nationals who are unlawfully or wrongfully detained abroad or held hostage abroad and their spouses. The bill also allows for an abatement and refund of additional taxes, interest, and penalties assessed to such individuals for failing to meet a federal tax deadline during a period of detention.</p><p>Specifically, under the bill, the time period during which a U.S. national is unlawfully or wrongfully detained abroad or held hostage abroad is disregarded in determining certain federal tax deadlines, including deadlines for</p><ul><li>filing a return for and paying federal income, estate, gift, employment, or excise taxes;</li><li>a tax credit or refund claim; and</li><li>the determination, assessment, and collection of additional taxes, interest, or penalties.</li></ul><p>The bill requires the&nbsp;Department of State and the Department of Justice&nbsp;to annually provide the Internal Revenue Service (IRS) with lists&nbsp;to identify U.S. nationals who qualify for an extension.</p><p>The bill also requires the IRS to (1) abate and refund additional taxes, interest, and penalties assessed for&nbsp;any tax year ending during a period of detention for which an extension of a federal tax deadline is permitted; and (2) establish a program allowing U.S. nationals unlawfully or wrongfully detained abroad or taken hostage&nbsp;abroad (or their spouse or dependent) to claim a refund of additional taxes, interest, and penalties assessed for any tax year ending during a period of detention&nbsp;from 2021 to the bill’s enactment date.</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rfs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rfs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rfs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9496",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "New law pauses federal tax deadlines for Americans held hostage or wrongfully detained abroad and refunds related penalties.",
+  "what_it_does": "The time a U.S. national spends held hostage or wrongfully detained abroad does not count toward many federal tax deadlines, such as filing returns, paying taxes, and claiming refunds. The IRS must cancel and refund extra taxes, interest, and penalties charged for missing deadlines during that time. The State and Justice Departments must give the IRS yearly lists of people who qualify. The IRS must also set up a program so people detained from 2021 until the law's enactment can claim refunds of such charges.",
+  "who_it_affects": [
+   {
+    "group": "U.S. nationals held hostage or wrongfully detained abroad",
+    "how": "Their federal tax deadlines are paused while they are held, and penalties and interest for missed deadlines must be canceled and refunded."
+   },
+   {
+    "group": "Spouses and dependents of detained or hostage Americans",
+    "how": "Spouses also get extended deadlines, and spouses or dependents can claim refunds of penalties for past detention periods."
+   },
+   {
+    "group": "IRS, State Department, and Justice Department",
+    "how": "State and Justice must send the IRS yearly lists of qualifying people, and the IRS must issue refunds and run a claims program for detentions since 2021."
+   }
+  ],
+  "when_it_takes_effect": "Enacted December 9, 2026; the refund program covers detention periods from 2021 up to that date.",
+  "ceremonial": false,
+  "confidence": "high",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-11"
+ }
+}

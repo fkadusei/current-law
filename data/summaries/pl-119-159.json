@@ -1,0 +1,36 @@
+{
+ "headline": "New law lets mutual fund companies temporarily delay cash-outs when they suspect an older or impaired investor is being financially exploited.",
+ "what_it_does": "Mutual fund companies and their transfer agents may delay a request to cash out (redeem) fund shares for up to 15 days if they reasonably believe the request involves financial exploitation of a covered adult. If they decide exploitation is happening, they may delay another 10 days, and a state regulator, agency, or court can extend the delay further. During the delay, the money must be held in a demand deposit account, and the law sets notice requirements. Companies that choose to use these procedures must tell the Securities and Exchange Commission (SEC), and the SEC must make recommendations on fighting financial exploitation of these adults.",
+ "who_it_affects": [
+  {
+   "group": "People age 65 and older who own mutual fund shares",
+   "how": "Their requests to cash out shares could be delayed if the fund company suspects someone is exploiting them financially."
+  },
+  {
+   "group": "Adults 18 and older with mental or physical impairments that keep them from protecting their own interests",
+   "how": "Their mutual fund redemptions could be held for a period if exploitation is suspected."
+  },
+  {
+   "group": "Mutual fund companies and transfer agents",
+   "how": "They gain the option to delay suspicious redemptions, but if they use it they must notify the SEC, follow notice rules, and hold the funds in a deposit account."
+  },
+  {
+   "group": "Family members, caregivers, and others acting for covered investors",
+   "how": "Cash-out requests they help make for an older or impaired investor may be delayed while the company reviews possible exploitation."
+  },
+  {
+   "group": "State regulators, administrative agencies, and courts",
+   "how": "They can extend a delay beyond the time the fund company is allowed on its own."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "It must receive notices from participating companies and make recommendations on addressing financial exploitation of these adults."
+  }
+ ],
+ "when_it_takes_effect": "Enacted December 9, 2026; the summary does not give a separate start date.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-11"
+}

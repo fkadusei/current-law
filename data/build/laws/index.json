@@ -1,5 +1,137 @@
 [
  {
+  "id": "pl-119-161",
+  "congress": 119,
+  "public_law": "119-161",
+  "bill": "HR 9496",
+  "title": "End Tax Penalties on American Hostages Act",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Taxation",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
+  "id": "pl-119-160",
+  "congress": 119,
+  "public_law": "119-160",
+  "bill": "HR 5235",
+  "title": "Skills-Based Federal Contracting Act of 2025",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Government Operations and Politics",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
+  "id": "pl-119-159",
+  "congress": 119,
+  "public_law": "119-159",
+  "bill": "HR 2478",
+  "title": "Financial Exploitation Prevention Act of 2025",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Finance and Financial Sector",
+  "recorded_vote": true,
+  "party_color": {
+   "side": "D",
+   "share": 0.501,
+   "r_yeas": 206,
+   "d_yeas": 207,
+   "shade": 0.002,
+   "party_line": null,
+   "zero_yeas_by_chamber": {
+    "House": []
+   }
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "pl-119-158",
+  "congress": 119,
+  "public_law": "119-158",
+  "bill": "HR 1190",
+  "title": "Expanding Access to Capital for Rural Job Creators Act",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Finance and Financial Sector",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
+  "id": "pl-119-157",
+  "congress": 119,
+  "public_law": "119-157",
+  "bill": "HR 1155",
+  "title": "Recovery of Stolen Checks Act",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Taxation",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
+  "id": "pl-119-156",
+  "congress": 119,
+  "public_law": "119-156",
+  "bill": "HR 973",
+  "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Commerce",
+  "recorded_vote": true,
+  "party_color": {
+   "side": "D",
+   "share": 0.553,
+   "r_yeas": 163,
+   "d_yeas": 202,
+   "shade": 0.107,
+   "party_line": null,
+   "zero_yeas_by_chamber": {
+    "House": []
+   }
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
   "id": "pl-119-151",
   "congress": 119,
   "public_law": "119-151",

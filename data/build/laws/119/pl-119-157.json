@@ -1,0 +1,108 @@
+{
+ "id": "pl-119-157",
+ "congress": 119,
+ "public_law": "119-157",
+ "bill": "HR 1155",
+ "title": "Recovery of Stolen Checks Act",
+ "enacted": "2026-12-09",
+ "president": {
+  "id": "trump-2",
+  "name": "Donald Trump",
+  "party": "Republican"
+ },
+ "became_law": "signed",
+ "policy_area": "Taxation",
+ "sponsor": "Rep. Malliotakis, Nicole [R-NY-11]",
+ "official_summary": "<p><strong>Recovery of Stolen Checks Act</strong></p><p>This bill requires the Department of the Treasury to establish procedures that allow an eligible taxpayer to elect to receive by direct deposit a replacement of a federal tax refund amount that was originally issued as a paper check and was lost or stolen. (Currently,  taxpayers eligible to receive a replacement of a lost or stolen federal tax refund check are generally issued another paper check.)</p>",
+ "text_links": [
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155enr.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155enr.pdf"
+  },
+  {
+   "type": "United States Legislative Markup",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155enr_uslm.xml"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155enr.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155rfs.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155rfs.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155rfs.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155eh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155eh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155eh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155rh.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155rh.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155rh.xml"
+  },
+  {
+   "type": "Formatted Text",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155ih.htm"
+  },
+  {
+   "type": "PDF",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155ih.pdf"
+  },
+  {
+   "type": "Formatted XML",
+   "url": "https://www.congress.gov/119/bills/hr1155/BILLS-119hr1155ih.xml"
+  }
+ ],
+ "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1155",
+ "votes": [],
+ "recorded_vote": false,
+ "party_color": null,
+ "control": {},
+ "summary": {
+  "headline": "New law lets taxpayers get a replacement for a lost or stolen paper tax refund check by direct deposit.",
+  "what_it_does": "The law requires the Treasury Department to set up a process so eligible taxpayers can choose to get their replacement refund by direct deposit. This applies when a federal tax refund was first sent as a paper check and that check was lost or stolen. Right now, people in this situation usually get another paper check.",
+  "who_it_affects": [
+   {
+    "group": "Taxpayers whose paper federal tax refund check was lost or stolen",
+    "how": "They will be able to choose to get their replacement refund deposited directly into a bank account instead of waiting for another paper check."
+   },
+   {
+    "group": "Department of the Treasury",
+    "how": "It must create procedures that let eligible taxpayers request direct deposit for replacement refunds."
+   }
+  ],
+  "when_it_takes_effect": null,
+  "ceremonial": false,
+  "confidence": "medium",
+  "ai_generated": true,
+  "model": "claude-opus-5-5",
+  "written": "2026-12-11"
+ }
+}
