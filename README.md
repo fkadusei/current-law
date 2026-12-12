@@ -28,6 +28,9 @@ python pipeline/build.py 118 118                # join into data/build/
 python pipeline/fetch_recent_votes.py           # House/Senate votes too new for Voteview (today's votes)
 python pipeline/build_failed.py                 # bills and motions that failed a floor vote -> data/build/failed/
 python pipeline/summarize.py --failed           # plain-language summaries of those
+python pipeline/fetch_bills.py                  # status of every bill in the current Congress (GovInfo, no key)
+python pipeline/build_bills.py                  # bills not yet law -> data/build/bills/
+python pipeline/summarize.py --bills --congress 119  # summaries of pending bills that passed a chamber
 ```
 
 `pipeline/refresh.sh` runs all of the above for the current Congress only. The
@@ -53,6 +56,18 @@ discharge rejected), shelved by the House (a motion to table or refer passed), a
 stood, or an impeachment acquittal. Amendments, motions to recommit and other procedural
 votes are left out. Each measure is colored by the party that supplied most of the votes
 for it on its last failed vote. On a motion to table or refer, "for it" means voting no.
+
+## Bills in Congress now
+
+`fetch_bills.py` downloads GovInfo's daily bill status zips (bills and joint resolutions
+only; simple and concurrent resolutions can't become law) plus any record updated since,
+and `build_bills.py` writes every bill that isn't law yet, with where it stands
+(in committee, out of committee, passed one chamber, passed both, sent to the President),
+sponsor and cosponsors by party, the Library of Congress action history, and any
+passage, cloture or motion-to-proceed roll calls. Only the current Congress is kept:
+unpassed bills die when a Congress ends. To keep costs down, AI summaries are written
+only for bills that passed at least one chamber or got a recorded vote (about 1,000 a
+Congress, out of ~17,000); the rest show the official CRS summary.
 
 Voteview usually lags by a day or more, so `fetch_recent_votes.py` fills the gap from the
 Congress.gov API (House) and senate.gov XML (Senate).

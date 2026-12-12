@@ -1,0 +1,58 @@
+---
+import "../styles/cards.css";
+import { lawColor, formatDate, billSteps, sponsorName, sponsorTag, cosponsorLabel, isBipartisan, billYesLabel } from "../lib/data.js";
+const { bill } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const color = lawColor(bill.votes.length ? bill.party_color : null);
+const pc = bill.votes.length ? bill.party_color : null;
+const total = pc ? pc.d_yeas + pc.r_yeas : 0;
+const steps = billSteps(bill);
+const sp = bill.sponsor;
+const title = bill.short_title || bill.title;
+const yes = billYesLabel(bill);
+---
+<a class="law-card card bill-card" href={`${base}/in-congress/${bill.id}/`}
+   data-q={`${title} ${bill.title} ${bill.bill} ${bill.policy_area || ""} ${bill.summary?.headline || ""} ${sp?.last || ""} ${sp?.first || ""} ${sp?.state || ""}`.toLowerCase()}
+   data-stage={bill.stage} data-origin={bill.origin} data-party={sp?.party || ""} data-bi={isBipartisan(bill) ? 1 : 0}
+   data-votes={bill.votes.length ? 1 : 0} data-topic={bill.policy_area || ""}>
+  <span class="stripe" style={`background:${color.bg}`} aria-hidden="true"></span>
+  <div class="body">
+    <div class="meta">
+      <span class="topic">{bill.stage_label}</span>
+      {bill.policy_area && <span class="topic muted-topic">{bill.policy_area}</span>}
+      <span class="muted">{bill.bill} · latest action {formatDate(bill.latest_action?.date)}</span>
+    </div>
+    <h3>{title.length > 200 ? title.slice(0, 197) + "…" : title}</h3>
+    {bill.summary?.headline && <p class="headline">{bill.summary.headline}</p>}
+    <ol class="steps" aria-label="Progress">
+      {steps.map((s) => <li class={s.done ? (s.skipped ? "done skipped" : "done") : ""}><span>{s.label}</span></li>)}
+    </ol>
+    <div class="tags">
+      {sp && <span class="pill ghost ctl"><i class={`dot-${sp.party}`}></i>Sponsor: {sponsorName(sp)} ({sponsorTag(sp)})</span>}
+      {isBipartisan(bill) && <span class="pill ghost">Cosponsors from both parties</span>}
+      {yes && <span class="pill" style={`background:${color.bg};color:${color.fg}`}>{yes}</span>}
+      {bill.failed_vote && <span class="pill fail ico-x">Failed a floor vote</span>}
+    </div>
+  </div>
+  {total > 0 && (
+    <div class="yes-split" aria-label={`Yes votes: ${pc.d_yeas} Democratic, ${pc.r_yeas} Republican`}>
+      <span class="ys-label">Yes votes · {Object.keys(bill.control || {}).join(" + ")}</span>
+      <span class="ys-bar">{pc.d_yeas > 0 && <span class="d" style={`flex:${pc.d_yeas}`}></span>}{pc.r_yeas > 0 && <span class="r" style={`flex:${pc.r_yeas}`}></span>}</span>
+      <span class="ys-nums"><b class="party-D">{pc.d_yeas} D</b><b class="party-R">{pc.r_yeas} R</b></span>
+    </div>
+  )}
+</a>
+<style is:global>
+  .bill-card .muted-topic { color: var(--muted); }
+  .bill-card[hidden] { display: none; }
+  .dot-I { background: var(--ind); }
+  .steps { list-style: none; display: flex; gap: 0; padding: 0; margin: 10px 0 12px; font-size: .72rem; font-weight: 600; color: var(--muted); flex-wrap: wrap; row-gap: 6px; }
+  .steps li { display: flex; align-items: center; gap: 6px; }
+  .steps li + li::before { content: ""; width: 18px; height: 2px; background: var(--border); margin: 0 6px; }
+  .steps li span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--border); margin-right: 5px; vertical-align: -1px; box-sizing: border-box; }
+  .steps li.done { color: var(--text); }
+  .steps li.done span::before { background: var(--gold); border-color: var(--gold); }
+  .steps li.done.skipped span::before { background: transparent; border-color: var(--gold); }
+  .steps li.done + li.done::before { background: var(--gold); }
+  .pill.fail { background: var(--surface); color: var(--text); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 35%, transparent); }
+</style>

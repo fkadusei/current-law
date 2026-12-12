@@ -208,3 +208,86 @@ export function yesMeant(vote) {
   if (vote.required === "2/3") return "This vote needed two-thirds to pass.";
   return null;
 }
+
+// ---- Bills still pending in the current Congress (data/build/bills) ----
+let _bills;
+export function allBills() {
+  if (_bills) return _bills;
+  _bills = [];
+  const dir = path.join(BUILD, "bills");
+  if (!fs.existsSync(dir)) return _bills;
+  for (const congress of fs.readdirSync(dir)) {
+    const cdir = path.join(dir, congress);
+    if (!fs.statSync(cdir).isDirectory()) continue;
+    for (const f of fs.readdirSync(cdir)) _bills.push(JSON.parse(fs.readFileSync(path.join(cdir, f), "utf8")));
+  }
+  _bills.sort((a, b) => (b.latest_action?.date || "").localeCompare(a.latest_action?.date || "") || a.id.localeCompare(b.id));
+  return _bills;
+}
+
+// Furthest step reached, in order.
+export const BILL_STAGES = {
+  introduced: "In committee",
+  reported: "Out of committee",
+  passed_one: "Passed one chamber",
+  passed_both: "Passed both chambers",
+  to_president: "Sent to the President",
+  vetoed: "Vetoed",
+};
+export const STAGE_RANK = Object.fromEntries(Object.keys(BILL_STAGES).map((k, i) => [k, i]));
+
+// The steps every bill has to clear, in the order its chambers take it up.
+export function billSteps(bill) {
+  const s = bill.steps || {};
+  const chambers = bill.origin === "Senate" ? ["senate", "house"] : ["house", "senate"];
+  const label = { house: "Passed House", senate: "Passed Senate" };
+  const list = [
+    { key: "introduced", label: "Introduced", date: s.introduced },
+    { key: "committee", label: "Out of committee", date: s.committee },
+    ...chambers.map((c) => ({ key: c, label: label[c], date: s[c] })),
+    { key: "president", label: "To the President", date: s.president },
+  ];
+  // A bill can skip committee (or the committee step can go unrecorded) and still
+  // pass: count a step as cleared when any later one is.
+  let reached = -1;
+  list.forEach((st, i) => { if (st.date) reached = i; });
+  return list.map((st, i) => ({ ...st, done: i <= reached, skipped: i < reached && !st.date }));
+}
+
+// "Rep. Ezell, Mike [R-MS-4]" -> "Rep. Mike Ezell"
+export function sponsorName(sp) {
+  if (!sp) return "Unknown";
+  const title = (sp.name || "").match(/^(Rep|Sen|Del|Rescom)\.?/)?.[0];
+  const t = { Rep: "Rep.", "Rep.": "Rep.", Sen: "Sen.", "Sen.": "Sen.", Del: "Del.", "Del.": "Del.", Rescom: "Res. Comm.", "Rescom.": "Res. Comm." }[title] || "";
+  return `${t} ${sp.first || ""} ${sp.last || ""}`.replace(/\s+/g, " ").trim();
+}
+
+export function sponsorTag(sp) {
+  if (!sp) return "";
+  return `${sp.party || "?"}-${sp.state || "?"}${sp.district && sp.district !== "0" ? "-" + sp.district : ""}`;
+}
+
+// "12 Democrats, 8 Republicans" (party data, so the page may color it)
+export function cosponsorLabel(c) {
+  if (!c?.total) return "No cosponsors";
+  const d = c.by_party?.D || 0, r = c.by_party?.R || 0, other = c.total - d - r;
+  const parts = [];
+  if (d) parts.push(`${d} Democrat${d === 1 ? "" : "s"}`);
+  if (r) parts.push(`${r} Republican${r === 1 ? "" : "s"}`);
+  if (other) parts.push(`${other} independent${other === 1 ? "" : "s"}`);
+  return parts.join(", ");
+}
+
+export const isBipartisan = (bill) => {
+  const c = bill.cosponsors?.by_party || {};
+  const sp = bill.sponsor?.party;
+  const parties = new Set([sp, ...Object.keys(c).filter((p) => c[p] > 0)].filter((p) => p === "D" || p === "R"));
+  return parties.size === 2;
+};
+
+export function billYesLabel(bill) {
+  const pc = bill.party_color;
+  if (!bill.votes?.length) return null;
+  if (!pc || pc.side === "tie") return "Equal yes votes from both parties";
+  return `Yes votes mostly ${pc.side === "D" ? "Democratic" : "Republican"} (${Math.round(pc.share * 100)}%)`;
+}

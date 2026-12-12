@@ -13,6 +13,7 @@ give the job `id-token: write` (see make_client).
 Usage:
   python pipeline/summarize.py [--model MODEL] [--limit N] [--congress 118] [--orders]
   python pipeline/summarize.py --failed              # bills and resolutions that failed a floor vote
+  python pipeline/summarize.py --bills               # pending bills that passed a chamber or got a floor vote
   python pipeline/summarize.py --collect BATCH_ID   # fetch results of an earlier batch
 """
 import argparse
@@ -116,6 +117,27 @@ def failed_prompt(item: dict) -> str:
             f"Official summary from the Congressional Research Service:\n{official}")
 
 
+def bill_prompt(item: dict) -> str:
+    official = strip_html(item.get("official_summary")) or "(no official summary available)"
+    version = item.get("official_summary_version")
+    return (f"This bill is still pending in Congress and is NOT law. Where it stands: {item['stage_label']}"
+            f"{' on ' + item['stage_date'] if item.get('stage_date') else ''}. "
+            f"Latest action ({item['latest_action']['date']}): {item['latest_action']['text']}\n"
+            f"Describe what it WOULD do if it became law (use \"would\"), not what it does. "
+            f"Put \"Only if it becomes law\" in when_it_takes_effect unless the source gives dates, "
+            f"and then say they apply if it becomes law.\n\n"
+            f"Bill: {item['bill']} ({item['congress']}th Congress)\n"
+            f"Title: {item.get('title')}\n"
+            f"Policy area: {item.get('policy_area') or 'unknown'}\n\n"
+            f"Official summary from the Congressional Research Service"
+            f"{' (of the version ' + version.lower() + ')' if version else ''}:\n{official}")
+
+
+# Pending bills are summarized once they reach the floor: about 1,000 a Congress
+# instead of all ~17,000, most of which never leave committee.
+SUMMARIZE_STAGES = {"passed_one", "passed_both", "to_president", "vetoed"}
+
+
 def order_prompt(order: dict) -> str:
     return (f"Executive Order {order['number']}, signed {order['signed']} by {order['president']['name'] if order['president'] else 'unknown'}\n"
             f"Title: {order['title']}\n"
@@ -142,6 +164,14 @@ def pending_items(args) -> list[tuple[str, str]]:
             law = json.loads(path.read_text())
             if not (SUMMARIES / f"{law['id']}.json").exists():
                 items.append((law["id"], law_prompt(law), bool(CEREMONIAL.search(law.get("title") or ""))))
+    if args.bills:
+        for path in sorted((BUILD / "bills").glob("*/*.json")):
+            item = json.loads(path.read_text())
+            if item["stage"] not in SUMMARIZE_STAGES and not item["votes"]:
+                continue
+            if not (SUMMARIES / f"bill-{item['id']}.json").exists():
+                items.append((f"bill-{item['id']}", bill_prompt(item), bool(CEREMONIAL.search(item.get("title") or ""))))
+        return items[: args.limit] if args.limit else items
     if args.failed:
         for path in sorted((BUILD / "failed").glob("*/*.json")):
             item = json.loads(path.read_text())
@@ -228,6 +258,7 @@ def main() -> None:
     ap.add_argument("--congress", type=int)
     ap.add_argument("--orders", action="store_true", help="also summarize executive orders")
     ap.add_argument("--failed", action="store_true", help="summarize bills that failed a floor vote (only those)")
+    ap.add_argument("--bills", action="store_true", help="summarize pending bills that reached the floor (only those)")
     ap.add_argument("--collect", metavar="BATCH_ID")
     ap.add_argument("--same-model", action="store_true", help="use --model for ceremonial laws too")
     ap.add_argument("--dry-run", action="store_true", help="count what would be sent, send nothing")

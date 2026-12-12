@@ -70,8 +70,12 @@ def classify(chamber: str, question: str, result: str, bill: str) -> str | None:
     return None
 
 
-def load_congress(congress: int):
-    """Members, roll calls and positions from Voteview plus the newer 'recent' votes."""
+def load_congress(congress: int, pick=None):
+    """Members, roll calls and positions from Voteview plus the newer 'recent' votes.
+
+    pick(chamber, question, result, bill) chooses the roll calls to keep and
+    labels them; it defaults to the failed-vote classifier above."""
+    pick = pick or classify
     members, by_bioguide, senate_by_name = {}, {}, {}
     rollcalls, positions = [], defaultdict(dict)
     for ch, chamber in (("H", "House"), ("S", "Senate")):
@@ -89,7 +93,7 @@ def load_congress(congress: int):
         seen = set()
         for r in read_csv(f"{ch}{congress:03d}_rollcalls.csv"):
             seen.add((int(float(r["session"])), int(float(r["clerk_rollnumber"]))))
-            kind = classify(chamber, r["vote_question"], r["vote_result"], r["bill_number"].upper())
+            kind = pick(chamber, r["vote_question"], r["vote_result"], r["bill_number"].upper())
             if kind:
                 rollcalls.append({"chamber": chamber, "key": (chamber, int(float(r["rollnumber"]))),
                                   "roll": int(float(r["clerk_rollnumber"])), "session": int(float(r["session"])),
@@ -108,7 +112,7 @@ def load_congress(congress: int):
         for r in (json.loads(recent.read_text()) if recent.exists() else []):
             if r["chamber"] != chamber or (r["session"], r["clerk_roll"]) in seen:
                 continue
-            kind = classify(chamber, r["vote_question"], r["vote_result"], r["bill_number"])
+            kind = pick(chamber, r["vote_question"], r["vote_result"], r["bill_number"])
             if not kind:
                 continue
             key = (chamber, f"recent-{r['session']}-{r['clerk_roll']}")

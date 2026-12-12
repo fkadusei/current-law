@@ -2,7 +2,8 @@
 import Base from "../layouts/Base.astro";
 import LawCard from "../components/LawCard.astro";
 import FailedCard from "../components/FailedCard.astro";
-import { allFailed, allLaws, executiveOrders, congressLabel, partyLineLabel, formatDate, lawColor, passedByLabel } from "../lib/data.js";
+import BillCard from "../components/BillCard.astro";
+import { allBills, STAGE_RANK, allFailed, allLaws, executiveOrders, congressLabel, partyLineLabel, formatDate, lawColor, passedByLabel } from "../lib/data.js";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const laws = allLaws();
 const presidents = [...new Map(laws.filter((l) => l.president).map((l) => [l.president.id, l.president])).values()];
@@ -13,6 +14,8 @@ const partyLine = laws.filter((l) => partyLineLabel(l));
 const totalVotes = laws.reduce((n, l) => n + l.votes.reduce((m, v) => m + v.members.length, 0), 0);
 const eos = executiveOrders();
 const failed = allFailed();
+const bills = allBills();
+const moving = bills.filter((b) => STAGE_RANK[b.stage] >= STAGE_RANK.passed_one);
 const firstYear = Math.min(...laws.map((l) => +l.enacted.slice(0, 4)));
 const PAGE = 50;
 // Per-Congress breakdown for the chart.
@@ -144,6 +147,16 @@ const rail = laws.filter((l) => l !== lead).slice(0, 5);
           </a>
         ))}
       </div>
+    </section>
+  )}
+
+  {moving.length > 0 && (
+    <section aria-labelledby="ic-h">
+      <div class="section-head">
+        <h2 id="ic-h">Moving in Congress</h2>
+        <p class="muted">Bills that have passed at least one chamber but aren't law yet. <a href={`${base}/in-congress/`}>See all {fmt(bills.length)} pending bills →</a></p>
+      </div>
+      <div class="grid">{moving.slice(0, 3).map((b) => <BillCard bill={b} />)}</div>
     </section>
   )}
 

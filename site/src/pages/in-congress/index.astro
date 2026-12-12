@@ -1,0 +1,146 @@
+---
+import Base from "../../layouts/Base.astro";
+import BillCard from "../../components/BillCard.astro";
+import { allBills, congressLabel, BILL_STAGES, STAGE_RANK, formatDate } from "../../lib/data.js";
+const bills = allBills();
+const moving = bills.filter((b) => STAGE_RANK[b.stage] >= STAGE_RANK.reported);
+const congress = bills[0]?.congress;
+const count = (k) => bills.filter((b) => b.stage === k).length;
+const fmt = (n) => n.toLocaleString("en-US");
+const topics = [...new Set(bills.map((b) => b.policy_area).filter(Boolean))].sort();
+const endYear = congress ? 1789 + 2 * (congress - 1) + 2 : null;
+const latest = bills.reduce((m, b) => ((b.latest_action?.date || "") > m ? b.latest_action.date : m), "");
+---
+<Base title="Bills in Congress now" description="Every bill still pending in Congress: where it stands, who sponsored it, and how members have voted so far.">
+  <section slot="hero" class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow-label">Pending · {congress ? congressLabel(congress) : "Current Congress"}</p>
+      <h1>Bills in Congress now</h1>
+      <p>Every bill and joint resolution that has been introduced in this Congress and hasn't become law yet: where it stands, who wrote it, and how members have voted so far. A bill that hasn't passed by the time this Congress ends{endYear ? ` on January 3, ${endYear}` : ""} dies and has to be introduced again.</p>
+      <dl class="mini-stats">
+        <div><dt>Pending bills</dt><dd>{fmt(bills.length)}</dd></div>
+        <div><dt>Still in committee</dt><dd>{fmt(count("introduced"))}</dd></div>
+        <div><dt>Out of committee</dt><dd>{fmt(count("reported"))}</dd></div>
+        <div><dt>Passed one chamber</dt><dd>{fmt(count("passed_one"))}</dd></div>
+        <div><dt>Passed both</dt><dd>{fmt(count("passed_both") + count("to_president"))}</dd></div>
+      </dl>
+      {latest && <p class="updated muted">Latest action recorded {formatDate(latest)}. Updated every two hours.</p>}
+    </div>
+  </section>
+
+  <form class="filters card" role="search" onsubmit="return false">
+    <label class="sr-only" for="q">Search</label>
+    <input id="q" type="search" placeholder="Filter by name, topic, sponsor or bill number" autocomplete="off" />
+    <select id="stage" aria-label="Where it stands">
+      <option value="">Out of committee or further</option>
+      {Object.entries(BILL_STAGES).filter(([k]) => k !== "introduced" && count(k)).map(([k, v]) => <option value={k}>{v}</option>)}
+      <option value="introduced">Still in committee ({fmt(count("introduced"))})</option>
+      <option value="all">Every pending bill</option>
+    </select>
+    <select id="origin" aria-label="Started in">
+      <option value="">Started in either chamber</option><option value="House">Started in the House</option><option value="Senate">Started in the Senate</option>
+    </select>
+    <select id="party" aria-label="Sponsor's party">
+      <option value="">Sponsor from any party</option>
+      <option value="D">Democratic sponsor</option>
+      <option value="R">Republican sponsor</option>
+      <option value="bi">Cosponsors from both parties</option>
+      <option value="votes">Has a recorded vote</option>
+    </select>
+    <select id="topic" aria-label="Topic">
+      <option value="">Any topic</option>
+      {topics.map((t) => <option value={t}>{t}</option>)}
+    </select>
+  </form>
+  <p class="muted count" id="count-line"><span id="shown">{fmt(moving.length)}</span> bills out of committee or further. Sorted by latest action.</p>
+  <div class="grid" id="items">
+    {moving.map((b) => <BillCard bill={b} />)}
+  </div>
+  <section id="committee" hidden>
+    <h2 class="sub">Still in committee</h2>
+    <p class="muted small" id="committee-note"></p>
+    <ul class="rows" id="committee-rows"></ul>
+  </section>
+  <p id="empty" class="muted" hidden>Nothing matches those filters.</p>
+</Base>
+<script>
+  const base = (import.meta.env.BASE_URL || "/").replace(/\/$/, "");
+  const $ = (id) => document.getElementById(id);
+  const cards = [...document.querySelectorAll("#items .bill-card")];
+  const RANK = { reported: 1, passed_one: 2, passed_both: 3, to_president: 4, vetoed: 5 };
+  const LIMIT = 80;
+  let rows = null, loading = null;
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const fmtDate = (iso) => iso ? new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }) : "";
+  function load() {
+    loading ??= fetch(`${base}/data/bills.json`).then((r) => r.json()).then((d) => (rows = d));
+    return loading;
+  }
+  function filters() {
+    return { q: $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean), stage: $("stage").value,
+             origin: $("origin").value, party: $("party").value, topic: $("topic").value };
+  }
+  function partyOk(f, party, bi, votes) {
+    return !f.party || (f.party === "bi" ? bi : f.party === "votes" ? votes : party === f.party);
+  }
+  async function apply() {
+    const f = filters();
+    let n = 0;
+    const showCards = f.stage !== "introduced";
+    for (const c of cards) {
+      const d = c.dataset;
+      const ok = showCards && f.q.every((w) => d.q.includes(w)) && (!f.stage || f.stage === "all" || d.stage === f.stage)
+        && (!f.origin || d.origin === f.origin) && partyOk(f, d.party, d.bi === "1", d.votes === "1") && (!f.topic || d.topic === f.topic);
+      c.hidden = !ok;
+      if (ok) n++;
+    }
+    const wantCommittee = f.stage === "introduced" || f.stage === "all";
+    $("committee").hidden = !wantCommittee;
+    let m = 0;
+    if (wantCommittee) {
+      $("committee-note").textContent = "Loading…";
+      await load();
+      const hits = rows.filter((r) => r[3] === "introduced"
+        && f.q.every((w) => `${r[1]} ${r[2]} ${r[6]} ${r[7]} ${r[9]} ${r[10]}`.toLowerCase().includes(w) || r[1].toLowerCase().replace(/[. ]/g, "") === w.replace(/[. ]/g, ""))
+        && (!f.origin || (f.origin === "Senate" ? r[13] === "S" : r[13] === "H")) && partyOk(f, r[8], r[11] === 1, r[12] > 0) && (!f.topic || r[6] === f.topic));
+      m = hits.length;
+      $("committee-rows").innerHTML = hits.slice(0, LIMIT).map((r) => `<li><a href="${base}/in-congress/${r[0]}/">
+        <span class="r-meta"><b>${esc(r[1])}</b>${r[6] ? ` · ${esc(r[6])}` : ""} · ${fmtDate(r[5])}</span>
+        <span class="r-title">${esc(r[2])}</span>
+        <span class="r-sp"><i class="dot-${esc(r[8])}"></i>${esc(r[7])} (${esc(r[8])}-${esc(r[9])})</span></a></li>`).join("");
+      $("committee-note").textContent = m > LIMIT
+        ? `Showing the ${LIMIT} with the most recent action out of ${m.toLocaleString("en-US")}. Search or pick a topic to narrow it down.`
+        : `${m.toLocaleString("en-US")} bill${m === 1 ? "" : "s"} still in committee match.`;
+    }
+    $("shown").textContent = (n + m).toLocaleString("en-US");
+    $("count-line").firstChild.nextSibling.textContent = f.stage === "introduced" ? " bills still in committee." : f.stage === "all" ? " pending bills." : " bills out of committee or further. Sorted by latest action.";
+    $("empty").hidden = n + m > 0;
+  }
+  let t;
+  for (const id of ["q", "stage", "origin", "party", "topic"]) $(id).addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 120); });
+  const p = new URLSearchParams(location.search);
+  for (const id of ["stage", "origin", "party", "topic", "q"]) if (p.get(id)) $(id).value = p.get(id);
+  if ([...p.keys()].length) apply();
+</script>
+<style>
+  .mini-stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 0; }
+  .mini-stats div { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 16px; min-width: 140px; }
+  .mini-stats dt { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
+  .mini-stats dd { margin: 4px 0 0; font: 700 1.7rem var(--serif); color: var(--text); }
+  .updated { font-size: .85rem; margin: 14px 0 0; }
+  .filters { display: grid; grid-template-columns: minmax(200px, 2fr) repeat(4, minmax(140px, 1fr)); gap: 8px; padding: 12px; margin: 16px 0 8px; position: sticky; top: calc(var(--topbar-h, 110px) + 8px); z-index: 4; box-shadow: 0 -9px 0 0 var(--bg), var(--shadow); }
+  @media (max-width: 1000px) { .filters { grid-template-columns: 1fr 1fr; position: static; } .filters input { grid-column: 1 / -1; } }
+  .count { font-size: .88rem; margin: 12px 2px; }
+  .sub { margin: 28px 0 4px; }
+  .small { font-size: .85rem; }
+  .rows { list-style: none; padding: 0; margin: 10px 0 0; border-top: 1px solid var(--border); }
+  .rows li { border-bottom: 1px solid var(--border); }
+  :global(.rows a) { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding: 12px 4px; text-decoration: none; color: var(--text); }
+  :global(.rows a:hover) { background: var(--surface-2); }
+  :global(.rows .r-meta) { grid-column: 1 / -1; font-size: .78rem; color: var(--muted); }
+  :global(.rows .r-meta b) { color: var(--gold-ink); }
+  :global(.rows .r-title) { font-weight: 600; }
+  :global(.rows .r-sp) { font-size: .85rem; color: var(--muted); white-space: nowrap; }
+  :global(.rows .r-sp i) { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+  @media (max-width: 700px) { :global(.rows a) { grid-template-columns: 1fr; } }
+</style>

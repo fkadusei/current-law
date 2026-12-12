@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Refresh the current Congress: new roll-call votes (including today's), new laws,
-# executive orders, failed measures, and summaries for anything new.
+# executive orders, failed measures, bills still pending, and summaries for anything new.
 # Run from the repo root. Needs CONGRESS_API_KEY; summaries also need
 # CURRENT_LAW_ANTHROPIC_KEY or, in GitHub Actions, ANTHROPIC_FEDERATION_RULE_ID
 # (skipped without either, so the votes still go out).
@@ -10,17 +10,21 @@ python3 pipeline/fetch_votes.py "$C" "$C"
 python3 pipeline/fetch_recent_votes.py "$C"
 python3 pipeline/fetch_laws.py "$C" "$C"
 python3 pipeline/fetch_executive_orders.py
+python3 pipeline/fetch_bills.py "$C"
 python3 pipeline/build.py "$C" "$C"
 python3 pipeline/build_failed.py "$C" "$C"
+python3 pipeline/build_bills.py "$C"
 rm -f .summaries-failed
 if [ -n "${ANTHROPIC_FEDERATION_RULE_ID:-}${CURRENT_LAW_ANTHROPIC_KEY:-${ANTHROPIC_API_KEY:-}}" ]; then
   # A summary failure (bad key, API outage) must not hold back the votes and
   # laws built above: note it, let them be pushed, and the workflow fails after.
   if python3 pipeline/summarize.py --congress "$C" --orders &&
-     python3 pipeline/summarize.py --failed; then
+     python3 pipeline/summarize.py --failed &&
+     python3 pipeline/summarize.py --bills --congress "$C"; then
     # Put the new summaries into the built records.
     python3 pipeline/build.py "$C" "$C"
     python3 pipeline/build_failed.py "$C" "$C"
+    python3 pipeline/build_bills.py "$C"
   else
     echo "refresh: summaries failed; publishing votes and laws without new summaries"
     touch .summaries-failed
