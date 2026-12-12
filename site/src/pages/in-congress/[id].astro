@@ -1,0 +1,190 @@
+---
+import Base from "../../layouts/Base.astro";
+import VoteBreakdown from "../../components/VoteBreakdown.astro";
+import { allBills, membersIndex, lawColor, yesMeant, formatDate, congressLabel, billSteps, sponsorName, sponsorTag,
+         cosponsorLabel, isBipartisan, billYesLabel, partyLineLabel, PARTY_NAME } from "../../lib/data.js";
+export function getStaticPaths() {
+  return allBills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
+}
+const { bill } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const hasVotes = bill.votes.length > 0;
+const color = lawColor(hasVotes ? bill.party_color : null);
+const pc = hasVotes ? bill.party_color : null;
+const s = bill.summary;
+const sp = bill.sponsor;
+const known = new Set(membersIndex().map((m) => m.bioguide));
+const steps = billSteps(bill);
+const title = bill.short_title || bill.title;
+const partyLine = hasVotes ? partyLineLabel(bill) : null;
+const yes = billYesLabel(bill);
+const officialText = (bill.official_summary || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const votes = [...bill.votes].reverse(); // newest first
+const actions = [...bill.actions].reverse();
+const KIND = { passage: "", cloture: "Vote to end debate", proceed: "Vote to take it up" };
+---
+<Base title={title} kind="In Congress" description={s?.headline || bill.title}>
+  <section slot="hero" class="law-hero" style={`--lc:${color.bg};--lf:${color.fg}`}>
+    <div class="wrap">
+      <p class="crumbs"><a href={`${base}/in-congress/`}>In Congress</a> › {congressLabel(bill.congress)}</p>
+      <p class="eyebrow">{bill.bill} · {bill.stage_label}{bill.stage_date ? ` ${formatDate(bill.stage_date)}` : ""}{bill.policy_area ? ` · ${bill.policy_area}` : ""}</p>
+      <h1>{title}</h1>
+      {bill.short_title && bill.title !== bill.short_title && <p class="official-title">{bill.title}</p>}
+      <ol class="tracker" aria-label="Where it stands">
+        {steps.map((st) => (
+          <li class={st.done ? (st.skipped ? "done skipped" : "done") : ""}>
+            <span class="t-dot" aria-hidden="true"></span>
+            <span class="t-label">{st.label}</span>
+            <span class="t-date">{st.date ? formatDate(st.date) : st.skipped ? "Skipped" : st.done ? "" : "Not yet"}</span>
+          </li>
+        ))}
+      </ol>
+      <div class="hero-tags">
+        <span class="stagechip">Not law yet</span>
+        {yes && <span class="verdict">{yes}</span>}
+        {partyLine && <span class="oneparty ico-alert">{partyLine}</span>}
+        {bill.failed_vote && (bill.failed_id
+          ? <a class="failchip ico-x" href={`${base}/did-not-pass/${bill.failed_id}/`}>Failed a floor vote →</a>
+          : <span class="failchip ico-x">Failed a floor vote</span>)}
+        {Object.entries(bill.control || {}).map(([ch, p]) => <span class={`ctl-chip p-${p}`}>{p === "R" ? "Republican" : "Democratic"} {ch}</span>)}
+      </div>
+    </div>
+  </section>
+  <article>
+    <div class="layout">
+      <div class="main-col">
+        <section class="card pad">
+          <h2>What it would do</h2>
+          {s ? (
+            <>
+              <p class="headline">{s.headline}</p>
+              <p>{s.what_it_does}</p>
+              {s.who_it_affects?.length > 0 && (
+                <>
+                  <h3>Who it would affect</h3>
+                  <ul class="affects">{s.who_it_affects.map((a) => <li><strong>{a.group}:</strong> {a.how}</li>)}</ul>
+                </>
+              )}
+              {s.confidence === "low" && <p class="small muted">Based on limited source material, so check the official text.</p>}
+              <p class="small muted">Bills often change as they move. This describes the version{bill.official_summary_version ? ` ${bill.official_summary_version.toLowerCase()}` : " on file"}.</p>
+            </>
+          ) : officialText ? (
+            <>
+              <p class="muted small">Official summary from the Congressional Research Service{bill.official_summary_version ? ` (${bill.official_summary_version.toLowerCase()})` : ""}:</p>
+              {officialText.length > 900
+                ? <details class="official"><summary>{officialText.slice(0, 600)}… <span class="more">Read the full official summary</span></summary><p>{officialText}</p></details>
+                : <p>{officialText}</p>}
+            </>
+          ) : <p class="muted">The Congressional Research Service hasn't summarized this bill yet. See the bill text on Congress.gov.</p>}
+        </section>
+
+        <section class="card pad">
+          <h2>What's happened so far</h2>
+          <ol class="timeline">
+            {actions.map((a) => <li><time>{formatDate(a.date)}</time><span>{a.text}</span></li>)}
+          </ol>
+        </section>
+
+        {hasVotes ? (
+          <>
+            <h2>How Congress has voted</h2>
+            <div class="grid">
+              {votes.map((v, i) => (
+                <div>
+                  {KIND[v.kind] && <p class="kind">{KIND[v.kind]}</p>}
+                  {yesMeant(v) && <p class="meant">{yesMeant(v)}</p>}
+                  <VoteBreakdown vote={v} index={i} />
+                </div>
+              ))}
+            </div>
+          </>
+        ) : (
+          <p class="muted novote">No recorded roll-call vote on this bill yet.{bill.steps?.house || bill.steps?.senate ? " It moved by voice vote or unanimous consent, so there is no member-by-member record." : ""}</p>
+        )}
+      </div>
+
+      <aside class="side-col" data-pagefind-ignore>
+        <div class="card pad facts">
+          <h3>At a glance</h3>
+          <dl>
+            <dt>Where it stands</dt><dd>{bill.stage_label}</dd>
+            {sp && <><dt>Sponsor</dt><dd><span class={`pdot bg-${sp.party}`}></span>{sp.bioguide && known.has(sp.bioguide)
+              ? <a href={`${base}/politicians/${sp.bioguide}/`}>{sponsorName(sp)}</a> : sponsorName(sp)} <span class="muted">({PARTY_NAME[sp.party] || sp.party}, {sponsorTag(sp).split("-").slice(1).join("-")})</span></dd></>}
+            <dt>Cosponsors</dt><dd>{bill.cosponsors.total ? `${bill.cosponsors.total} (${cosponsorLabel(bill.cosponsors)})` : "None"}{isBipartisan(bill) && <span class="bi"> · from both parties</span>}</dd>
+            <dt>Introduced</dt><dd>{formatDate(bill.introduced)} in the {bill.origin}</dd>
+            {bill.committees.length > 0 && <><dt>Committees</dt><dd>{bill.committees.join("; ")}</dd></>}
+            {bill.policy_area && <><dt>Topic</dt><dd>{bill.policy_area}</dd></>}
+            {bill.latest_action?.text && <><dt>Latest action</dt><dd>{bill.latest_action.text} <span class="muted">({formatDate(bill.latest_action.date)})</span></dd></>}
+          </dl>
+          <h3>Official sources</h3>
+          <ul class="links">
+            <li><a href={bill.congress_gov_url} rel="noopener">Congress.gov page</a></li>
+            {bill.text_url && <li><a href={bill.text_url} rel="noopener">Latest bill text</a></li>}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </article>
+</Base>
+<style>
+  .law-hero { color: var(--text); padding: 40px 0 36px; background: linear-gradient(180deg, color-mix(in srgb, var(--lc) 14%, var(--paper)), var(--paper) 70%); border-bottom: 4px solid var(--lc); }
+  .law-hero .crumbs { font-size: .85rem; margin: 0 0 18px; color: var(--muted); }
+  .law-hero .crumbs a { color: var(--text); }
+  .law-hero h1 { color: var(--text); max-width: 980px; overflow-wrap: anywhere; font-size: clamp(2.1rem, 5vw, 3.6rem); letter-spacing: -.03em; }
+  .official-title { max-width: 900px; color: var(--muted); margin: 10px 0 0; }
+  .eyebrow { font-size: .74rem; margin: 0 0 12px; color: var(--gold-ink); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .tracker { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); padding: 0; margin: 26px 0 6px; max-width: 900px; }
+  .tracker li { position: relative; display: flex; flex-direction: column; gap: 2px; padding-top: 22px; font-size: .85rem; }
+  .tracker li::before { content: ""; position: absolute; top: 7px; left: 0; right: 0; height: 3px; background: var(--border); }
+  .tracker li:first-child::before { left: 8px; }
+  .tracker li:last-child::before { right: auto; width: 8px; }
+  .tracker li.done::before { background: var(--gold); }
+  .t-dot { position: absolute; top: 0; left: 0; width: 17px; height: 17px; border-radius: 50%; background: var(--paper); border: 3px solid var(--border); box-sizing: border-box; z-index: 1; }
+  .done .t-dot { background: var(--gold); border-color: var(--gold); }
+  .done.skipped .t-dot { background: var(--paper); border-color: var(--gold); }
+  .t-label { font-weight: 700; color: var(--muted); padding-right: 8px; }
+  .done .t-label { color: var(--text); }
+  .t-date { font-size: .78rem; color: var(--muted); }
+  @media (max-width: 640px) {
+    .tracker { grid-template-columns: 1fr; gap: 10px; }
+    .tracker li { padding: 0 0 0 28px; }
+    .tracker li::before { top: 0; bottom: -10px; left: 7px; width: 3px; height: auto; right: auto; }
+    .tracker li:last-child::before { display: none; }
+    .tracker li:first-child::before { left: 7px; }
+  }
+  .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .stagechip { background: var(--surface); color: var(--text); font-weight: 700; padding: 6px 14px; border-radius: 999px; box-shadow: inset 0 0 0 2px var(--gold); }
+  .verdict { background: var(--lc); color: var(--lf); font-weight: 700; padding: 6px 14px; border-radius: 999px; }
+  .failchip { background: var(--text); color: var(--paper); font-weight: 700; padding: 6px 14px; border-radius: 999px; text-decoration: none; }
+  .ctl-chip { padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: .9rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+  .ctl-chip::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; }
+  .ctl-chip.p-D::before { background: var(--dem); } .ctl-chip.p-R::before { background: var(--rep); }
+  .oneparty { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: .9rem; background: #fff3c4; color: #5a4300; box-shadow: 0 0 0 2px #e8b931; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .main-col { display: flex; flex-direction: column; gap: 16px; }
+  .main-col h2 { margin: 8px 0 0; }
+  .card.pad h2 { margin-top: 0; }
+  .official summary { cursor: pointer; list-style: none; }
+  .official[open] summary { display: none; }
+  .more { color: var(--accent); font-weight: 600; white-space: nowrap; }
+  .pad { padding: 18px; }
+  .headline { font-size: 1.12rem; font-weight: 600; }
+  .affects { padding-left: 20px; }
+  .small { font-size: .85rem; }
+  .timeline { list-style: none; padding: 0; margin: 0; max-height: 420px; overflow: auto; }
+  .timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: .92rem; }
+  .timeline li:last-child { border-bottom: 0; }
+  .timeline time { color: var(--muted); font-size: .82rem; font-weight: 600; }
+  @media (max-width: 560px) { .timeline li { grid-template-columns: 1fr; gap: 2px; } }
+  .kind { margin: 0 0 6px; font-size: .74rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); }
+  .meant { margin: 0 0 8px; font-size: .9rem; padding: 8px 12px; border-radius: 10px; background: var(--surface-2); }
+  .novote { margin: 0; }
+  .facts dl { margin: 0 0 12px; }
+  .facts dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-top: 10px; }
+  .facts dd { margin: 2px 0 0; }
+  .pdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+  .bg-D { background: var(--dem); } .bg-R { background: var(--rep); } .bg-I { background: var(--ind); }
+  .bi { font-weight: 600; }
+  .links { padding-left: 18px; margin: 0; }
+</style>

@@ -56,6 +56,10 @@ const TOOLS = [
     input_schema: { type: "object", properties: {
       query: { type: "string", description: "Keywords or a bill number, e.g. 'impeach Hegseth' or 'H.R. 9340'. Empty for the most recent." },
       year: { type: "integer", description: "Optional: year of the failed vote." } }, required: ["query"], additionalProperties: false } },
+  { name: "search_bills", description: "Search bills and joint resolutions still pending in the current Congress (introduced but not law yet). Returns up to 8 matches with where each stands (in committee, passed the House, passed both chambers...), the sponsor, and the latest action date. Bills further along come first among equal matches.",
+    input_schema: { type: "object", properties: {
+      query: { type: "string", description: "Keywords, a sponsor's name, or a bill number, e.g. 'farm bill' or 'S. 1234'. Empty for the furthest-along bills." },
+      moving_only: { type: "boolean", description: "Optional: only bills that are out of committee or further." } }, required: ["query"], additionalProperties: false } },
   { name: "search_executive_orders", description: "Search executive orders by keywords, optionally by President's last name. Returns up to 8 matches.",
     input_schema: { type: "object", properties: {
       query: { type: "string" }, president: { type: "string" } }, required: ["query"], additionalProperties: false } },
@@ -143,6 +147,20 @@ async function runTool(env, name, input) {
     return rows.filter((r) => !input.year || r.failed_on.startsWith(String(input.year)))
       .map((r) => ({ r, s: score(terms, [[r.title.toLowerCase(), 3], [r.headline.toLowerCase(), 2], [r.topic.toLowerCase(), 1], [r.bill.toLowerCase().replace(/[. ]/g, ""), 4]]) }))
       .filter((h) => h.s > 0 || !terms.length).sort((a, b) => b.s - a.s || b.r.failed_on.localeCompare(a.r.failed_on)).slice(0, 8).map(({ r }) => r);
+  }
+  if (name === "search_bills") {
+    const rows = await asset(env, "/data/bills.json");
+    const rank = { introduced: 0, reported: 1, passed_one: 2, passed_both: 3, to_president: 4, vetoed: 5 };
+    const terms = words(input.query);
+    const billNo = String(input.query || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    return rows.filter((r) => !input.moving_only || r[3] !== "introduced")
+      .map((r) => ({ r, s: (billNo && r[1].toLowerCase().replace(/[^a-z0-9]/g, "") === billNo ? 50 : 0)
+        + score(terms, [[r[2].toLowerCase(), 3], [r[10].toLowerCase(), 2], [r[6].toLowerCase(), 1], [r[7].toLowerCase(), 2]]) }))
+      .filter((h) => h.s > 0 || !terms.length)
+      .sort((a, b) => b.s - a.s || rank[b.r[3]] - rank[a.r[3]] || b.r[5].localeCompare(a.r[5])).slice(0, 8)
+      .map(({ r }) => ({ url: `/in-congress/${r[0]}/`, bill: r[1], title: r[2], where_it_stands: r[4], latest_action: r[5],
+        topic: r[6] || null, sponsor: `${r[7]} (${r[8]}-${r[9]})`, headline: r[10] || null, cosponsors_from_both_parties: !!r[11],
+        recorded_votes: r[12], not_law_yet: true }));
   }
   if (name === "search_executive_orders") {
     const rows = await asset(env, "/data/orders.json");
