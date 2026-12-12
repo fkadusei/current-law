@@ -1,0 +1,32 @@
+{
+ "headline": "The SPUR Act would require federal agencies to report how many first-time small business prime contractors come from certain groups.",
+ "what_it_does": "This bill would add a new item to the yearly scorecard that tracks how well federal agencies contract with small businesses. Agencies would have to report how many small businesses got a prime (direct) federal contract for the first time. The count would cover businesses owned by service-disabled veterans, HUBZone businesses, businesses owned by socially and economically disadvantaged people, and businesses owned by women. It passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies",
+   "how": "They would have to track and report new data on first-time prime contract winners in their annual small business scorecard."
+  },
+  {
+   "group": "Small businesses owned by service-disabled veterans",
+   "how": "Their first-time prime contract wins would be counted and reported on agency scorecards."
+  },
+  {
+   "group": "HUBZone small businesses (businesses in historically underused business zones)",
+   "how": "Their first-time prime contract wins would be counted and reported on agency scorecards."
+  },
+  {
+   "group": "Small businesses owned by socially and economically disadvantaged individuals",
+   "how": "Their first-time prime contract wins would be counted and reported on agency scorecards."
+  },
+  {
+   "group": "Women-owned small businesses",
+   "how": "Their first-time prime contract wins would be counted and reported on agency scorecards."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

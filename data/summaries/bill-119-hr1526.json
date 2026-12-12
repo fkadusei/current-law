@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would limit federal district court injunctions so they apply only to the parties in a specific case, not nationwide to everyone.",
+ "what_it_does": "This bill would limit the power of federal district courts to issue injunctions, which are court orders that stop or require an action. A district court could issue an injunction only if it applied to the parties in the case before that court. This would stop district courts from issuing orders that block a law or government action for people who are not part of the lawsuit. The bill passed the House and is waiting in the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "People and groups who sue the federal government or others in district court",
+   "how": "A court order they win would protect only the parties in their case, not others in a similar situation."
+  },
+  {
+   "group": "People who are not part of a lawsuit but are affected by the same law or policy",
+   "how": "They could no longer rely on another person's district court case to block a rule for them and might need to bring their own case."
+  },
+  {
+   "group": "Federal district court judges",
+   "how": "They would not be allowed to issue injunctions that reach beyond the parties in the case before them."
+  },
+  {
+   "group": "Federal agencies and the executive branch",
+   "how": "Their policies could no longer be blocked nationwide by a single district court injunction, only as applied to the parties who sued."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

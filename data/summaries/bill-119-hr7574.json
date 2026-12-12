@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require Homeland Security to plan a reorganization of an intelligence outreach office and freeze its growth until then.",
+ "what_it_does": "The bill would require the Department of Homeland Security (DHS) to write a plan to reorganize its Engagement, Liaison, and Outreach (ELO) Office, which helps share intelligence with partners, and send it to Congress. The plan would have to identify positions, programs, or functions that are redundant or not essential and explain how they would be handled. It would also move ELO's essential work and staff into the Partner Engagement directorate of DHS's intelligence office and improve coordination with priority law enforcement agencies. Until DHS sends the plan and certifies it is being carried out, DHS could not expand ELO's staff, budget, or programs, or create new offices that duplicate its mission without approval from Congress.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security intelligence staff",
+   "how": "Employees in the ELO Office could see their jobs reviewed, moved, or cut as part of the reorganization."
+  },
+  {
+   "group": "State, local, tribal, and territorial law enforcement agencies",
+   "how": "The way DHS shares intelligence and coordinates with these agencies could change under the reorganized structure."
+  },
+  {
+   "group": "Private sector and international partners of DHS intelligence",
+   "how": "Their contacts and information-sharing relationships with DHS could be shifted to a different part of the department."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

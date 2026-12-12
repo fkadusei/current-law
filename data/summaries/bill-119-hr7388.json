@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would have GSA recommend federal building projects that could use private partnerships and other financing to cut costs.",
+ "what_it_does": "The General Services Administration (GSA) would hold meetings with private commercial and federal real estate experts, and state experts if available, to find ways to pay for building, renovating, or preparing to sell federal buildings at lower cost to the government. GSA would then send the President and Congress recommendations on which public-private partnerships and other financing methods fit best. It would also publish these recommendations and a list of recommended projects on its website. Projects on the list would have to meet certain criteria, such as moving federal agencies out of costly, inefficient, or underused spaces that GSA plans to sell or get rid of once they are empty.",
+ "who_it_affects": [
+  {
+   "group": "General Services Administration",
+   "how": "GSA would have to hold expert meetings and publish financing recommendations and a list of recommended building projects."
+  },
+  {
+   "group": "Private commercial real estate experts and firms",
+   "how": "They would be consulted on financing ideas and could become partners in federal building projects."
+  },
+  {
+   "group": "State real estate experts",
+   "how": "Those with experience using private money for public buildings would be included in GSA's meetings if available."
+  },
+  {
+   "group": "Federal agencies in costly or underused buildings",
+   "how": "They could be recommended for consolidation or relocation so GSA can sell or dispose of their current spaces."
+  },
+  {
+   "group": "Congress and the President",
+   "how": "They would receive GSA's recommendations and project list."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

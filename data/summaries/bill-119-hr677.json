@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let people appealing Interior Department land decisions ask for a faster ruling, with court review if the deadline is missed.",
+ "what_it_does": "This bill would let anyone appealing a Department of the Interior decision to the Interior Board of Land Appeals ask in writing for a faster review. The board would then have to issue a final decision within six months of that request, but that deadline could not fall earlier than 18 months after the appeal was first filed. If the board missed the deadline, Interior's original decision would count as a final agency action, and a court could review it fresh, without deferring to the agency's view. It would apply to appeals already pending and to new ones.",
+ "who_it_affects": [
+  {
+   "group": "People, companies, and groups appealing Interior decisions about public lands and natural resources",
+   "how": "They could request a faster decision and, if the board ran late, take the case to federal court for a fresh review."
+  },
+  {
+   "group": "Interior Board of Land Appeals",
+   "how": "It would face firm deadlines to decide appeals when a party asks for expedited review."
+  },
+  {
+   "group": "Federal courts",
+   "how": "They could receive more cases challenging Interior decisions when the board misses its deadline, and would review them without deferring to the agency."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; it would then cover appeals already pending and those filed afterward.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

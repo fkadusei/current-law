@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the FCC to publish a yearly list of its license holders that have ownership ties to China, Iran, North Korea, or Russia.",
+ "what_it_does": "The Federal Communications Commission (FCC) would have to publish a list each year of companies holding FCC licenses or other approvals that have certain ties to China, Iran, North Korea, or Russia. For undersea cable licenses and licenses won at auction, the list would include companies partly owned by those governments or companies based there, or found by a national security agency to be controlled by them. For all other FCC licenses, the FCC would first write rules to collect ownership information, then add companies with that kind of foreign ownership to the list.",
+ "who_it_affects": [
+  {
+   "group": "Companies holding FCC licenses or authorizations",
+   "how": "They could be required to report their ownership details to the FCC and could appear on a public list if they have qualifying ties to the named countries."
+  },
+  {
+   "group": "Operators of undersea communications cables",
+   "how": "Those with qualifying ownership or control links to China, Iran, North Korea, or Russia would be named on the FCC's yearly public list."
+  },
+  {
+   "group": "Companies and governments of China, Iran, North Korea, and Russia",
+   "how": "Their voting or ownership stakes in FCC license holders would be made public."
+  },
+  {
+   "group": "Federal Communications Commission",
+   "how": "The agency would have to write new ownership-reporting rules and publish the list every year."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

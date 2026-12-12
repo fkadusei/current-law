@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would change how a Homeland Security program that detects nuclear and radiological threats picks its partner cities and measures results.",
+ "what_it_does": "The bill would require the Homeland Security office that runs the Securing the Cities program to set performance goals and milestones and track progress against them. Right now the program can only partner with cities that FEMA labels high-risk urban areas. Instead, the office would choose partner areas itself, based on each area's ability to prepare and respond and its risk of a nuclear or radiological attack. The office would also have to report to Congress within two years on participation, performance, and planned changes.",
+ "who_it_affects": [
+  {
+   "group": "Cities, counties, and regions in the Securing the Cities program",
+   "how": "Which areas can join the program would depend on a new Homeland Security designation based on risk and response ability, not on FEMA's high-risk urban area list."
+  },
+  {
+   "group": "Local police, fire, and emergency response agencies",
+   "how": "Agencies in areas that are newly chosen, or no longer chosen, could gain or lose federal help with detecting nuclear and radiological materials."
+  },
+  {
+   "group": "Department of Homeland Security's Countering Weapons of Mass Destruction Office",
+   "how": "The office would have to create performance measures, track results, pick partner areas, and send a report to Congress within two years."
+  },
+  {
+   "group": "Congress",
+   "how": "Lawmakers would receive a report on how the program is performing and any plans to change it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. The report to Congress would be due within two years after it becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

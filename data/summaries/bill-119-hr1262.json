@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would expand FDA tools for children's rare disease and cancer drug research and extend related programs.",
+ "what_it_does": "The bill would let the FDA require testing of new cancer drugs for children in combination with already-approved drugs, under certain conditions, and would let the FDA take enforcement action against drug companies that fail to complete required children's studies without due diligence. It would renew the FDA's ability to give priority review vouchers to companies that develop treatments for rare childhood diseases, through September 30, 2029, and would extend certain National Institutes of Health funding for children's research through fiscal year 2027. It would also write into law that the seven-year sales protection for rare-disease (orphan) drugs blocks approval of the same drug only for the same approved use, not for every use for that disease, reversing the effect of a court ruling.",
+ "who_it_affects": [
+  {
+   "group": "Children with cancer or rare diseases and their families",
+   "how": "They could see more research on drugs and drug combinations designed for children."
+  },
+  {
+   "group": "Drug companies",
+   "how": "They would face possible FDA enforcement for not completing required children's studies, could keep earning priority review vouchers for rare childhood disease treatments, and would have orphan drug sales protection limited to the specific approved use."
+  },
+  {
+   "group": "Makers of rare-disease (orphan) drugs and competitors",
+   "how": "Other companies could get approval to sell the same drug for a different use for the same disease while a seven-year protection period is in effect."
+  },
+  {
+   "group": "Researchers funded by the National Institutes of Health",
+   "how": "Certain funding for priority children's research would continue through fiscal year 2027."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, the priority review voucher program would run through September 30, 2029, and the NIH pediatric research funding would run through fiscal year 2027.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

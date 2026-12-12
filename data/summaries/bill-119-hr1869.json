@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require the Justice Department to set up a team in its Criminal Division to go after trade-related crimes.",
+ "what_it_does": "This bill is not law; it passed the House and is now in the Senate. If it became law, it would require the Department of Justice to create a task force, program, or similar group within its Criminal Division. That group would investigate and prosecute crimes related to international trade. The official summary does not give further details, such as which specific crimes are covered or how much money would be spent.",
+ "who_it_affects": [
+  {
+   "group": "Department of Justice",
+   "how": "The department's Criminal Division would have to set up a dedicated structure to investigate and prosecute trade-related crimes."
+  },
+  {
+   "group": "People and companies involved in importing and exporting goods",
+   "how": "Those suspected of breaking trade laws could face more focused federal criminal investigation and prosecution."
+  },
+  {
+   "group": "US manufacturers and workers",
+   "how": "The bill's title says it aims to protect American industry and labor from international trade crimes, though the summary does not describe direct effects on them."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

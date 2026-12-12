@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would set deadlines and add help, outreach, and oversight for federal benefit claims for public safety officers hurt or killed on duty.",
+ "what_it_does": "The bill would require the Justice Department's Bureau of Justice Assistance to tell claimants about any missing information within 90 days and generally decide eligibility within 270 days of a completed claim under the Public Safety Officers' Benefits program. If a public agency does not hand over needed records within 30 days of a request, the bureau would have to use its subpoena power to get them. The bureau would also have to do ongoing outreach about the program, report whether claim delays came from the claimant or a public agency, and carry out recommendations from a 2024 Government Accountability Office report. The Government Accountability Office would audit claims pending more than one year every year.",
+ "who_it_affects": [
+  {
+   "group": "Public safety officers disabled in the line of duty",
+   "how": "Their claims for disability benefits would face set deadlines for notices about missing information and for eligibility decisions."
+  },
+  {
+   "group": "Survivors of public safety officers killed in the line of duty",
+   "how": "Their claims for death and education benefits would be handled under the new deadlines, with more outreach and claims help."
+  },
+  {
+   "group": "Police, fire, and other public agencies that employ officers",
+   "how": "They could be subpoenaed if they do not provide needed claim documents within 30 days of a request."
+  },
+  {
+   "group": "Department of Justice's Bureau of Justice Assistance",
+   "how": "It would have to meet processing deadlines, do outreach, report on causes of delays, and adopt the 2024 Government Accountability Office recommendations."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to audit claims pending more than one year every year."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would let more service members, veterans' families, and caregivers stay free at VA Fisher Houses during medical care.",
+ "what_it_does": "Fisher Houses are places where the VA gives free lodging to veterans and others while they get medical treatment or go with someone who is. This bill would let the VA offer Fisher House rooms, when space is open, to more people who must travel far for care at a VA or non-VA facility. It would also extend through July 31, 2033, an existing limit on pension payments for certain veterans who are in a hospital or other institution. The bill passed the House and is now with the Senate Committee on Veterans' Affairs.",
+ "who_it_affects": [
+  {
+   "group": "Active-duty members of the uniformed services",
+   "how": "They could stay free at a Fisher House, if space is available, when they must travel a long way for medical care."
+  },
+  {
+   "group": "Family members and others traveling with active-duty service members",
+   "how": "They could stay at a Fisher House while going with an active-duty member who is getting care."
+  },
+  {
+   "group": "Veterans and their families when a family member needs care",
+   "how": "They could stay at a Fisher House when they must travel far for a veteran's family member to receive care."
+  },
+  {
+   "group": "Families of active-duty service members who need care",
+   "how": "Service members, their families, and others could stay at a Fisher House when a service member's family member must travel far for treatment."
+  },
+  {
+   "group": "Veterans receiving VA pensions who are hospitalized or in an institution",
+   "how": "An existing limit on their pension amounts would continue through July 31, 2033."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, the pension limit for certain hospitalized or institutionalized veterans would be extended through July 31, 2033.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

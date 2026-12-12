@@ -1,0 +1,28 @@
+{
+ "headline": "Pending House-passed bill would bar Hamas and Palestinian Islamic Jihad members and people tied to the October 7, 2023 attacks from U.S. immigration benefits.",
+ "what_it_does": "This bill would block members of Hamas or Palestinian Islamic Jihad, and anyone who took part in or helped carry out the October 7, 2023 attacks on Israel, from being admitted to the United States. It would widen an existing ban on PLO officers and spokespeople so that all PLO members would be barred. People who took part in or helped the October 7 attacks could not seek asylum, protection from being deported to a country where they would face danger, or other immigration relief. The Department of Homeland Security would have to report to Congress each year how many people were found inadmissible or deportable because of the attacks.",
+ "who_it_affects": [
+  {
+   "group": "Members of Hamas or Palestinian Islamic Jihad",
+   "how": "They would be barred from being admitted into the United States."
+  },
+  {
+   "group": "People who took part in or helped carry out the October 7, 2023 attacks on Israel",
+   "how": "They would be barred from entry and could not seek asylum, protection from deportation to danger, or other immigration relief."
+  },
+  {
+   "group": "Members of the Palestine Liberation Organization (PLO)",
+   "how": "All members, not just officers, representatives, and spokespeople, would be barred from admission into the United States."
+  },
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would have to send Congress a yearly report on how many people were found inadmissible or deportable because of the October 7 attacks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

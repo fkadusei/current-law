@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would have federal agencies test a system that drops disposable containers of water or fire retardant on wildfires.",
+ "what_it_does": "The Forest Service and the Department of the Interior would have to jointly evaluate the container aerial firefighting system. This system drops disposable containers filled with water or fire retardant from aircraft, which could let more types of aircraft help fight wildfires. The agencies would study how well it works to slow and put out wildfires and report their findings to Congress.",
+ "who_it_affects": [
+  {
+   "group": "Forest Service and Department of the Interior",
+   "how": "They would have to carry out the evaluation together and send a report on the results to Congress."
+  },
+  {
+   "group": "Wildland firefighters and aviation crews",
+   "how": "They could eventually use this system if the evaluation leads to its adoption, though the bill itself only requires a study."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive a report on whether the system is useful for fighting wildfires."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

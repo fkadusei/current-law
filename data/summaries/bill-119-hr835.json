@@ -1,0 +1,36 @@
+{
+ "headline": "Bill would give a one-time federal grant to the 9/11 Memorial & Museum in New York, with free-admission conditions.",
+ "what_it_does": "The Department of Homeland Security would give a one-time grant to the nonprofit that runs the National September 11 Memorial & Museum in New York City. The money could be used only to run, secure, and maintain the memorial and museum. To get the grant, the nonprofit would have to offer free admission to certain groups, hold free hours for the public at least once a week, and allow yearly federal audits of its finances. The summary does not state the grant amount.",
+ "who_it_affects": [
+  {
+   "group": "Nonprofit that operates the National September 11 Memorial & Museum",
+   "how": "It would receive a one-time federal grant but would have to meet free-admission rules and accept annual federal audits."
+  },
+  {
+   "group": "Active-duty and retired members of the Armed Forces",
+   "how": "They would get free admission to all memorial and museum facilities."
+  },
+  {
+   "group": "Registered first responders to the September 11, 2001 attacks",
+   "how": "They would get free admission to all memorial and museum facilities."
+  },
+  {
+   "group": "Family members of victims of the September 11 attacks",
+   "how": "They would get free admission to all memorial and museum facilities."
+  },
+  {
+   "group": "General public visiting the memorial and museum",
+   "how": "They would have dedicated free admission hours at least once a week."
+  },
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would be responsible for awarding the grant."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

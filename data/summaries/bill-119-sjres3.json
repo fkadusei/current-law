@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed resolution would cancel an IRS rule requiring decentralized finance (DeFi) platforms to report digital asset sales to the IRS.",
+ "what_it_does": "This resolution would use the Congressional Review Act to cancel an IRS rule issued on December 30, 2024. That rule generally requires those who carry out decentralized finance (DeFi) transactions to report certain information about digital asset sales, such as cryptocurrency sales, to the IRS. If the rule is canceled, those reporting requirements would not apply. Under the Congressional Review Act, the IRS also could not issue a substantially similar rule without new approval from Congress.",
+ "who_it_affects": [
+  {
+   "group": "Decentralized finance (DeFi) platforms and service providers",
+   "how": "They would no longer have to report certain information about users' digital asset sales to the IRS under this rule."
+  },
+  {
+   "group": "People who buy and sell cryptocurrency or other digital assets through DeFi platforms",
+   "how": "Information about their sales would no longer be reported to the IRS by these platforms under this rule, though they would still owe any taxes due."
+  },
+  {
+   "group": "The Internal Revenue Service",
+   "how": "It would not receive these reports and could not issue a substantially similar rule without new action by Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

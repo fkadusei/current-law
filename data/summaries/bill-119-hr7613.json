@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would require more military and civilian aircraft to use ADS-B tracking technology and would tighten helicopter safety rules near Washington, DC.",
+ "what_it_does": "The bill would require the Defense Department to have its helicopters broadcast their location using ADS-B Out by default in U.S. airspace, unless doing so would harm operational security. By the end of 2031, most military aircraft, and civil aircraft that already must have ADS-B Out, would also need ADS-B In, which lets pilots receive location and weather data from other aircraft. The FAA would have to limit how long air traffic control supervisors stay on position, promptly notify those involved in certain near-miss incidents, and review helicopter routes around Reagan Washington National Airport. This description is based on the House committee version; the House and Senate passed different versions, and the final text may differ.",
+ "who_it_affects": [
+  {
+   "group": "Military helicopter crews and the Defense Department",
+   "how": "They would generally have to broadcast aircraft location with ADS-B Out, and special-mission helicopters in the DC area that are exempt would face a safety risk review."
+  },
+  {
+   "group": "Owners and operators of civil aircraft that must already carry ADS-B Out",
+   "how": "They would need to install ADS-B In equipment by December 31, 2031, under FAA rules."
+  },
+  {
+   "group": "Air traffic control supervisors",
+   "how": "The FAA would set limits on how long they can work on position."
+  },
+  {
+   "group": "Pilots and operators involved in near-miss incidents",
+   "how": "The FAA would have to notify them in a timely way about certain close calls."
+  },
+  {
+   "group": "Helicopter operators and travelers around Reagan Washington National Airport",
+   "how": "Helicopter routes near the airport would be evaluated and could be changed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, the ADS-B In equipment deadlines for military and civil aircraft would be December 31, 2031.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

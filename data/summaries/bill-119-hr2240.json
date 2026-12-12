@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would require the Justice Department to report on targeted attacks on police and on mental health resources for officers.",
+ "what_it_does": "If it became law, this bill would require the Department of Justice to write reports on targeted attacks against law enforcement officers. It would also have the department study whether these attacks could be added to existing crime reporting systems. Finally, it would require a report on what mental health resources are available to law enforcement officers. The bill passed the House and is now waiting in the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "Law enforcement officers",
+   "how": "Targeted attacks against them and the mental health resources available to them would be studied and reported on by the Justice Department."
+  },
+  {
+   "group": "Department of Justice",
+   "how": "It would be required to gather information and produce reports on attacks against officers, crime data systems, and officer mental health resources."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require Medicare Advantage plans to handle prior authorization electronically and publicly report approval rates and response times.",
+ "what_it_does": "This bill would require Medicare Advantage plans to set up an electronic system for prior authorization, which is when a plan must approve care before a patient gets it. Plans would have to send yearly data to the Centers for Medicare & Medicaid Services (CMS), such as the share of requests approved and average response time, and CMS would publish it. Plans would also have to meet CMS standards for how quickly and how well they make these decisions. CMS and a federal health technology office would publish a report on the plan data, whether real-time decisions are possible, and how decisions made with artificial intelligence affect patients' access to care.",
+ "who_it_affects": [
+  {
+   "group": "Seniors and others enrolled in Medicare Advantage plans",
+   "how": "They could see faster, more standardized prior authorization decisions and could look up public data on how their plan handles requests."
+  },
+  {
+   "group": "Medicare Advantage insurance companies",
+   "how": "They would have to run electronic prior authorization systems, meet CMS timeliness and quality standards, and report yearly approval and response-time data."
+  },
+  {
+   "group": "Doctors, hospitals, and other health care providers who treat Medicare Advantage patients",
+   "how": "They would submit prior authorization requests through electronic systems that meet set standards."
+  },
+  {
+   "group": "Centers for Medicare & Medicaid Services and the Office of the National Coordinator for Health Information Technology",
+   "how": "They would set standards, publish plan data, and write a report that includes how artificial intelligence affects patient access."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

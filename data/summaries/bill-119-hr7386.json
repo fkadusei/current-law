@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would extend the FirstNet first responder broadband program through 2037 and place it under closer Commerce Department control.",
+ "what_it_does": "The bill would keep the First Responder Network Authority, which oversees a nationwide broadband network for police, firefighters, and other first responders, running through fiscal year 2037. It would end the Authority's independent status, put a new associate administrator at the National Telecommunications and Information Administration (NTIA) in charge of its operations, and require NTIA approval for most of its actions. The company that runs the network (currently AT&T) would have to report outages within 30 minutes, give users a tool to check network status, and submit a disaster recovery plan every five years. NTIA would have to brief Congress yearly and report on cybersecurity and how many agencies use the network.",
+ "who_it_affects": [
+  {
+   "group": "First responders and public safety agencies that use FirstNet",
+   "how": "They would get a network status tool to track outages, and the network operator would face new disaster recovery planning rules."
+  },
+  {
+   "group": "The company operating FirstNet (currently AT&T)",
+   "how": "It would have to report outages within 30 minutes, submit a disaster recovery plan for approval every five years, and have its performance reviewed in yearly audits."
+  },
+  {
+   "group": "The First Responder Network Authority and its Board",
+   "how": "The Authority would lose its independent status and need NTIA approval for most actions, and its Board would need at least five members with public safety experience instead of three."
+  },
+  {
+   "group": "The National Telecommunications and Information Administration",
+   "how": "It would gain a new associate administrator to run FirstNet operations and would have to give Congress yearly briefings and reports."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to report to Congress within seven years on what to do about the Authority's planned end in 2037."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, the Authority would be extended through fiscal year 2037, and a GAO report would be due within seven years after enactment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

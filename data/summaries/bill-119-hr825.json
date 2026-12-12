@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would bar people convicted of COVID-19 loan fraud, and businesses tied to them, from most Small Business Administration aid.",
+ "what_it_does": "This bill would stop people convicted of financial misconduct or false statements involving certain COVID-19 relief programs from getting financial help from the Small Business Administration (SBA). Covered programs include Paycheck Protection Program loans, Restaurant Revitalization Fund grants, and Shuttered Venue Operators grants. The ban would also apply to small businesses with an owner, officer, director, or key employee who has such a conviction. SBA disaster loans would not be affected. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "People convicted of crimes involving COVID-19 relief loans or grants",
+   "how": "They would no longer be able to receive SBA financial assistance, except disaster loans."
+  },
+  {
+   "group": "Small businesses with an owner, officer, director, or key employee convicted of such crimes",
+   "how": "These businesses would be barred from most SBA financial assistance, except disaster loans."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to deny non-disaster financial assistance to these people and businesses."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

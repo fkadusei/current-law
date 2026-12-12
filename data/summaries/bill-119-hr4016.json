@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would fund the Department of Defense's military activities for fiscal year 2026.",
+ "what_it_does": "This bill would provide money for the Department of Defense for fiscal year 2026, covering military pay, operations and maintenance, buying equipment, and research and testing. It would also fund the Defense Health Program, destruction of chemical weapons, anti-drug efforts, the DOD Inspector General, and some intelligence agency accounts. It would not cover military construction, military family housing, Army Corps of Engineers civil works, or nuclear warheads, which are handled in other bills. It would also set rules and limits on how the money can be spent.",
+ "who_it_affects": [
+  {
+   "group": "Active-duty service members and military personnel",
+   "how": "Their pay and related personnel costs would be funded through the Military Personnel accounts."
+  },
+  {
+   "group": "Military members, retirees, and families who use military health care",
+   "how": "The Defense Health Program that provides their medical care would receive funding."
+  },
+  {
+   "group": "Defense contractors and research organizations",
+   "how": "Money for buying weapons and equipment and for research, development, testing, and evaluation would flow through this bill."
+  },
+  {
+   "group": "CIA retirees and employees with disabilities covered by the CIA retirement system",
+   "how": "The Central Intelligence Agency Retirement and Disability System Fund would receive funding."
+  },
+  {
+   "group": "Intelligence community agencies",
+   "how": "The Intelligence Community Management Account would be funded."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the funding would apply to fiscal year 2026.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

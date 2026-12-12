@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would require the SEC to study and update how it defines \"small entities\" so more businesses could qualify for lighter rule treatment.",
+ "what_it_does": "The bill would require the Securities and Exchange Commission (SEC) to review its current definition of a \"small entity\" under its rules. The SEC would have to give Congress detailed recommendations on changing that definition to reduce unnecessary burdens on small entities and to cover more of them. The SEC would then have to revise its rules to carry out those recommendations. It would also have to adjust the dollar amounts in the definition for inflation every five years.",
+ "who_it_affects": [
+  {
+   "group": "Small businesses and other small entities regulated by the SEC",
+   "how": "More of them could count as \"small entities,\" which affects how the SEC weighs the impact of its rules on them."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "The agency would have to study the definition, send recommendations to Congress, update its rules, and adjust dollar limits for inflation every five years."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

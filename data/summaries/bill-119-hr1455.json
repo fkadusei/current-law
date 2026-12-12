@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would write the federal Institute for Telecommunication Sciences into law and add a focus on finding trapped people.",
+ "what_it_does": "The bill would give the Institute for Telecommunication Sciences (ITS) formal standing in federal law. ITS is the research and engineering arm of the National Telecommunications and Information Administration, a part of the Commerce Department. The bill would also direct ITS to start an effort to help develop emergency communication and tracking tools for locating people trapped in places like underground mines, where regular radio signals do not work well. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Institute for Telecommunication Sciences staff and researchers",
+   "how": "Their office would be set up in law by Congress instead of resting only on existing agency authority."
+  },
+  {
+   "group": "Underground miners and others who work in confined spaces",
+   "how": "They could benefit from new tools for communicating and being located during emergencies."
+  },
+  {
+   "group": "Emergency responders and rescue teams",
+   "how": "They could gain better technology for finding and talking with people trapped where normal radios fail."
+  },
+  {
+   "group": "Companies that develop communication and tracking technology",
+   "how": "They could be involved in or affected by the new federal effort to support these technologies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

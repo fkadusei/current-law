@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require the VA to plan and adopt automated tools to speed up processing of veterans' and survivors' benefit claims.",
+ "what_it_does": "The bill would require the Department of Veterans Affairs (VA) to send Congress a plan for an automation tool that gathers veterans' records, compiles evidence, supports decisions, shares information with other federal agencies, and helps write letters about claims. Within one year of that plan, every VA office that handles pension or survivor benefit claims would need a tool that at least helps write claim letters. The VA would also need systems that alert a claims worker when payments for a veteran's child change or when education aid goes to a veteran's child. The VA would also have to plan how to make sure documents uploaded to its benefits system are labeled correctly.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who file benefit claims",
+   "how": "Their claims would be processed using more automated tools for gathering records and evidence."
+  },
+  {
+   "group": "Survivors and families of veterans receiving pension or survivor benefits",
+   "how": "Offices handling their claims would be required to have automation tools that help generate claim letters."
+  },
+  {
+   "group": "Veterans' children who receive dependency payments or VA education aid",
+   "how": "A VA claims worker would be alerted and assigned to review cases when these payments change or are made."
+  },
+  {
+   "group": "VA claims processors",
+   "how": "They would work with new automation tools and assigned alerts for certain dependent and education payments."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, pension and survivor claims offices would need a letter-writing automation tool within one year after the VA submits its automation plan to Congress.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

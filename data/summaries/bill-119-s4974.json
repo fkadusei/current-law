@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would let the FDA order destruction of unsafe imported goods and share more food safety information with states and localities.",
+ "what_it_does": "The bill would let the FDA order that certain refused imports be destroyed instead of sent back out of the country, if they break federal law and pose a significant public health concern. Owners would get notice and a chance to respond, and would have to destroy the items within 90 days at their own cost. The FDA would also be allowed to share unredacted food safety information, including some protected business information during a food safety incident, with state, local, tribal, and territorial officials. U.S. food facilities would become eligible for voluntary third-party audits, and the FDA could use audit results to help decide where to focus inspections.",
+ "who_it_affects": [
+  {
+   "group": "Importers and owners of goods refused entry at the border",
+   "how": "They could be ordered to destroy unsafe food, drugs, medical devices, cosmetics, or tobacco products within 90 days at their own expense, instead of shipping them elsewhere."
+  },
+  {
+   "group": "State, local, tribal, and territorial health officials",
+   "how": "They could receive fuller FDA information on foodborne illness tracking, recalls, and outbreaks."
+  },
+  {
+   "group": "Food companies",
+   "how": "Some of their normally protected business information could be shared with other government officials during a food safety incident."
+  },
+  {
+   "group": "U.S. food facilities",
+   "how": "They could choose to get third-party audits, and the results could affect how the FDA prioritizes inspections."
+  },
+  {
+   "group": "Consumers",
+   "how": "The FDA would have more tools aimed at keeping unsafe imported products out of the U.S. market and tracking food safety problems."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

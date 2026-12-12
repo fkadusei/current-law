@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would end DC's Judicial Nomination Commission and let the President pick DC local court judges and chief judges without its input.",
+ "what_it_does": "Right now, a DC commission recommends people to the President for judge jobs on DC's Superior Court and Court of Appeals, and the Senate must confirm them. The commission also chooses the chief judges of those two courts. This bill would end the commission and its role in nominations. The President would appoint the chief judges instead.",
+ "who_it_affects": [
+  {
+   "group": "The President",
+   "how": "The President would choose nominees for DC's local courts without commission recommendations and would appoint the chief judges of those courts."
+  },
+  {
+   "group": "Members of the DC Judicial Nomination Commission",
+   "how": "The commission would be terminated, ending its role in recommending judges and choosing chief judges."
+  },
+  {
+   "group": "Judges and candidates for judge on DC's Superior Court and Court of Appeals",
+   "how": "They would be selected for nomination and for chief judge posts through a different process than today."
+  },
+  {
+   "group": "US Senate",
+   "how": "The Senate would still confirm DC local court judges, but nominees would no longer come from a commission's recommendations."
+  },
+  {
+   "group": "DC residents",
+   "how": "The judges who hear their local cases would be chosen through a process without the DC commission."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

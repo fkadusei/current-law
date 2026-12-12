@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the IRS to tell taxpayers what information it plans to seek from third parties and give them time to respond first.",
+ "what_it_does": "Right now, the IRS must warn a taxpayer at least 45 days before it may contact others, such as an employer or bank, about the taxpayer's taxes, but it does not have to say what it is looking for. This bill would require the IRS to list each item of information it plans to ask a third party for, if it has not already asked the taxpayer and the taxpayer could reasonably provide it. The taxpayer would get at least 45 days, or more if requested and found reasonable, to respond before the IRS contacts the third party. This would not apply if the IRS decides it needs the information from the third party.",
+ "who_it_affects": [
+  {
+   "group": "Taxpayers being examined or contacted by the IRS",
+   "how": "They would learn what specific information the IRS wants and get at least 45 days to provide it themselves before the IRS asks someone else."
+  },
+  {
+   "group": "Employers, banks, and other third parties",
+   "how": "They might be contacted less often by the IRS if taxpayers provide the requested information directly."
+  },
+  {
+   "group": "The IRS",
+   "how": "It would have to list the specific information sought in its notices and wait for the taxpayer's response period before contacting third parties, unless an exception applies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

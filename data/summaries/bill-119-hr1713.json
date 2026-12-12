@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would have a federal security panel review certain farmland purchases by people or companies from China, North Korea, Russia, or Iran.",
+ "what_it_does": "The bill would change the Committee on Foreign Investment in the United States (CFIUS), a federal panel that checks foreign investments for national security risks. When the Department of Agriculture (USDA) flags certain farmland purchases by foreign buyers from China, North Korea, Russia, or Iran, CFIUS would have to decide whether the deal falls under its authority and whether to start a national security review or take other action. The Secretary of Agriculture would also join CFIUS for deals involving farmland, farm biotechnology, or the farm industry, such as transporting, storing, and processing farm goods. The bill has passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Buyers from China, North Korea, Russia, or Iran acquiring US farmland",
+   "how": "Their farmland purchases that must be reported to USDA could be referred for a national security review by CFIUS."
+  },
+  {
+   "group": "US farmland owners and sellers",
+   "how": "Sales to buyers from these four countries could face added federal review."
+  },
+  {
+   "group": "Foreign investors in US agriculture businesses",
+   "how": "Deals involving farm biotechnology, transportation, storage, or processing would be reviewed with the Secretary of Agriculture taking part in CFIUS."
+  },
+  {
+   "group": "US Department of Agriculture",
+   "how": "USDA would refer certain flagged farmland deals to CFIUS, working with intelligence agencies, and its Secretary would join CFIUS for farm-related cases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

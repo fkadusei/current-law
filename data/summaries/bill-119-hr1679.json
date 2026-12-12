@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require a federal review of how well the U.S. attracts foreign investment from companies based in trusted countries.",
+ "what_it_does": "The bill would require the Commerce Department and the Government Accountability Office to study how competitive the U.S. is at drawing foreign direct investment from responsible companies based in trusted countries. The review would also look at foreign trade barriers that U.S. advanced technology firms face in the global digital economy. It would examine the economic impact of foreign investment, trends in cross-border investment and data flows, and how well current federal policies and efforts support that investment. Commerce would then report its findings along with recommendations for attracting more foreign investment.",
+ "who_it_affects": [
+  {
+   "group": "Department of Commerce and Government Accountability Office",
+   "how": "They would have to carry out the review and Commerce would have to report findings and recommendations."
+  },
+  {
+   "group": "Foreign companies based in trusted countries that invest or may invest in the U.S.",
+   "how": "Federal policies affecting their investment in the U.S. would be studied, which could lead to future recommendations."
+  },
+  {
+   "group": "U.S. advanced technology companies",
+   "how": "Trade barriers they face abroad in the digital economy would be reviewed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

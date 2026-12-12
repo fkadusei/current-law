@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would make daylight saving time permanent year-round, ending the twice-a-year clock change.",
+ "what_it_does": "This bill would make daylight saving time the new, permanent standard time across the country, so clocks would no longer \"fall back\" in the autumn. States with areas that do not currently observe daylight saving time could choose which standard time those areas use. The bill passed the House and is now waiting in a Senate committee; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "People living in states that change their clocks twice a year",
+   "how": "They would stop changing clocks and would stay on daylight saving time all year, which means later sunrises and sunsets in winter."
+  },
+  {
+   "group": "People in states or areas that skip daylight saving time, such as Arizona and Hawaii",
+   "how": "Their states could choose which standard time to use in those areas."
+  },
+  {
+   "group": "Businesses, airlines, and transportation companies",
+   "how": "They would need to adjust schedules and systems to a single year-round time instead of two seasonal changes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

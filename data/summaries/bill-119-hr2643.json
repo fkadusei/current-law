@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would require sanctions on Haitian gang leaders and on Haitian political and business elites with direct ties to gangs.",
+ "what_it_does": "The bill would require the State Department to send Congress regular reports on ties between criminal gangs and powerful political and business figures in Haiti. Each report would list major gangs and their leaders, plus Haitian elites with direct links to gangs and any groups they control. The President would have to block U.S. visas for, and freeze U.S.-based property of, the people and entities on the list. People who break or try to break the sanctions rules could face civil and criminal penalties.",
+ "who_it_affects": [
+  {
+   "group": "Leaders of major criminal gangs in Haiti",
+   "how": "They would be named in reports to Congress and face U.S. visa bans and frozen property."
+  },
+  {
+   "group": "Current and former Haitian government officials, their senior staff, and political party leaders with direct gang ties",
+   "how": "They could be listed and barred from entering the U.S., with their U.S.-linked property frozen."
+  },
+  {
+   "group": "Board members, officers, and executives of businesses with major influence over Haiti's economy who have direct gang ties",
+   "how": "They and the companies they control could be listed and hit with visa bans and property freezes."
+  },
+  {
+   "group": "People and businesses that deal with sanctioned individuals or entities",
+   "how": "They could face civil or criminal penalties for violating or helping violate the sanctions rules."
+  },
+  {
+   "group": "U.S. State Department",
+   "how": "It would have to prepare and send periodic reports to Congress on gang ties to Haitian elites."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

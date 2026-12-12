@@ -1,0 +1,36 @@
+{
+ "headline": "Senate-passed bill would require colleges to accept existing disability records, like high school plans, when students request accommodations.",
+ "what_it_does": "Colleges that take part in federal student aid programs would have to accept certain existing records as proof of a student's disability when the student asks for accommodations. These records would include high school plans (such as an IEP, a Section 504 plan, or a private school plan), evaluations from licensed professionals, records from another college, and documentation of a disability related to military service. Colleges would also have to explain their accommodation process clearly, share this information with students, parents, and faculty (including at orientation and on a public website), and report data on students with disabilities. The bill would also fund a national center that gives information and support on college students with disabilities through 2031.",
+ "who_it_affects": [
+  {
+   "group": "College and graduate students with disabilities",
+   "how": "They could use records they already have, such as a high school IEP or 504 plan, to qualify for accommodations instead of getting new testing."
+  },
+  {
+   "group": "Veterans with service-connected disabilities",
+   "how": "They could use documentation of a disability from military service to get accommodations at college."
+  },
+  {
+   "group": "Students transferring between colleges",
+   "how": "They could use a disability plan or record from their previous college at their new school."
+  },
+  {
+   "group": "Colleges and universities that receive federal student aid",
+   "how": "They would have to change their documentation rules, publish their accommodation process, share information at orientation and online, and report data on students with disabilities."
+  },
+  {
+   "group": "Parents and college faculty",
+   "how": "They would receive accessible information from colleges about how disability accommodations work."
+  },
+  {
+   "group": "National Center for Information and Technical Support for Postsecondary Students with Disabilities",
+   "how": "It would be authorized to receive federal funding through fiscal year 2031."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

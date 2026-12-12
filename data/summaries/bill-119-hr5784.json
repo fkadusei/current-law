@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would have the Small Business Administration create free online lessons to teach small businesses about artificial intelligence tools and their risks.",
+ "what_it_does": "This bill would require the Small Business Administration (SBA) to create and keep up educational resources and lessons about artificial intelligence (AI) tools for small businesses. The lessons would explain how AI models work and how to spot, judge, and manage AI risks. They would be posted on a learning website the SBA already runs. The SBA would also have to set up an advisory working group to suggest what information to include. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small business owners and workers",
+   "how": "They would get access to SBA learning materials about how AI tools work and how to manage their risks."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to build and maintain the AI lessons, post them on its existing learning platform, and form an advisory working group."
+  },
+  {
+   "group": "Members of the new advisory working group",
+   "how": "They would advise the SBA on what information the AI lessons should cover."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

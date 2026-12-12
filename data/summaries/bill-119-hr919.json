@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would write into law IRS rules letting high-deductible health plans cover certain chronic disease care before the deductible is met.",
+ "what_it_does": "High-deductible health plans that pair with health savings accounts (HSAs) normally must make people meet a minimum deductible before paying for care, except for preventive care. The IRS has issued guidance that lets these plans cover certain treatments for chronic conditions with no deductible or a lower one. This bill would put that IRS guidance into federal law. Covered items would include insulin, glucometers, and A1c tests for diabetes; statins; beta-blockers; blood pressure monitors; asthma inhalers and peak flow meters; osteoporosis drugs; and SSRIs for depression.",
+ "who_it_affects": [
+  {
+   "group": "People with high-deductible health plans and health savings accounts",
+   "how": "Their plans could keep covering listed chronic disease drugs, tests, and devices before the deductible is met without losing HSA eligibility, under a law rather than only IRS guidance."
+  },
+  {
+   "group": "People with diabetes, heart disease, high blood pressure, asthma, osteoporosis, depression, liver disease, or bleeding disorders",
+   "how": "Specific treatments and tests for these conditions would be allowed under federal law to be covered with no deductible or a reduced deductible in HSA-eligible plans."
+  },
+  {
+   "group": "Employers and insurers offering high-deductible health plans",
+   "how": "They would have a legal basis in statute, not just IRS guidance, for covering these chronic disease items before the deductible."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending Senate resolution would order the President to end U.S. military hostilities against Iran unless Congress specifically authorizes them.",
+ "what_it_does": "This resolution would direct the President to stop using U.S. Armed Forces in hostilities against Iran. The only exception would be if Congress passed a declaration of war or a specific authorization for the use of military force against Iran. It is still pending, and a Senate vote to pull it out of committee failed 47 to 53 on June 27, 2025.",
+ "who_it_affects": [
+  {
+   "group": "The President",
+   "how": "The President would be required to end U.S. military hostilities against Iran that Congress has not specifically approved."
+  },
+  {
+   "group": "Members of the U.S. Armed Forces",
+   "how": "Troops would be removed from hostilities against Iran unless Congress votes to authorize that military action."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "Any future U.S. military hostilities against Iran would need a declaration of war or a specific authorization passed by Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

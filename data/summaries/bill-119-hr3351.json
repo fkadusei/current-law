@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would exempt an SEC small business office from federal paperwork rules when it collects information from the public.",
+ "what_it_does": "The bill would exempt the SEC's Office of the Advocate for Small Business Capital Formation from the Paperwork Reduction Act, a law that sets steps agencies must follow before gathering information from the public. Some requirements would still apply. For example, the office would still have to tell people why it is collecting their information. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "SEC Office of the Advocate for Small Business Capital Formation",
+   "how": "The office would be able to collect information from the public, such as surveys or feedback, without following most Paperwork Reduction Act procedures."
+  },
+  {
+   "group": "Small businesses and their investors who give information to the SEC office",
+   "how": "They could be asked for information more easily, and the office would still have to tell them why the information is being collected."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

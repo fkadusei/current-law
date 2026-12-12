@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would have the U.S. Geological Survey study what causes sinkholes and publish maps of high-risk areas online.",
+ "what_it_does": "This bill would direct the U.S. Geological Survey (USGS) to set up a program studying what causes sinkholes, such as extreme storms, long droughts that change how water is managed, drained underground water supplies, and other big changes in water use. The USGS would use 3D land elevation data to make maps showing areas at higher risk of sinkholes. It would also have to create a public website with these maps and other information for community planners and emergency managers. The bill has passed the House but is still waiting for a Senate vote and is not law.",
+ "who_it_affects": [
+  {
+   "group": "U.S. Geological Survey",
+   "how": "The agency would be required to run a sinkhole research program, make risk maps, and keep up a public website."
+  },
+  {
+   "group": "Community planners and local emergency managers",
+   "how": "They would get access to public maps and information showing where sinkholes are more likely to form."
+  },
+  {
+   "group": "People who live in or own property in sinkhole-prone areas",
+   "how": "They could look up public maps showing whether their area is at higher risk of sinkholes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would require infant formula makers to report contamination to the FDA faster, including formula still in their control.",
+ "what_it_does": "Infant formula makers would have to tell the FDA within one business day if testing of finished formula finds certain germs, such as salmonella, even if the formula has not left the factory. They would also have to share test results and work with the FDA on safely isolating and disposing of the affected formula. The FDA would have to respond within one business day and, within 90 days, decide whether the company's investigation and fixes are adequate. The FDA would also have to report regularly on the infant formula supply chain and efforts to improve safety and supply.",
+ "who_it_affects": [
+  {
+   "group": "Infant formula manufacturers",
+   "how": "They would face new, faster reporting deadlines and would have to share test results and consult with the FDA when contamination is found, even in formula still under their control."
+  },
+  {
+   "group": "Food and Drug Administration (FDA)",
+   "how": "The agency would have to respond to contamination reports within one business day, review company corrective actions within 90 days, and issue regular reports on formula safety and supply."
+  },
+  {
+   "group": "Parents and caregivers who feed babies infant formula",
+   "how": "The FDA would learn sooner about contamination found during company testing of formula their children may use."
+  },
+  {
+   "group": "Other federal agencies and infant formula stakeholders",
+   "how": "The FDA would be required to consult with them on formula supply and safety issues."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

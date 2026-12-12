@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would require AM radio as standard equipment in all new passenger vehicles sold in the US, under a Transportation Department rule.",
+ "what_it_does": "The Department of Transportation would have to write a rule requiring new passenger vehicles to come with AM radio (including digital AM) as standard equipment that is easy for drivers to reach. Until that rule takes effect, carmakers that leave out AM radio would have to clearly label this for buyers and could not charge an extra fee for AM access. The rule could be enforced with civil penalties and court orders, and it would expire 10 years after the bill becomes law. The Government Accountability Office would also study how emergency alerts reach the public, including how AM radio compares to other alert systems.",
+ "who_it_affects": [
+  {
+   "group": "Car and truck manufacturers and importers",
+   "how": "They would have to include AM radio as standard in new passenger vehicles and could face civil penalties for violations."
+  },
+  {
+   "group": "People buying new passenger vehicles",
+   "how": "Their new vehicles would come with AM radio at no separate charge, and before the rule takes effect they would see labels if a vehicle lacks AM radio."
+  },
+  {
+   "group": "AM radio stations and their listeners",
+   "how": "Stations would keep access to listeners in new cars, including for news, entertainment, and emergency alerts."
+  },
+  {
+   "group": "Department of Transportation",
+   "how": "It would have to issue and enforce the AM radio rule."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to study and report on how emergency alerts are delivered to the public."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. The rule would apply to vehicles made after its effective date and would expire 10 years after the bill becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

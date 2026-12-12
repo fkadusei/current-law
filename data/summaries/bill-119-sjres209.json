@@ -1,0 +1,24 @@
+{
+ "headline": "Pending resolution would cancel an EPA decision on California's pollution rules for ocean-going ships docked at its ports.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn an EPA decision about California's pollution control standards for ocean-going ships while they are docked (\"at berth\") at its ports. If it became law, the EPA decision would have no legal effect. The EPA also could not issue a substantially similar decision unless Congress later allowed it. The Senate indefinitely postponed the resolution on December 3, 2026, so it is unlikely to move forward as is.",
+ "who_it_affects": [
+  {
+   "group": "Companies that operate ocean-going ships docking at California ports",
+   "how": "The pollution rules California could enforce on their ships while docked would depend on the EPA decision this resolution would cancel."
+  },
+  {
+   "group": "California state government and air quality regulators",
+   "how": "The state's ability to enforce its at-berth ship pollution standards could be affected if the EPA decision were overturned."
+  },
+  {
+   "group": "People living near California ports",
+   "how": "Air pollution limits on ships docked near their communities could change if the resolution became law."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

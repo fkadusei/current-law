@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would stop the Commerce Department from requiring its own permits for undersea fiber optic cables in national marine sanctuaries.",
+ "what_it_does": "If it became law, the Department of Commerce could not ban or require its own permission for installing, keeping, operating, maintaining, repairing, or removing undersea fiber optic cables in a national marine sanctuary, as long as a state or federal agency has already issued a license, lease, or permit for that work. The bill would also let Commerce direct the National Oceanic and Atmospheric Administration (NOAA) to work with other federal agencies when their cable-related actions are likely to harm sanctuary resources. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Companies that install and operate undersea fiber optic cables",
+   "how": "They would not need a separate Commerce Department permit for cable work in national marine sanctuaries if they already hold a state or federal license, lease, or permit."
+  },
+  {
+   "group": "The Department of Commerce and NOAA",
+   "how": "They would lose the power to require their own permits for covered cable work but could take part in interagency cooperation on actions that may harm sanctuary resources."
+  },
+  {
+   "group": "State and federal agencies that issue cable permits",
+   "how": "Their licenses, leases, or permits would be enough to allow cable activities in national marine sanctuaries without separate Commerce approval."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

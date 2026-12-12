@@ -1,0 +1,28 @@
+{
+ "headline": "Pending House-passed bill would change IRS whistleblower award rules, including court review, anonymity, interest on late awards, and attorney fee deductions.",
+ "what_it_does": "The bill would let the Tax Court take a fresh look (de novo review) at IRS whistleblower award decisions instead of only checking for abuse of discretion, and would allow new or previously unavailable evidence. It would let whistleblowers stay anonymous in Tax Court unless the public interest in revealing their identity outweighs the harm to them. It would require the IRS to pay interest on mandatory awards if it is late in notifying a whistleblower of an award recommendation. It would also let whistleblowers deduct attorney fees for both mandatory and discretionary awards, and require the IRS's whistleblower report to describe up to 10 top tax avoidance schemes reported by whistleblowers.",
+ "who_it_affects": [
+  {
+   "group": "People who report tax cheating to the IRS (whistleblowers)",
+   "how": "They would get a fuller court review of award decisions, the option to stay anonymous in Tax Court, and possible interest if the IRS is late with notice on mandatory awards."
+  },
+  {
+   "group": "Whistleblowers who hire lawyers",
+   "how": "They would be able to deduct their attorney fees when figuring adjusted gross income whether their award came from the mandatory or the discretionary program."
+  },
+  {
+   "group": "The Internal Revenue Service",
+   "how": "It would face stricter court review of award decisions, possible interest payments for late notices, and a new requirement to list top tax avoidance schemes in its whistleblower report."
+  },
+  {
+   "group": "The U.S. Tax Court",
+   "how": "It would review whistleblower award cases from scratch and weigh requests for anonymity."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

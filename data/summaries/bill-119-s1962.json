@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would bar the FCC from approving satellite licenses for companies whose equipment is deemed a national security risk.",
+ "what_it_does": "The bill would stop the Federal Communications Commission (FCC) from granting satellite licenses or ground station approvals to certain foreign companies of concern and their affiliates. It would also block these companies' foreign-licensed satellites from getting permission to connect with ground stations in the US. The ban would cover companies that make or provide communications equipment or services on the FCC's \"Covered List\" of national security risks, such as Huawei and ZTE.",
+ "who_it_affects": [
+  {
+   "group": "Companies on the FCC's Covered List, such as Huawei and ZTE, and their affiliates",
+   "how": "They would be blocked from getting US satellite licenses, ground station approvals, or access to the US market for their satellites."
+  },
+  {
+   "group": "Foreign satellite operators tied to these companies",
+   "how": "Their satellites would not be allowed to communicate with US-licensed ground stations."
+  },
+  {
+   "group": "The Federal Communications Commission",
+   "how": "It would be required to deny these satellite and ground station requests from listed companies and their affiliates."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

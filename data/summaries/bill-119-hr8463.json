@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require federal agencies to check payees through Treasury's Do Not Pay system before paying, and would tighten access to payment data.",
+ "what_it_does": "The bill would expand Treasury's Do Not Pay system, which helps agencies check whether someone is eligible before federal money goes out. Agencies would have to verify payee information and confirm funds are available before asking Treasury to make a payment, and would have to screen payees in Do Not Pay. Treasury would get access to certain data sets for the system and could add others if the data owner agrees. The bill would also limit use of the data to stopping and recovering improper payments, set fines of up to $250,000 for unlawful disclosure, and allow only trained, security-screened people chosen by Treasury's Bureau of the Fiscal Service to access federal payment systems.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that make payments",
+   "how": "They would have to verify payee details and fund availability and screen payees in Do Not Pay before directing Treasury to pay."
+  },
+  {
+   "group": "People and businesses that receive federal payments",
+   "how": "Their information would be checked against Do Not Pay data before they are paid, to catch overpayments or payments to ineligible recipients."
+  },
+  {
+   "group": "Agencies and entities that hold relevant data",
+   "how": "Treasury would get access to certain of their data sets, and other data could be added to the system with their consent."
+  },
+  {
+   "group": "Workers who access federal payment systems or Do Not Pay data",
+   "how": "They would need Treasury designation, training, and individual security screening, and could face fines of up to $250,000 for unlawful disclosure."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

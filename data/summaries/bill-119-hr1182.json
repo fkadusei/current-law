@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would tighten federal approval, inspection, and oversight rules for foreign makers of hazardous-material gas cylinders sold in the US.",
+ "what_it_does": "Foreign companies that make cylinders used to carry hazardous materials in the US, like compressed gas tanks, would have to answer set questions when applying for Department of Transportation (DOT) approval, including whether they have faced civil or criminal penalties. Approvals would last one year, though DOT could extend them to five years for makers that meet certain requirements. DOT could require yearly inspections when it finds good cause, ask for testing and production records, do random sample testing, and charge makers for inspection costs such as travel and staff time. Makers that refuse inspection would lose good standing, anyone could ask DOT to re-review an approval, and DOT would post a yearly list of approved foreign makers online.",
+ "who_it_affects": [
+  {
+   "group": "Foreign manufacturers of compressed gas cylinders",
+   "how": "They would face stricter applications, shorter approvals, possible yearly inspections, and inspection costs, and would lose good standing if they refuse inspection."
+  },
+  {
+   "group": "US businesses that buy or ship gas cylinders",
+   "how": "They could ask DOT to re-review a foreign maker's approval and could check a public yearly list of approved makers."
+  },
+  {
+   "group": "Pipeline and Hazardous Materials Safety Administration (PHMSA) at DOT",
+   "how": "The agency would have to set up a re-review process, update its foreign inspection rules, and publish a yearly list of approved foreign makers."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would have the U.S. oppose giving China's currency more weight in an IMF reserve asset unless China meets certain conditions.",
+ "what_it_does": "The bill would require the Treasury Department to tell U.S. officials at the International Monetary Fund (IMF) to vote against increasing the role of China's currency, the renminbi, in the basket of currencies that sets the value of Special Drawing Rights, an IMF reserve asset. The U.S. would drop this opposition only if Treasury certified that China follows IMF member obligations, has not been found to manipulate its currency in the past 12 months, and follows the rules of the Paris Club and an OECD agreement on government-backed export loans.",
+ "who_it_affects": [
+  {
+   "group": "Treasury Department",
+   "how": "It would have to instruct U.S. IMF officials on how to vote and decide whether to certify China's compliance."
+  },
+  {
+   "group": "U.S. officials at the International Monetary Fund",
+   "how": "They would be directed to oppose any increase in the weight of China's currency in the Special Drawing Rights basket unless Treasury certifies China meets the listed standards."
+  },
+  {
+   "group": "Government of China",
+   "how": "Its currency could gain more weight in the IMF basket only with U.S. support if it met the conditions on IMF obligations, currency practices, debt rules, and export lending."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

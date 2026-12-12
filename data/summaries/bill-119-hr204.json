@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require federal agencies to report and track wildfire-risk reduction work on federal land using standard, checked data methods.",
+ "what_it_does": "The Agriculture and Interior Departments would have to report each year, with the President's budget, how many acres of federal land got work to reduce wildfire fuels, such as clearing vegetation, the year before. They would also have to use standard ways to track this data, including regular accuracy checks, verification, and study of how well the work lowers wildfire risk over time. For projects partly near homes and communities (the wildland-urban interface), they would have to count which acres are inside and outside that area. The Government Accountability Office would study how the law is carried out and report to Congress.",
+ "who_it_affects": [
+  {
+   "group": "U.S. Forest Service and Interior Department land agencies",
+   "how": "They would have to track, verify, and report acres treated to reduce wildfire fuels using standard procedures."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive yearly acreage reports with budget materials and a GAO report on how the law is working."
+  },
+  {
+   "group": "People living near forests and other federal wildlands",
+   "how": "Reports would separately show how much fuel reduction work happened in areas where communities meet wildlands."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

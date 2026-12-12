@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require US sanctions on people, including Georgian officials, found to be undermining the country of Georgia's security or stability.",
+ "what_it_does": "The bill would require the President to bar from the US, by denying visas, foreign people found to be undermining the security or stability of the country of Georgia. It would also allow the President to freeze their property in the US. It would require visa bans on certain Georgian lawmakers, political party leaders, and government officials found to have knowingly engaged in serious corruption, violence, or intimidation tied to blocking Georgia's closer ties with Europe and NATO. The President would also have to determine whether others should face sanctions for major corruption in Georgia or acts that undermine its stability.",
+ "who_it_affects": [
+  {
+   "group": "Georgian government officials and political leaders",
+   "how": "Those found to be undermining Georgia's stability, or blocking its ties with Europe through corruption or violence, could be denied US visas and have US-held property frozen."
+  },
+  {
+   "group": "Former members of Georgia's parliament and political party officials since January 1, 2014",
+   "how": "They could face US visa bans if found to have knowingly engaged in significant corruption, violence, or intimidation related to blocking Georgia's ties with Europe."
+  },
+  {
+   "group": "Family members of sanctioned individuals",
+   "how": "Immediate family members who benefited from a sanctioned person's conduct could face the same sanctions."
+  },
+  {
+   "group": "Other foreign individuals and businesses",
+   "how": "Anyone the President finds involved in undermining Georgia's security or stability, or in major corruption there, could face visa bans or property freezes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

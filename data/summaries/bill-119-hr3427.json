@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would have congressional auditors review EPA help for local clean water projects and require EPA to report on follow-up.",
+ "what_it_does": "The bill would direct the Government Accountability Office (GAO), Congress's watchdog agency, to review the EPA's technical assistance programs for clean water infrastructure, including its WaterTA initiative. The review would describe the help offered over the past five years, look at how EPA picks partner organizations to assist communities, and identify unmet needs of economically distressed communities. GAO would report to Congress with any recommendations. EPA would then have to send Congress a yearly plan, for five years, on steps it took to follow those recommendations.",
+ "who_it_affects": [
+  {
+   "group": "Economically distressed communities",
+   "how": "Their unmet clean water infrastructure needs would be assessed in the GAO review."
+  },
+  {
+   "group": "State, tribal, and local governments",
+   "how": "The technical assistance available to them for clean water projects would be reviewed and could change based on recommendations."
+  },
+  {
+   "group": "Nonprofit and other nongovernmental organizations",
+   "how": "Groups that receive or provide EPA water technical assistance would have their role and selection process examined."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "EPA would have to submit annual compliance plans to Congress for five years on how it responds to GAO's recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

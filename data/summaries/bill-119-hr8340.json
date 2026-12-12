@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require a governmentwide federal financial management plan and give agency chief financial officers more duties.",
+ "what_it_does": "The White House budget office (OMB) would have to send Congress a four-year plan for improving how federal agencies manage money, first within 12 months and then near the start of each presidential term. The plan would cover financial computer systems, the financial workforce, and reporting on performance and costs, with yearly status reports to Congress and the Government Accountability Office (GAO). Each agency's Chief Financial Officer would get new duties, such as overseeing budgets, risk management, internal controls, and accounting, and reporting each year on progress. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Office of Management and Budget",
+   "how": "It would have to write and update a four-year governmentwide financial management plan and send yearly status reports to Congress and GAO."
+  },
+  {
+   "group": "Chief Financial Officers at federal agencies",
+   "how": "They would take on added responsibilities for budgets, planning, risk management, internal controls, and financial systems, plus yearly progress reports."
+  },
+  {
+   "group": "Federal financial management employees",
+   "how": "The governmentwide plan would have to include strategies for strengthening their workforce."
+  },
+  {
+   "group": "Congress and the Government Accountability Office",
+   "how": "They would receive the new plans and yearly progress reports on federal financial management."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, OMB's first plan would be due within 12 months, with later plans tied to the start of each presidential term.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

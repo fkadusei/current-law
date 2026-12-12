@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require federal officials to penalize states, including cutting off funds, for serious misuse of child care block grant money.",
+ "what_it_does": "The Child Care and Development Block Grant program gives states money to help low-income working families pay for child care. Right now, federal officials at the Administration for Children and Families (ACF) may punish a state that seriously fails to follow the program's rules, but they do not have to. This bill would require ACF to impose extra penalties in those cases, including cutting the state off from program funds. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "State governments that run child care assistance programs",
+   "how": "They would face required penalties, including losing program funding, if ACF finds they seriously broke the program's rules."
+  },
+  {
+   "group": "Low-income working families who get help paying for child care",
+   "how": "Their child care assistance could be affected if their state is penalized or loses funding under the program."
+  },
+  {
+   "group": "The Administration for Children and Families",
+   "how": "It would no longer have a choice about penalizing states found to be seriously out of compliance and would have to act."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

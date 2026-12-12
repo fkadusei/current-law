@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would let a veteran's family or estate receive a VA pension awarded before death but paid after the veteran died.",
+ "what_it_does": "If the VA approved a veteran's pension before the veteran died but did not pay it until after, the bill would require the VA to pay that money to survivors in a set order: spouse, then children, then dependent parents, then the veteran's estate. Survivors would need to apply within one year of the veteran's death. If no one applies in that time, the money would go to the veteran's estate. In either case, the estate would not get the money if the estate would pass to the state because there are no heirs.",
+ "who_it_affects": [
+  {
+   "group": "Surviving spouses of veterans",
+   "how": "They would be first in line to receive a pension the VA approved but had not paid before the veteran died."
+  },
+  {
+   "group": "Children of deceased veterans",
+   "how": "They would receive the unpaid pension if there is no living spouse."
+  },
+  {
+   "group": "Dependent parents of deceased veterans",
+   "how": "They would receive the unpaid pension if there is no living spouse or child."
+  },
+  {
+   "group": "Estates of deceased veterans",
+   "how": "They would receive the unpaid pension if no closer family member qualifies or no one applies within a year, unless the estate would pass to the state."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would have to follow these payment rules and the one-year application deadline for unpaid pensions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

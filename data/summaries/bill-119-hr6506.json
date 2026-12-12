@@ -1,0 +1,28 @@
+{
+ "headline": "Bill passed by the House would give taxpayers more protection when they dispute IRS collection actions in a special hearing process.",
+ "what_it_does": "When a taxpayer disputes an IRS collection action in a collection due process (CDP) hearing, the IRS can currently take refunds owed from other tax years and apply them to the disputed debt. This bill would stop the IRS from doing that while the debt is properly disputed, unless the taxpayer waives this protection or an exception applies. It would also pause the deadline for claiming a tax refund while these hearings are going on, with some exceptions. It would let the Tax Court rule on the amount of tax owed in these cases, and the court would keep the case even if the IRS drops its collection efforts. This responds to a Supreme Court ruling (Commissioner v. Zuch) that said the Tax Court loses the case in that situation.",
+ "who_it_affects": [
+  {
+   "group": "Taxpayers disputing IRS collection actions such as liens or levies",
+   "how": "They would keep refunds from other tax years from being applied to a disputed debt during the hearing, and they could keep their case in Tax Court."
+  },
+  {
+   "group": "Taxpayers who may be owed a federal tax refund",
+   "how": "Their deadline to claim a refund would be paused while a CDP hearing or appeal is underway, with some exceptions."
+  },
+  {
+   "group": "The Internal Revenue Service",
+   "how": "It would face new limits on applying overpayments to disputed tax debts during these hearings."
+  },
+  {
+   "group": "The U.S. Tax Court",
+   "how": "It would gain power to decide the underlying amount of tax owed in properly disputed CDP cases and keep cases even if the IRS drops collection."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would require federal agencies to post an online, searchable database of certain large or government-related settlement agreements.",
+ "what_it_does": "Federal agencies would have to publish an online, searchable database of certain settlement agreements they enter into. Each entry would include a copy of the agreement, whether it settles a civil or criminal claim, the date, alleged legal violations, attorneys fees, payments to or from the government, how long it lasts, and any government units named. It would cover agreements involving at least $10 million in payments, a court-appointed special master or monitor, or a state, county, or local government, plus others the Office of Management and Budget (OMB) chooses. Agreements about federal employee personnel actions, plea bargains, non-prosecution agreements, and tax code matters would be left out.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies",
+   "how": "They would have to collect and post details about covered settlement agreements in a public online database."
+  },
+  {
+   "group": "Companies and other parties that settle with the federal government",
+   "how": "Details of their settlements, including payment amounts and alleged violations, would be made public if the agreement meets the bill's criteria."
+  },
+  {
+   "group": "State, county, and local governments",
+   "how": "Settlement agreements they make with federal agencies would be included in the public database."
+  },
+  {
+   "group": "The Office of Management and Budget",
+   "how": "It would issue guidance to carry out the bill and could add other types of agreements to the database."
+  },
+  {
+   "group": "Members of the public",
+   "how": "They would be able to search and read information about covered federal settlement agreements online."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, it would also apply, where practical, to covered agreements made on or after January 1, 2015, that are still in effect.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

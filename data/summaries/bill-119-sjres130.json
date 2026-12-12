@@ -1,0 +1,24 @@
+{
+ "headline": "Resolution would cancel the CFPB's withdrawal of its 2024 guidance on improper overdraft opt-in practices.",
+ "what_it_does": "The Consumer Financial Protection Bureau (CFPB) had issued guidance in 2024, called Circular 2024-05, about improper ways banks get customers to sign up (opt in) for overdraft coverage. The CFPB later withdrew that guidance. This resolution would use the Congressional Review Act to overturn the withdrawal, so the withdrawal would have no legal effect. The CFPB also could not issue a substantially similar withdrawal later unless Congress approves it.",
+ "who_it_affects": [
+  {
+   "group": "Bank and credit union customers who may be charged overdraft fees",
+   "how": "The CFPB's 2024 guidance on improper overdraft opt-in practices would be treated as not withdrawn."
+  },
+  {
+   "group": "Banks and credit unions that offer overdraft coverage",
+   "how": "The CFPB's 2024 guidance on how they get customers to opt in to overdraft coverage would be treated as not withdrawn."
+  },
+  {
+   "group": "Consumer Financial Protection Bureau",
+   "how": "Its withdrawal of the circular would have no effect, and it could not reissue a substantially similar withdrawal without new approval from Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would create EPA recycling grants for underserved communities and require national data on recycling and composting.",
+ "what_it_does": "The bill would have the Environmental Protection Agency (EPA) run a pilot grant program to make recycling easier to access, especially in underserved communities. It would also require the EPA to collect data on recycling and composting from states, local governments, and tribes, and to list certain recycling facilities across the country within three years and every four years after that. The EPA would create a way to measure how much recyclable material ends up thrown away instead of reused, and could estimate a national recycling rate. The Government Accountability Office would report on what federal agencies are doing about recycling.",
+ "who_it_affects": [
+  {
+   "group": "States, local governments, and Indian tribes",
+   "how": "They could apply for EPA recycling grants, would be asked to share recycling and composting data, and could get data and technical help to cut waste and recycle more."
+  },
+  {
+   "group": "Public-private partnerships",
+   "how": "They could apply for the pilot grants to improve recycling access in communities."
+  },
+  {
+   "group": "Residents of underserved communities",
+   "how": "Their communities would be a focus of grants meant to make recycling easier to reach."
+  },
+  {
+   "group": "Recycling and composting facilities",
+   "how": "Certain facilities would be included in a national EPA inventory."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "It would have to run the grant program, gather data, build recycling measures, and file reports."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the EPA's first recycling facility inventory would be due within three years, then every four years after that.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

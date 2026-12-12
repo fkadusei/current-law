@@ -1,0 +1,28 @@
+{
+ "headline": "Pending Senate bill would automatically keep the federal government funded at the prior year's levels if Congress misses its budget deadline.",
+ "what_it_does": "If Congress has not passed the yearly spending bills or a temporary funding bill by the start of a fiscal year, this bill would automatically provide funding so the government does not shut down. Programs, projects, and activities funded the year before would keep running at the same funding rate as the prior year. The bill is still pending in the Senate and is not law.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees",
+   "how": "They would keep working and getting paid instead of being furloughed or working without pay during a funding lapse."
+  },
+  {
+   "group": "Federal contractors",
+   "how": "Work on contracts tied to programs funded the prior year could continue during a budget standoff."
+  },
+  {
+   "group": "People who use federal services, such as national parks, passport offices, and federal agencies",
+   "how": "These services would keep operating at prior-year funding levels instead of closing or slowing down during a shutdown."
+  },
+  {
+   "group": "Federal agencies and programs",
+   "how": "They would be funded at the previous year's rate when budget deadlines are missed, which could mean no increases or cuts until new spending bills pass."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

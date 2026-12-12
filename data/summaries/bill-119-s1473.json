@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would pay and protect people who report illegal exports of sensitive U.S. technology like computer chips.",
+ "what_it_does": "The bill would require the Commerce Department's Bureau of Industry and Security (BIS) to set up a program that pays rewards to people who report new information about export control violations, when that information leads to fines. BIS would also have to create a secure online portal for these reports and follow rules for reviewing them, investigating them, and giving status updates. A new Export Compliance Accountability Fund would pay the awards and related costs. The bill would also ban retaliation against whistleblowers and require their identities to be kept confidential.",
+ "who_it_affects": [
+  {
+   "group": "Whistleblowers, such as employees or insiders who know of export violations",
+   "how": "They could receive cash awards for reporting original information that leads to fines, and they would be protected from retaliation and have their identities kept confidential."
+  },
+  {
+   "group": "Companies that export dual-use goods or military parts, including computer chips",
+   "how": "They could face more reports and investigations by BIS, and they would be barred from punishing workers who report violations."
+  },
+  {
+   "group": "The Commerce Department's Bureau of Industry and Security",
+   "how": "It would have to run the reward program, build a secure reporting portal, review and investigate reports, and manage a new fund for awards."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

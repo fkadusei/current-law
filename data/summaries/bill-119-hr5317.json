@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let some smaller banks hold more custodial deposits without them counting as brokered deposits, which face extra oversight.",
+ "what_it_does": "The bill would change the rules so certain custodial deposits at insured banks with less than $10 billion in total assets would no longer be treated as brokered deposits. This would apply only if those deposits make up no more than 20% of the bank's liabilities. The bank would have to be well-capitalized and meet a minimum safety rating, or get a waiver from the Federal Deposit Insurance Corporation (FDIC). Existing interest rate limits for banks that are not well-capitalized would generally also apply to similar banks that accept custodial deposits.",
+ "who_it_affects": [
+  {
+   "group": "Insured banks and savings institutions with less than $10 billion in assets",
+   "how": "They could accept more custodial deposits without those funds being labeled brokered deposits and facing the added oversight that comes with that label."
+  },
+  {
+   "group": "Banks that are not well-capitalized and accept custodial deposits",
+   "how": "They would generally face the same limits on the interest rates they can pay that already apply to banks that are not well-capitalized."
+  },
+  {
+   "group": "Federal Deposit Insurance Corporation (FDIC)",
+   "how": "It would be able to grant waivers letting banks that do not meet the capital and rating standards use the new treatment."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

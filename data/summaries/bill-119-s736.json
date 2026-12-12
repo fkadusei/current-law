@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would raise federal criminal penalties for giving or trying to give a cell phone to someone in prison.",
+ "what_it_does": "This bill would increase the federal criminal penalties for providing a cell phone to a person held in prison. It would also raise penalties for attempting to do so. The bill is named after Lieutenant Osvaldo Albarati. It has passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "People who smuggle or try to smuggle cell phones into prisons",
+   "how": "They would face tougher federal criminal penalties if caught and convicted."
+  },
+  {
+   "group": "People incarcerated in prisons",
+   "how": "Those who help get cell phones to them could face harsher punishment."
+  },
+  {
+   "group": "Prison staff and visitors",
+   "how": "Anyone in this group who provides or tries to provide a cell phone to a prisoner would face higher federal penalties."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

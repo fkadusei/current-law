@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would write into law NASA's program for buying Earth images and data from private satellite companies for science research.",
+ "what_it_does": "The bill would give formal legal backing to NASA's Commercial SmallSat Data Acquisition program, which buys satellite images and data of Earth's surface from private companies to support Earth science research. NASA could set up or change user agreements so people outside NASA, such as other federal agencies, could use the data. Purchase terms could not stop the data, or findings based on it, from being published for science. NASA would have to buy from U.S. companies when practical.",
+ "who_it_affects": [
+  {
+   "group": "U.S. commercial satellite companies",
+   "how": "NASA would be required to buy satellite data and images from U.S. vendors when practical."
+  },
+  {
+   "group": "Scientists and researchers",
+   "how": "Purchase terms could not block them from publishing NASA-bought satellite data, images, or findings based on them for scientific purposes."
+  },
+  {
+   "group": "Other federal agencies",
+   "how": "NASA could set up agreements allowing them to use satellite data and images bought under the program."
+  },
+  {
+   "group": "NASA",
+   "how": "The agency's existing commercial satellite data program would have a basis in law, with rules on data sharing and buying from U.S. vendors."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

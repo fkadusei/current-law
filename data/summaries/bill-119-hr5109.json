@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would have TSA create guidelines to help people in prison prepare to apply for a port worker ID card before release.",
+ "what_it_does": "This bill would direct the Transportation Security Administration (TSA) to write guidelines to help people in federal, state, and local prisons prepare or pre-apply for a Transportation Worker Identification Credential (TWIC) before they are released. The guidelines would also help them ask for an appeal or waiver if TSA first decides they are not eligible. A TWIC card is required for workers who need access to secure areas of U.S. ports and ships, and TSA runs a background check before issuing one. The bill passed the House and is now in a Senate committee; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "People in federal, state, and local prisons",
+   "how": "They would get guidance on applying for a TWIC card, and on appealing or seeking a waiver of a denial, before they are released."
+  },
+  {
+   "group": "Transportation Security Administration (TSA)",
+   "how": "TSA would have to develop the new guidelines for helping prisoners with TWIC applications, appeals, and waivers."
+  },
+  {
+   "group": "Port and ship employers",
+   "how": "They could see more recently released people applying for jobs that require a TWIC card."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require federal judges to share courtrooms and limit building new federal courthouses that don't follow sharing rules.",
+ "what_it_does": "The bill would write the General Services Administration's courtroom-sharing policy into law, setting how many courtrooms federal judges get. For example, in courthouses with 3 or more magistrate, bankruptcy, or senior district judges, there would be one courtroom for every 2 of those judges, and in courthouses with 10 or more active district judges, two courtrooms for every 3 judges (with at least 9 courtrooms for those judges). GSA could not build new courthouses that break these rules, and if a new courthouse adds space, existing space in the same complex would have to be fully used or given up. GSA would have to update the U.S. Courts Design Guide within 180 days of the bill becoming law.",
+ "who_it_affects": [
+  {
+   "group": "Federal magistrate, bankruptcy, and senior district judges",
+   "how": "They would share courtrooms, generally one courtroom for every two judges in courthouses with three or more such judges."
+  },
+  {
+   "group": "Active federal district judges in large courthouses",
+   "how": "In courthouses with 10 or more active district judges, they would get two courtrooms for every three judges, but no fewer than nine courtrooms."
+  },
+  {
+   "group": "General Services Administration",
+   "how": "It would have to follow the sharing rules when building courthouses, manage existing space in courthouse complexes, and update the courts' design guide within 180 days."
+  },
+  {
+   "group": "Builders and designers of federal court facilities",
+   "how": "They would follow an updated U.S. Courts Design Guide reflecting the new courtroom-sharing requirements."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, GSA would have 180 days to update the U.S. Courts Design Guide.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

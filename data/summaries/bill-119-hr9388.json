@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would extend TSA's One Stop Security pilot for connecting international travelers to 2032 and tighten rules for skipping bag re-screening.",
+ "what_it_does": "Under the One Stop Security pilot program, some travelers flying into the US from certain foreign airports, and their checked bags, can catch connecting flights without being screened again by TSA. This bill would extend the program to December 23, 2032, instead of letting it end on December 23, 2028. It would also change the rules for when checked bags can skip re-screening. Passengers could not have access to their checked bags until their final stop, and US Customs and Border Protection would need to get images of the bags from the foreign airport in time, before the passenger lands in the US.",
+ "who_it_affects": [
+  {
+   "group": "International travelers connecting to US flights from participating foreign airports",
+   "how": "They could keep skipping a second TSA screening of themselves and their checked bags for four more years, as long as the new bag rules are met."
+  },
+  {
+   "group": "Transportation Security Administration (TSA)",
+   "how": "It would run the pilot program until 2032 and apply the revised rules for letting checked bags skip re-screening."
+  },
+  {
+   "group": "US Customs and Border Protection (CBP)",
+   "how": "It would need to receive images of checked bags from participating foreign airports before passengers arrive in the US."
+  },
+  {
+   "group": "Participating foreign airports",
+   "how": "They would need to send timely images of checked bags to CBP so the bags can skip extra TSA screening."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, the pilot program would run through December 23, 2032.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

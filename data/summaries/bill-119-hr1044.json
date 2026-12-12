@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let the Interior Department renew permits for parts of the Kaweah hydroelectric project up to seven times instead of three.",
+ "what_it_does": "The Kaweah Project is an existing hydroelectric power project in Tulare County, California. Current law lets the Department of the Interior renew permits for parts of the project three times. This bill would raise that limit to seven renewals, which would allow those parts of the project to keep operating under permits for a longer period.",
+ "who_it_affects": [
+  {
+   "group": "Operator of the Kaweah Project",
+   "how": "The operator would be able to get more permit renewals for parts of the project from the Interior Department."
+  },
+  {
+   "group": "Department of the Interior",
+   "how": "The department would gain authority to issue up to seven renewals instead of three."
+  },
+  {
+   "group": "Residents of Tulare County, California",
+   "how": "They live near a hydroelectric project whose permits could be renewed more times."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

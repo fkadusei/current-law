@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would limit the IRS's unlimited time to collect on fraudulent tax returns to cases where the taxpayer, not just a preparer, intended to cheat.",
+ "what_it_does": "Normally the IRS has three years after a tax return is filed to assess more tax owed. But if a return is false or fraudulent with intent to evade tax, the IRS has no time limit. Courts have disagreed on whether that no-limit rule applies when a tax preparer, not the taxpayer, secretly put false information on the return. This bill would say the no-limit rule applies only when the taxpayer meant to evade taxes.",
+ "who_it_affects": [
+  {
+   "group": "People who pay someone to prepare their tax returns",
+   "how": "If a preparer put false entries on their return without their knowledge, the IRS would generally have only the usual three years to assess more tax, instead of unlimited time."
+  },
+  {
+   "group": "The Internal Revenue Service",
+   "how": "The IRS would lose the ability to assess taxes at any time on fraudulent returns unless it is the taxpayer who intended to evade taxes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

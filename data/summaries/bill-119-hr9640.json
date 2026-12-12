@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would extend a federal program that maps U.S. mineral resources through 2031 and favor U.S.-owned contractors.",
+ "what_it_does": "The bill would renew the U.S. Geological Survey's Earth Mapping Resources Initiative through fiscal year 2031. This program maps U.S. natural resources, especially critical minerals like lithium and titanium. The bill would require contractors to disclose who owns them and their subcontractors, and would have the agency favor U.S.-owned companies when practical. It would also add water mapping data and allow data from modern sensing technologies to be used in the program's maps.",
+ "who_it_affects": [
+  {
+   "group": "Companies that contract with the U.S. Geological Survey for mapping work",
+   "how": "They would have to disclose the ownership of the main contractor and every subcontractor on the job."
+  },
+  {
+   "group": "U.S.-owned and controlled mapping and survey companies",
+   "how": "They would get preference for contracts under the program when practical, though the agency would still weigh specialized expertise."
+  },
+  {
+   "group": "Foreign-owned mapping and survey companies",
+   "how": "They could face a disadvantage in winning contracts under the program compared to U.S.-owned firms."
+  },
+  {
+   "group": "Mining companies and others who use federal mineral and geologic data",
+   "how": "The program's maps would continue through 2031 and would include added water data and data from newer sensing technologies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the program would be authorized through fiscal year 2031 if it becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Senate resolution would cancel IRS guidance that simplifies how the corporate alternative minimum tax applies to partnerships.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn an IRS rule called \"Interim Guidance Simplifying Application of the Corporate Alternative Minimum Tax to Partnerships.\" If it became law, the guidance would have no force or effect. The IRS also could not issue a substantially similar rule unless Congress later allows it. No official summary is available, so the exact effects of canceling the guidance are not spelled out.",
+ "who_it_affects": [
+  {
+   "group": "Large corporations that may owe the corporate alternative minimum tax",
+   "how": "Corporations that own stakes in partnerships could no longer rely on the IRS's simplified guidance when figuring this tax."
+  },
+  {
+   "group": "Partnerships with large corporate partners",
+   "how": "Partnerships could face different reporting or calculation rules for their corporate partners if the guidance is cancelled."
+  },
+  {
+   "group": "The Internal Revenue Service",
+   "how": "The IRS would lose this guidance and be barred from issuing a substantially similar rule without new approval from Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

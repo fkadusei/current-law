@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would bar FEMA and disaster aid groups from treating people differently based on their political affiliation.",
+ "what_it_does": "This bill would add political affiliation to the list of things FEMA and other groups cannot use to discriminate when giving out federal disaster or emergency aid. Current law already bans discrimination based on race, color, religion, nationality, sex, age, disability, English skills, or economic status. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "People and communities seeking federal disaster or emergency aid",
+   "how": "They would be protected from being treated differently because of their political affiliation when receiving aid."
+  },
+  {
+   "group": "FEMA",
+   "how": "The agency would be barred from considering political affiliation when providing disaster or emergency relief."
+  },
+  {
+   "group": "Public and private groups that give or receive federal disaster aid",
+   "how": "Organizations such as state and local governments and relief groups taking part in federal disaster aid would have to follow the same ban on political discrimination."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would require lobbyists to disclose foreign governments or political parties that help direct their lobbying work.",
+ "what_it_does": "This bill would require registered lobbyists to report any foreign country or foreign political party that takes part in directing, planning, supervising, or controlling their lobbying activities. This information would be added to the disclosures lobbyists already file. The bill has passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Registered lobbyists and lobbying firms",
+   "how": "They would have to disclose any foreign country or foreign political party involved in directing, planning, supervising, or controlling their lobbying."
+  },
+  {
+   "group": "Foreign governments and foreign political parties",
+   "how": "Their involvement in guiding U.S. lobbying activities would become part of public lobbying disclosures."
+  },
+  {
+   "group": "Members of the public and journalists",
+   "how": "They would be able to see more information about foreign involvement in lobbying of the federal government."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

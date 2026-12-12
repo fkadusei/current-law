@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require SBA staff who handle loans to certify in writing that they have no conflicts of interest.",
+ "what_it_does": "This bill would require Small Business Administration (SBA) employees who help start, review, or approve SBA loans to sign a written statement before working on a loan. The statement would say they have no conflict of interest with the loan, will report any conflict that comes up later, and understand the conflict-of-interest rules for SBA staff. Federal employees already must disclose financial conflicts and step away from related matters, with limited exceptions. The SBA would have to write regulations to carry out the bill.",
+ "who_it_affects": [
+  {
+   "group": "SBA employees who work on loans",
+   "how": "They would have to sign a written conflict-of-interest certification before taking part in originating, reviewing, or approving an SBA loan."
+  },
+  {
+   "group": "Small businesses applying for SBA loans",
+   "how": "Their loan applications would be handled by SBA staff who have certified in writing that they have no conflict of interest with the loan."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to issue regulations putting the new certification requirement into effect."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

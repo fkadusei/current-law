@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let small businesses use SBA 7(a) loans to pay for business software and cloud computing services, including AI tools.",
+ "what_it_does": "This bill would allow the Small Business Administration (SBA) to back loans under its 7(a) program that pay for business software or cloud computing services. Covered uses would include running the business, delivering products or services, payroll, human resources, sales and billing, and accounting or inventory tracking. Business tools that use artificial intelligence would count. The 7(a) program guarantees loans that banks and other lenders make to small businesses that cannot get reasonable credit elsewhere.",
+ "who_it_affects": [
+  {
+   "group": "Small businesses that borrow through the SBA 7(a) loan program",
+   "how": "They would be able to use these loans to pay for business software, cloud services, and AI-based business tools."
+  },
+  {
+   "group": "Banks and other lenders that make SBA 7(a) loans",
+   "how": "They could make SBA-guaranteed loans that cover software and cloud computing costs."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "It would be authorized to guarantee 7(a) loans used for business software and cloud computing services."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

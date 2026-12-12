@@ -1,0 +1,36 @@
+{
+ "headline": "Senate-passed bill would require health care organizations to adopt basic cybersecurity protections and expand federal help with health care cyberattacks.",
+ "what_it_does": "The bill would direct the Department of Health and Human Services (HHS) to require private health care-related organizations to use minimum cybersecurity practices, such as multifactor authentication. HHS and the Cybersecurity and Infrastructure Security Agency (CISA) would have to work together, including on a joint plan for responding to major cyberattacks. HHS would also provide workforce training, guidance for rural health organizations, and name one official to lead its cybersecurity work. Breach notices sent to patients would have to say how many people were affected.",
+ "who_it_affects": [
+  {
+   "group": "Hospitals, clinics, and other private health care organizations",
+   "how": "They would have to meet minimum cybersecurity requirements set by HHS, such as multifactor authentication."
+  },
+  {
+   "group": "Health care providers and health plans",
+   "how": "When they notify people of a health data breach, they would have to include the number of people affected, and HHS would more clearly spell out standards for reducing penalties for privacy and security violations."
+  },
+  {
+   "group": "Patients whose health information is exposed in a breach",
+   "how": "Breach notices they receive would have to say how many people were affected."
+  },
+  {
+   "group": "Rural health care organizations",
+   "how": "They would receive HHS guidance on getting ready for cybersecurity threats."
+  },
+  {
+   "group": "Health care cybersecurity workers and job seekers",
+   "how": "HHS would provide training and best practices aimed at growing this workforce."
+  },
+  {
+   "group": "HHS and CISA staff",
+   "how": "The agencies would have to coordinate on health care cybersecurity, and HHS would update its internal cybersecurity plan every two years."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

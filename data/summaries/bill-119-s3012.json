@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would pay federal workers, active-duty troops, and certain contractors on time when they must work during a government shutdown.",
+ "what_it_does": "The bill would provide money so federal agencies could pay employees who are required to work during a government shutdown, called excepted employees. Right now, these workers are not paid until the shutdown ends. Under this bill, they would get their regular pay, allowances, benefits, and other payments while the shutdown is still going on. Agencies could not use this money when regular or temporary funding is in place.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees required to work during a shutdown",
+   "how": "They would receive their normal pay and benefits during a shutdown instead of waiting until it ends."
+  },
+  {
+   "group": "Active-duty members of the Armed Forces",
+   "how": "They would count as excepted employees and would be paid during a shutdown."
+  },
+  {
+   "group": "Certain federal contractors",
+   "how": "Contractors who support federal employees during a shutdown would count as excepted employees and would be covered by the pay funding."
+  },
+  {
+   "group": "Federal agencies",
+   "how": "They would get funding to pay working employees during a shutdown but could not use it once regular or temporary funding is in effect."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, it would apply as if it had become law on September 30, 2025.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

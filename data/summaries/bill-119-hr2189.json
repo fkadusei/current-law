@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would remove certain less-than-lethal projectile devices, like some TASERs, from federal gun law rules under the Gun Control Act.",
+ "what_it_does": "This bill would stop treating less-than-lethal projectile devices, such as certain TASERs, as firearms under the Gun Control Act. To qualify, a device could not fire common ammunition or projectiles faster than 500 feet per second, would have to be designed to be used in a way not likely to cause death or serious injury, and could not accept a magazine or similar feeding device. The ATF would have to decide within 90 days of a request whether a device meets this definition.",
+ "who_it_affects": [
+  {
+   "group": "People who buy or own less-than-lethal devices like certain TASERs",
+   "how": "Devices that meet the definition would no longer be covered by federal Gun Control Act rules."
+  },
+  {
+   "group": "Makers and sellers of less-than-lethal projectile devices",
+   "how": "Qualifying products would be outside Gun Control Act regulation, and companies could ask the ATF for a decision on whether a device qualifies."
+  },
+  {
+   "group": "Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)",
+   "how": "The agency would have to decide within 90 days of a request whether a device counts as a less-than-lethal projectile device."
+  },
+  {
+   "group": "Law enforcement agencies",
+   "how": "Agencies using qualifying less-than-lethal devices would deal with them outside Gun Control Act rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

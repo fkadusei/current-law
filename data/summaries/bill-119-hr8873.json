@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would give the government 10 years to charge fraud in COVID-era unemployment programs and create a task force to recover stolen payments.",
+ "what_it_does": "The bill would extend the time limit for bringing federal criminal charges or civil cases over fraud in four COVID-19 pandemic unemployment programs to 10 years. Today the limit is 5 years for criminal fraud charges, such as wire fraud and identity theft, and 6 years for civil false-claims cases. The longer limit would not revive cases whose deadline had already passed before the bill became law. The bill would also create a task force to find fraudulent payments still held by banks or state unclaimed property offices and to plan ways to get that money back.",
+ "who_it_affects": [
+  {
+   "group": "People who committed fraud in pandemic unemployment programs",
+   "how": "They could face federal criminal charges or civil lawsuits for up to 10 years instead of 5 or 6 years."
+  },
+  {
+   "group": "Banks and other financial institutions",
+   "how": "They would get guidance from the task force on the legal ways to return fraudulent pandemic unemployment payments they hold."
+  },
+  {
+   "group": "State unclaimed property agencies",
+   "how": "They would get guidance on their duty to review and return fraudulent pandemic unemployment payments they hold."
+  },
+  {
+   "group": "State unemployment agencies",
+   "how": "They would work with the task force to identify where fraudulent federal pandemic unemployment payments are being held."
+  },
+  {
+   "group": "Federal agencies and prosecutors",
+   "how": "They would have more time to bring fraud cases and would help develop cost-effective ways to recover the money."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

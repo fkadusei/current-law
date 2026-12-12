@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require the Tennessee Valley Authority to report yearly to Congress, including names and salaries of its higher-paid employees.",
+ "what_it_does": "The bill would bring back a requirement, ended in 1995, for the Tennessee Valley Authority (TVA) to send Congress a yearly financial statement and report each March. The report would list the names, salaries, and job duties of TVA employees who earn more than the top basic pay rate for federal grade GS-13. Today's law uses a much lower cutoff of $1,500 a year, so this change would narrow the list to higher-paid workers. TVA is a government-owned company that supplies electricity in Tennessee and parts of nearby states and manages the Tennessee River system.",
+ "who_it_affects": [
+  {
+   "group": "Higher-paid TVA employees",
+   "how": "Their names, salaries, and job duties would be reported to Congress each year if they earn more than the top GS-13 pay rate."
+  },
+  {
+   "group": "Lower-paid TVA employees",
+   "how": "Their names and pay would not need to be listed in the report, since the cutoff would rise from $1,500 to the top GS-13 pay rate."
+  },
+  {
+   "group": "Tennessee Valley Authority",
+   "how": "It would have to prepare and file a yearly financial statement and report with Congress every March."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive a yearly report on TVA's finances and the pay of its higher-earning staff."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

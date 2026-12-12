@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require the VA to have a breast and gynecologic cancer care coordinator in each of its regional health networks.",
+ "what_it_does": "If it became law, the bill would require the Department of Veterans Affairs (VA) to hire or assign a Regional Breast Cancer and Gynecologic Cancer Care Coordinator for each of its regional health care areas, called Veteran Integrated Services Networks. These coordinators would help make sure VA doctors and outside community care providers who treat breast and gynecologic cancers work together on a veteran's care. The bill passed the House and is now waiting in the Senate Committee on Veterans' Affairs.",
+ "who_it_affects": [
+  {
+   "group": "Veterans diagnosed with a breast or gynecologic condition who qualify for the Veterans Community Care Program",
+   "how": "They would be eligible for help coordinating care between VA clinicians and outside providers."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would have to hire or designate a breast and gynecologic cancer care coordinator for each regional health network."
+  },
+  {
+   "group": "Community care providers who treat breast and gynecologic cancers",
+   "how": "They would work with VA coordinators to coordinate care with VA clinicians for eligible veterans."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

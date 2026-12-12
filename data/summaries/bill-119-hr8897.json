@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would have TSA test special airport security lanes for passengers traveling with children 12 and younger.",
+ "what_it_does": "This bill would direct the Transportation Security Administration (TSA) to start a pilot program testing different security screening options for passengers traveling with children age 12 and younger. TSA would set up separate screening lanes and screening methods meant to make travel easier for these passengers. The pilot would run at no fewer than five airports, with priority given to airports that serve many families traveling with children. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Parents and other adults flying with children 12 and younger",
+   "how": "They could use separate security lanes and screening methods at the airports chosen for the pilot program."
+  },
+  {
+   "group": "Transportation Security Administration (TSA)",
+   "how": "The agency would have to design and run the pilot program at a minimum of five airports."
+  },
+  {
+   "group": "Airports with many family travelers",
+   "how": "These airports would be given priority to host the new family screening lanes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

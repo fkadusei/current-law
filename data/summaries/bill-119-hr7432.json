@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would let states use federal foster care transition funds to help former foster youth find and keep housing.",
+ "what_it_does": "The bill would let states use money from the federal Chafee program, which helps young people leaving foster care, to pay for housing support services such as financial counseling. These services would be for young people up to age 26 who have been in foster care and get help through HUD's Family Unification Program housing vouchers. HHS and HUD would have to issue joint guidance to state child welfare agencies and public housing authorities on working together. HHS would also have to report on foster youth who get federal housing help, including how many find stable housing and how many become homeless.",
+ "who_it_affects": [
+  {
+   "group": "Young people up to age 26 who were in foster care and use HUD Family Unification Program vouchers",
+   "how": "They could get supportive services, such as financial counseling, to help them get or keep housing."
+  },
+  {
+   "group": "State, territorial, and tribal child welfare agencies",
+   "how": "They would be allowed to spend Chafee program grant money on housing support services and would get new federal guidance on working with housing authorities."
+  },
+  {
+   "group": "Public housing authorities",
+   "how": "They would receive joint HHS-HUD guidance on coordinating housing support services with child welfare agencies."
+  },
+  {
+   "group": "Department of Health and Human Services and Department of Housing and Urban Development",
+   "how": "They would have to write joint guidance, and HHS would have to report on housing outcomes for foster youth, with recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

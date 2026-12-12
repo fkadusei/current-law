@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have the National Science Foundation fund research and a study to expand math and statistical modeling education in K-12 schools.",
+ "what_it_does": "The National Science Foundation (NSF) would give competitive awards to colleges, universities, and nonprofit groups for research and development on teaching math and statistical modeling, such as data science and computational thinking, in elementary and secondary schools. The power to make these awards would end on September 30, 2029. The NSF would also seek an agreement with the National Academies of Sciences, Engineering, and Medicine to study and report on how this kind of modeling is taught in schools.",
+ "who_it_affects": [
+  {
+   "group": "Colleges, universities, and nonprofit organizations",
+   "how": "They could compete for NSF awards to research and develop ways to teach math and statistical modeling in schools."
+  },
+  {
+   "group": "Elementary and secondary school students and teachers",
+   "how": "They could see new teaching approaches in math modeling, data science, and computational thinking that come out of the funded research."
+  },
+  {
+   "group": "National Science Foundation",
+   "how": "It would be required to run the award program and seek a study agreement with the National Academies."
+  },
+  {
+   "group": "National Academies of Sciences, Engineering, and Medicine",
+   "how": "It could be asked to study and report on math and statistical modeling education in schools."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the NSF's authority to make the awards would end on September 30, 2029.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

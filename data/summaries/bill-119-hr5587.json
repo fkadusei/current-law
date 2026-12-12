@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let some geothermal drilling on state and private land skip federal drilling permits and environmental reviews.",
+ "what_it_does": "For geothermal exploration and production on land whose surface is not federally owned, the Interior Department could not require a federal drilling permit if the US owns less than half of the underground geothermal resource and the operator gives Interior a state permit. Such projects would not count as major federal actions, so they would skip federal environmental review under NEPA. They would also skip Endangered Species Act consultation. They would skip federal historic preservation review unless the state has no law protecting historic properties. Indian lands would not be covered.",
+ "who_it_affects": [
+  {
+   "group": "Geothermal energy developers and operators",
+   "how": "They could drill on state and private land with a state permit instead of a federal permit and federal reviews, when the US owns less than half of the geothermal resource."
+  },
+  {
+   "group": "Owners of state and private land with geothermal resources",
+   "how": "Geothermal projects on their land could face fewer federal steps before going forward."
+  },
+  {
+   "group": "State permitting agencies",
+   "how": "Their permits would take the place of the federal drilling permit for these projects."
+  },
+  {
+   "group": "Interior Department",
+   "how": "It would lose authority to require federal drilling permits and environmental, endangered species, and most historic reviews for these projects."
+  },
+  {
+   "group": "Tribes",
+   "how": "Indian lands would be left out of the exemptions, so current federal rules would still apply there."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

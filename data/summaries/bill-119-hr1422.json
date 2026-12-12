@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would require sanctions on foreign people and companies that knowingly deal in oil, gas, or petrochemicals from Iran.",
+ "what_it_does": "The bill would require the President to block visas and freeze property of any foreign person or company that knowingly takes part in processing, exporting, or selling oil, gas, liquefied natural gas, or other petrochemical products from Iran after the bill becomes law. Sanctions would also have to cover certain people linked to those targeted, such as a sanctioned company's subsidiaries and corporate officers. There would be exceptions, including for importing goods and for humanitarian aid. The State Department would also set up a working group to coordinate enforcement with other countries and could pay rewards for tips that identify sanctioned people or those trying to evade the sanctions.",
+ "who_it_affects": [
+  {
+   "group": "Foreign companies and individuals in the oil, gas, and petrochemical trade",
+   "how": "They would face visa bans and frozen property if they knowingly deal in petroleum or petrochemical products from Iran."
+  },
+  {
+   "group": "Subsidiaries and corporate officers of sanctioned foreign businesses",
+   "how": "They would also have to be sanctioned because of their link to a sanctioned business."
+  },
+  {
+   "group": "Groups providing humanitarian aid",
+   "how": "Transactions for humanitarian assistance would be excluded from these sanctions."
+  },
+  {
+   "group": "People with information about sanctions violations",
+   "how": "They could be eligible for State Department reward payments for tips that identify sanctioned people or sanctions evaders."
+  },
+  {
+   "group": "US State Department and other federal agencies",
+   "how": "They would have to form an interagency working group to seek an international group that coordinates enforcement of Iran sanctions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the sanctions would apply to transactions that occur after the bill is enacted.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

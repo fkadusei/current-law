@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would let the federal government lease mineral deposits under federal land inside Carlsbad, New Mexico, if the city agrees in writing.",
+ "what_it_does": "This bill passed the House and is now in the Senate; it is not law. It would allow the Bureau of Land Management to lease mineral deposits on federal land within the city of Carlsbad, New Mexico, but only with the city's written consent. Each lease would have to bar companies from using the land's surface, called a \"no surface occupancy\" rule. Companies holding these leases would have to provide certain financial guarantees before starting work.",
+ "who_it_affects": [
+  {
+   "group": "City of Carlsbad, New Mexico",
+   "how": "The city would have to give written consent before any federal mineral leasing could happen within its limits."
+  },
+  {
+   "group": "Energy and mining companies",
+   "how": "Companies could get leases for minerals under federal land in Carlsbad but could not use the surface and would have to post financial guarantees first."
+  },
+  {
+   "group": "Carlsbad residents",
+   "how": "Mineral development could occur beneath federal land in the city, but the leases would bar surface operations on that land."
+  },
+  {
+   "group": "Bureau of Land Management",
+   "how": "The agency would gain authority to issue these leases and would have to include the no-surface-use rule in each one."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

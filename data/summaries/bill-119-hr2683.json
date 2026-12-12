@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would let the U.S. apply export controls when foreign persons use controlled items remotely, such as through the cloud.",
+ "what_it_does": "U.S. export control law lets the Commerce Department limit shipping certain sensitive items, like goods with both civilian and military uses, to foreign persons. This bill would extend those rules to cover \"remote access,\" meaning a foreign person using a controlled item over a network connection, such as the internet or a cloud computing service, without the item being physically shipped. Commerce's Bureau of Industry and Security would be able to require licenses for such remote access and impose penalties for violations. Commerce could also define other forms of access as remote access through regulations.",
+ "who_it_affects": [
+  {
+   "group": "Cloud computing and data center companies",
+   "how": "They could need Commerce Department licenses before letting foreign persons remotely use controlled items, such as advanced computing hardware, through their services."
+  },
+  {
+   "group": "U.S. businesses that own export-controlled technology",
+   "how": "They could face license requirements and penalties if foreign persons access their controlled items over a network."
+  },
+  {
+   "group": "Foreign persons and foreign companies",
+   "how": "Their ability to use controlled U.S. items remotely over the internet or cloud services could be restricted or require a license."
+  },
+  {
+   "group": "Commerce Department's Bureau of Industry and Security",
+   "how": "It would gain authority to issue licenses, write rules, and enforce penalties covering remote access to controlled items."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

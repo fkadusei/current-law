@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would bar the President, Vice President, Members of Congress, Supreme Court Justices, and their families from buying individual stocks.",
+ "what_it_does": "The bill would ban these officials, their spouses, and their dependent children from buying stock in publicly traded companies. Widely held investment funds, certain trusts, and automatic dividend reinvestment would be exempt. Before selling a covered stock, the official would have to file a public notice 7 to 14 days ahead, which would be posted online. Breaking the rules would bring a fee of at least $2,000 or 10% of the trade's value, plus any profit made, and a requirement to sell any stock bought.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress",
+   "how": "They would be barred from buying individual stocks and would have to give public notice 7 to 14 days before selling any."
+  },
+  {
+   "group": "The President and Vice President",
+   "how": "They would face the same ban on buying stocks and the same advance notice rule for sales."
+  },
+  {
+   "group": "Supreme Court Justices",
+   "how": "They would face the same ban on buying stocks and the same advance notice rule for sales."
+  },
+  {
+   "group": "Spouses and dependent children of these officials",
+   "how": "They would also be barred from buying stocks, unless the trading is part of their main job or tied to their pay or work duties."
+  },
+  {
+   "group": "Officials who break the rules",
+   "how": "They would owe a fee of at least $2,000 or 10% of the trade's value plus any profit, and could not pay it with campaign money or official funds."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

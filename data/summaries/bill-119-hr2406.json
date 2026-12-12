@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would expand NOAA's rules on preventing and responding to sexual harassment and assault, including for fishing observers.",
+ "what_it_does": "This bill would extend NOAA's sexual harassment and assault policy to fishing observers, at-sea monitors, and regional fishery council members and staff. It would make assault, intimidation, or sexual harassment of an observer or data collector unlawful even if it was not forcible. It would require NOAA to report people named in harassment or assault claims on ships to the Coast Guard, and it would bar people convicted of certain sex crimes from joining NOAA's commissioned corps. It would also create a confidential reporting option so people can get help without starting an investigation, and it would expand NOAA's reporting requirements.",
+ "who_it_affects": [
+  {
+   "group": "Fishing observers, at-sea monitors, and data collectors",
+   "how": "They would be covered by NOAA's harassment and assault policy and would be protected from non-forcible assault, intimidation, or harassment."
+  },
+  {
+   "group": "NOAA employees and contractors",
+   "how": "They could report harassment or assault confidentially and get services without triggering an investigation, and those accused in claims tied to NOAA ships could have their names reported to the Coast Guard."
+  },
+  {
+   "group": "Members and staff of regional fishery management councils",
+   "how": "They would be covered by NOAA's sexual harassment prevention and response policy."
+  },
+  {
+   "group": "People convicted of certain sexual offenses",
+   "how": "They would be barred from enlisting in or being commissioned by NOAA."
+  },
+  {
+   "group": "Fishing vessel crews and operators",
+   "how": "Assault, intimidation, or harassment of observers on board would be unlawful even if it was not forcible."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

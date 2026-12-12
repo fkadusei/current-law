@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would have the FBI give criminal records to state licensing boards for background checks on workers licensed through interstate compacts.",
+ "what_it_does": "The bill would require the FBI to share criminal history records with state occupational or professional licensing boards. The boards would use these records to run background checks on people applying for a license to work in states that belong to an interstate compact, which lets someone licensed in one member state work more easily in other member states. Licensing boards would not be allowed to share the criminal records with the compact's commission, other state agencies or boards, or the public. They could only tell the commission that a background check was done and whether the applicant passed.",
+ "who_it_affects": [
+  {
+   "group": "Licensed workers seeking to practice in other compact states (such as nurses, counselors, or other professionals)",
+   "how": "They would face FBI criminal background checks when applying for a license through an interstate compact."
+  },
+  {
+   "group": "State occupational and professional licensing boards",
+   "how": "They would receive FBI criminal history records for background checks but would be barred from sharing those records beyond reporting whether a check was completed and satisfactory."
+  },
+  {
+   "group": "Federal Bureau of Investigation",
+   "how": "It would be required to provide criminal history records to state licensing boards for these compact background checks."
+  },
+  {
+   "group": "Interstate compact commissions",
+   "how": "They would not receive applicants' criminal records, only notice that a background check was done and whether it was satisfactory."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,36 @@
+{
+ "headline": "Pending bill would bar DC's local government from changing criminal sentences and would narrow special sentencing rules for young offenders.",
+ "what_it_does": "This bill would stop the District of Columbia government from passing any law, resolution, or rule that changes criminal sentences in place when the bill is enacted. It would lower the maximum age to count as a \"youth offender\" in DC from 24 to 18. It would also end a rule that lets DC judges give youth offenders less than the mandatory minimum sentence. The DC Attorney General's office would have to post youth offender crime data online and update it every month.",
+ "who_it_affects": [
+  {
+   "group": "DC Council and DC government",
+   "how": "They would lose the power to change criminal sentences that are in effect when the bill becomes law."
+  },
+  {
+   "group": "People ages 19 to 24 charged with crimes in DC",
+   "how": "They would no longer count as youth offenders, so they could not get the more flexible sentencing options, such as probation instead of jail, available to youth offenders."
+  },
+  {
+   "group": "Youth offenders in DC",
+   "how": "Judges could no longer sentence them below the mandatory minimum term required by law."
+  },
+  {
+   "group": "DC criminal court judges",
+   "how": "They would have less discretion to reduce or modify sentences for young offenders."
+  },
+  {
+   "group": "Office of the Attorney General for DC",
+   "how": "It would have to publish youth offender crime data on a public website and update it monthly."
+  },
+  {
+   "group": "DC residents",
+   "how": "They would be able to view monthly youth offender crime data online."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

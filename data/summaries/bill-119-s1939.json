@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would protect people and groups that donate or give out pet food and pet supplies from many lawsuits and criminal charges.",
+ "what_it_does": "The bill would limit civil and criminal liability for people and businesses that donate pet food or pet supplies in good faith to nonprofits (such as animal shelters), states, or local governments. It would also limit liability for those groups when they receive the items in good faith and pass them on for pets, service animals, or emotional support animals. Donors of items that fall short of quality or labeling standards would also be protected if the receiving group is told about the problem and agrees to fix the items. The protections would not cover gross negligence or intentional misconduct that causes injury or death.",
+ "who_it_affects": [
+  {
+   "group": "People and businesses that donate pet food or pet supplies",
+   "how": "They would face less risk of being sued or charged over the condition, age, or packaging of items they donate in good faith."
+  },
+  {
+   "group": "Animal shelters and other nonprofit organizations",
+   "how": "They would be shielded from most liability for donated pet food and supplies they receive and give out in good faith."
+  },
+  {
+   "group": "State and local governments",
+   "how": "They would get the same liability protections as nonprofits when they receive and distribute donated pet items."
+  },
+  {
+   "group": "Pet owners and people with service or emotional support animals who receive donated items",
+   "how": "Their ability to sue over harm from donated items would be limited to cases of gross negligence or intentional misconduct that causes injury or death."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

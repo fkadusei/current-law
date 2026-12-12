@@ -1,0 +1,40 @@
+{
+ "headline": "This pending bill would fund military construction, military family housing, and the Department of Veterans Affairs for the 2027 budget year.",
+ "what_it_does": "This bill would provide federal money for the budget year ending September 30, 2027, for building and maintaining military bases and housing for all service branches, the National Guard, and the Reserves. It would fund the Department of Veterans Affairs, including veterans' benefits, VA health care, national cemeteries, and a fund for health costs tied to toxic exposures during military service. It would also fund related agencies such as the Court of Appeals for Veterans Claims, the American Battle Monuments Commission, Army cemeteries, and the Armed Forces Retirement Home, and would set rules on how the money can be used. The bill passed the House and is pending in the Senate; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "Veterans",
+   "how": "The bill would fund VA benefits, VA health care, and the processing of veterans' claims."
+  },
+  {
+   "group": "Veterans exposed to toxic substances during service",
+   "how": "The bill would provide money to the Cost of War Toxic Exposures Fund, which pays for related care and benefits."
+  },
+  {
+   "group": "Service members and their families",
+   "how": "The bill would fund construction, operation, and upkeep of military family housing and housing for unmarried service members."
+  },
+  {
+   "group": "Members of the National Guard and Reserves",
+   "how": "The bill would fund construction projects for Army and Air National Guard and Army, Navy, and Air Force Reserve facilities."
+  },
+  {
+   "group": "Families of deceased veterans",
+   "how": "The bill would fund national cemeteries and Army cemeteries where veterans are buried."
+  },
+  {
+   "group": "Retired military residents of the Armed Forces Retirement Home",
+   "how": "The bill would provide funding to operate the retirement home."
+  },
+  {
+   "group": "Communities near former military bases",
+   "how": "The bill would fund the Base Closure Account, which pays for costs related to closed bases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the funding would apply to the federal budget year ending September 30, 2027.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

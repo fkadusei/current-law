@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require companies with unequal-vote share classes to disclose how much voting power insiders and big owners hold.",
+ "what_it_does": "Some companies issue different classes of shares with different voting rights, such as low-vote shares for the public and high-vote shares for founders and executives. This bill would require such companies to include extra information in proxy or consent materials sent to shareholders. For each director, director nominee, named executive officer, and anyone holding 5% or more of the total voting power, the company would have to list how many voting shares of each class the person owns and how much voting power the person holds.",
+ "who_it_affects": [
+  {
+   "group": "Publicly traded companies with multi-class share structures",
+   "how": "They would have to add voting-power details about key people to their proxy and consent solicitation materials."
+  },
+  {
+   "group": "Company founders, directors, top executives, and owners of 5% or more of voting power at these companies",
+   "how": "Their share holdings and voting power would be publicly disclosed in shareholder voting materials."
+  },
+  {
+   "group": "Shareholders and investors in companies with multi-class shares",
+   "how": "They would receive more information about who controls votes, including director elections, at those companies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

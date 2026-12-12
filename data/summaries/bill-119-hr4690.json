@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would end the requirement to phase out fossil fuel use in new and majorly renovated federal buildings by 2030.",
+ "what_it_does": "The bill would repeal federal building energy rules that require new federal buildings, and those getting major renovations, to stop using fossil fuels by fiscal year 2030. The Department of Energy would have to apply the building standards as if the phase-out had never taken effect, until it writes new standards. Green building certification systems used for federal buildings could not deny a building certification just because it uses fossil fuels directly or indirectly.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that build or renovate buildings",
+   "how": "They would no longer have to design new or majorly renovated buildings to end fossil fuel use by 2030."
+  },
+  {
+   "group": "Department of Energy",
+   "how": "It would have to enforce building standards without the fossil fuel phase-out and would be directed to issue revised standards."
+  },
+  {
+   "group": "Green building certification organizations",
+   "how": "Systems that certify federal buildings could not refuse green building certification based only on fossil fuel use."
+  },
+  {
+   "group": "Companies that design, build, or supply energy systems for federal buildings",
+   "how": "Federal projects could keep using equipment that runs on natural gas, oil, or other fossil fuels."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

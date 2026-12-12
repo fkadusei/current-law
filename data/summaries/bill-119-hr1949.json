@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would end Energy Department approval for natural gas imports and exports and give FERC sole authority over related facilities.",
+ "what_it_does": "The bill would repeal rules in the Natural Gas Act that require the Department of Energy (DOE) to approve imports and exports of natural gas, including rules tied to whether a country has a free trade agreement with the US. It would give the Federal Energy Regulatory Commission (FERC) sole power to approve or deny facilities, such as liquefied natural gas (LNG) terminals, used to export or import natural gas. When reviewing these applications, FERC would have to treat natural gas imports and exports as being in the public interest. The bill passed the House and is waiting for action in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "Companies that export or import natural gas, including LNG",
+   "how": "They would no longer need separate DOE approval to export or import gas, including to countries without a US free trade agreement."
+  },
+  {
+   "group": "Companies that build or run LNG terminals and similar facilities",
+   "how": "They would apply only to FERC, which would have to treat their imports or exports as in the public interest when deciding."
+  },
+  {
+   "group": "Department of Energy",
+   "how": "It would lose its role in approving natural gas imports and exports."
+  },
+  {
+   "group": "Federal Energy Regulatory Commission",
+   "how": "It would become the only federal agency deciding whether natural gas import and export facilities can be built, expanded, or operated."
+  },
+  {
+   "group": "Foreign countries that buy US natural gas",
+   "how": "Countries without a US free trade agreement would no longer face a separate DOE approval step before receiving US gas exports."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

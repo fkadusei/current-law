@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require all ocean shipments of Transportation Department-funded cargo to travel on U.S.-flagged ships, up from the current 50% minimum.",
+ "what_it_does": "This bill would require 100% of equipment, materials, and goods bought, supplied, or paid for by the Department of Transportation (DOT) and shipped by sea to travel on U.S.-flagged commercial ships. Today, cargo preference laws generally require at least 50% of such civilian federal cargo to go on U.S.-flagged ships. The rule would apply to DOT's own purchases and to groups that receive DOT funding for cargo. As under current law, the rule would apply only when U.S.-flagged ships are available at fair and reasonable rates, with fair participation by geographic area.",
+ "who_it_affects": [
+  {
+   "group": "U.S.-flagged shipping companies and their crews",
+   "how": "They would be entitled to carry all DOT-funded ocean cargo, rather than at least half of it, when available at fair and reasonable rates."
+  },
+  {
+   "group": "Recipients of DOT funding, such as state and local transportation agencies",
+   "how": "They would have to ship all DOT-financed cargo that travels by sea on U.S.-flagged vessels when those ships are available at fair and reasonable rates."
+  },
+  {
+   "group": "Department of Transportation",
+   "how": "It would have to use U.S.-flagged commercial ships for all ocean shipping of cargo it buys or contracts for, when available at fair and reasonable rates."
+  },
+  {
+   "group": "Foreign-flagged shipping companies",
+   "how": "They would generally no longer carry DOT-funded ocean cargo when U.S.-flagged ships are available at fair and reasonable rates."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

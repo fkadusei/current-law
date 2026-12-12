@@ -1,0 +1,20 @@
+{
+ "headline": "House-passed bill would bar the Federal Reserve from creating or issuing a government digital dollar, also called a central bank digital currency.",
+ "what_it_does": "This bill would stop Federal Reserve banks from issuing a central bank digital currency, meaning a digital dollar issued directly by the central bank. It would also bar Federal Reserve banks from offering products or services directly to individuals or holding accounts for them. The Federal Reserve Board would be barred from using such a currency to carry out monetary policy and from testing, studying, creating, or putting one in place, with some exceptions listed in the bill. It passed the House on July 17, 2025, but is not law.",
+ "who_it_affects": [
+  {
+   "group": "The Federal Reserve Board and Federal Reserve banks",
+   "how": "They would be barred from issuing, testing, studying, or using a central bank digital currency and from offering accounts or services directly to individuals, with some exceptions."
+  },
+  {
+   "group": "Individual consumers",
+   "how": "They would not be able to hold an account at a Federal Reserve bank or use a Fed-issued digital dollar."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would bar Washington, DC from limiting its cooperation with federal immigration enforcement, with exceptions for crime victims and witnesses.",
+ "what_it_does": "The bill would stop the District of Columbia from having laws, policies, or practices that block its agencies from sharing or receiving information about a person's citizenship or immigration status with other governments. It would also stop DC from refusing lawful Department of Homeland Security (DHS) requests to hold someone in custody for up to 48 hours past their release time, or to give notice before releasing them. DC could still choose not to share information or honor these requests for people who come forward as crime victims or witnesses. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "DC government agencies, police, and jails",
+   "how": "They could not be barred by local rules from sharing immigration status information or from honoring DHS hold and release-notice requests."
+  },
+  {
+   "group": "Immigrants held in DC custody",
+   "how": "They could be held up to 48 extra hours at DHS's request, or DHS could be told when they are released, so DHS could pursue removal."
+  },
+  {
+   "group": "Immigrants who report crimes or serve as witnesses in DC",
+   "how": "DC would still be allowed to protect their information and decline DHS hold requests for them."
+  },
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would get more cooperation from DC on information sharing and custody requests."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

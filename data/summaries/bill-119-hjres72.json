@@ -1,0 +1,20 @@
+{
+ "headline": "A resolution that would end a national emergency the President declared on February 1, 2025.",
+ "what_it_does": "This joint resolution would end a national emergency that the President declared on February 1, 2025. Under the National Emergencies Act, Congress can end a national emergency by passing a joint resolution like this one. The bill's text and title do not say which emergency it covers or what specific powers would stop. Several emergency orders were issued that day, some tied to tariffs on imports, but the source does not confirm which one this resolution targets.",
+ "who_it_affects": [
+  {
+   "group": "The President and federal agencies",
+   "how": "They would lose any special powers that depend on the February 1, 2025, national emergency."
+  },
+  {
+   "group": "Businesses and consumers affected by actions taken under that emergency",
+   "how": "Any rules or charges based on that emergency, possibly including tariffs on some imported goods, could end, but the source does not say which ones."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

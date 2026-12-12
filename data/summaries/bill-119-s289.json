@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would ban consumer products containing 10% or more sodium nitrite, with exceptions for certain drugs, medical devices, cosmetics, and foods.",
+ "what_it_does": "This bill would make any consumer product with a sodium nitrite concentration of 10% or higher a banned hazardous product. The ban would not apply to certain drugs, medical devices, cosmetics, or food products. The bill has passed both the House and Senate but is not yet law.",
+ "who_it_affects": [
+  {
+   "group": "Companies that make or sell high-concentration sodium nitrite products",
+   "how": "They would no longer be allowed to sell consumer products with 10% or more sodium nitrite, unless the product falls under an exception."
+  },
+  {
+   "group": "Consumers, including young people",
+   "how": "They would no longer be able to buy consumer products with high concentrations of sodium nitrite."
+  },
+  {
+   "group": "Makers of certain drugs, medical devices, cosmetics, and food products",
+   "how": "Their products would be exempt from the ban."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

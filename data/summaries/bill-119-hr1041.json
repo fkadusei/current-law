@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would stop the VA from reporting veterans to the gun background check system just because a fiduciary manages their benefits.",
+ "what_it_does": "If it became law, this bill would bar the Department of Veterans Affairs (VA) from sending a veteran's or beneficiary's personal information to the National Instant Criminal Background Check System (NICS) only because the VA appointed a fiduciary to manage their benefits. Gun dealers and importers use NICS to check buyers. The VA could still send the information if a judge or court has found the person to be a danger to themselves or others. The bill passed the House and is now with the Senate Committee on Veterans' Affairs.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and VA beneficiaries who have a fiduciary managing their benefits",
+   "how": "They would no longer be reported to the gun background check system for that reason alone, unless a court found them dangerous."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would have to change its rules for sending information to the background check system."
+  },
+  {
+   "group": "Licensed firearm dealers and importers",
+   "how": "Background checks they run would no longer flag buyers based only on having a VA-appointed fiduciary."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

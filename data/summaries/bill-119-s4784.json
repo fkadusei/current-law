@@ -1,0 +1,36 @@
+{
+ "headline": "Pending Senate bill would set Defense Department policies, troop levels, weapons purchases, and military construction for fiscal year 2027.",
+ "what_it_does": "This bill would set yearly policies and spending authority for the Department of Defense and the Department of Energy's nuclear security programs for fiscal year 2027. It would approve buying items like aircraft and ships, set how many active duty and reserve troops the military can have, and set rules on military pay and health care. It would also set rules for defense contracting, cyber operations, artificial intelligence, and dealings with other countries in the Middle East, Europe, and the Indo-Pacific. It would let the Pentagon's Office of Strategic Capital invest directly in companies working on batteries and critical minerals, and would require reviews of access to materials like boron carbide, copper foil, and synthetic diamond.",
+ "who_it_affects": [
+  {
+   "group": "Active duty and reserve service members",
+   "how": "The bill would set troop strength levels and policies on military pay and health care."
+  },
+  {
+   "group": "Military families who use military health care",
+   "how": "The bill would set policy on aspects of the military health care system."
+  },
+  {
+   "group": "Defense contractors and suppliers",
+   "how": "The bill would approve purchases of aircraft, ships, and other items and change rules on defense contracting."
+  },
+  {
+   "group": "Companies working on batteries and critical minerals, materials, and chemicals",
+   "how": "The Pentagon's Office of Strategic Capital would be allowed to buy ownership stakes in these companies."
+  },
+  {
+   "group": "Communities near military bases and construction sites",
+   "how": "The bill would approve specific military construction projects and extend some approved in earlier years."
+  },
+  {
+   "group": "National Nuclear Security Administration and Defense Nuclear Facilities Safety Board",
+   "how": "The bill would authorize these nuclear security agencies and their programs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; it would cover fiscal year 2027 (October 1, 2026 through September 30, 2027).",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

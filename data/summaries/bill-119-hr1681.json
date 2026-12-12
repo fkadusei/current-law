@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would create a federal strike force to speed up agency reviews of requests to put broadband and other communications equipment on public lands.",
+ "what_it_does": "The bill would set up an interagency strike force to help federal land agencies review requests to build or change communications facilities on public lands, which need a permit called a communications use authorization. The strike force would hold regular calls to make sure agencies prioritize these reviews, set goals for completing them, and track whether agencies meet those goals. It would include the head of the National Telecommunications and Information Administration, the heads of federal land management agencies, and others chosen by the Departments of Agriculture and the Interior. The strike force would also have to report to Congress on how well it is working.",
+ "who_it_affects": [
+  {
+   "group": "Internet and communications companies seeking to build on federal land",
+   "how": "Their permit requests to place or modify equipment on public lands would get prioritized review with set goals for completion."
+  },
+  {
+   "group": "Federal land management agencies and the National Telecommunications and Information Administration",
+   "how": "Their leaders would serve on the strike force and be held accountable for meeting review goals."
+  },
+  {
+   "group": "Departments of Agriculture and the Interior",
+   "how": "They would designate additional strike force members."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

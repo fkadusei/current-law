@@ -1,0 +1,40 @@
+{
+ "headline": "House-passed bill would set 2026 funding for the Treasury, the White House, federal courts, D.C., the State Department, and foreign aid.",
+ "what_it_does": "This bill would provide money for fiscal year 2026 to several federal departments and agencies. It combines 2 of the 12 yearly spending bills: one covering financial services and general government, and one covering national security, the State Department, and related programs. It would also set rules and limits on how the money provided in this and other spending laws may be used. The summary does not list specific dollar amounts.",
+ "who_it_affects": [
+  {
+   "group": "Department of the Treasury and its employees",
+   "how": "The Treasury Department would receive its funding for fiscal year 2026 under this bill."
+  },
+  {
+   "group": "Executive Office of the President",
+   "how": "White House offices would get their 2026 operating funds through this bill."
+  },
+  {
+   "group": "Federal courts",
+   "how": "The federal judiciary would be funded for fiscal year 2026."
+  },
+  {
+   "group": "Residents of the District of Columbia",
+   "how": "The bill would provide federal funding for the District of Columbia government and programs."
+  },
+  {
+   "group": "State Department and U.S. diplomats",
+   "how": "The State Department and related programs would receive their 2026 funding, including money to run foreign affairs."
+  },
+  {
+   "group": "People and governments in other countries that receive U.S. foreign aid",
+   "how": "The bill would fund economic aid, security aid, and contributions to international organizations."
+  },
+  {
+   "group": "U.S. businesses that export or invest abroad",
+   "how": "The bill would fund federal programs that support exports and overseas investment."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the funding would apply to fiscal year 2026 (October 1, 2025 to September 30, 2026).",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

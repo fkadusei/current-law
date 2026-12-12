@@ -1,0 +1,24 @@
+{
+ "headline": "Would require a federal agency to study and report on how well mobile phone networks are protected from cyberattacks and spying by foreign adversaries.",
+ "what_it_does": "The bill would require the National Telecommunications and Information Administration (NTIA) to examine the cybersecurity of mobile service networks. It would look at how vulnerable these networks and mobile devices are to cyberattacks and surveillance by adversaries. The NTIA's report would assess how much mobile service providers have fixed certain weaknesses, how far they use cybersecurity best practices and risk frameworks, and how common and effective their encryption and authentication methods are. The summary describes a study and report, not new rules for companies.",
+ "who_it_affects": [
+  {
+   "group": "Mobile phone service providers",
+   "how": "Their cybersecurity practices, fixes for known weaknesses, and use of encryption would be reviewed in a federal report."
+  },
+  {
+   "group": "National Telecommunications and Information Administration",
+   "how": "The agency would have to carry out the study and write the report."
+  },
+  {
+   "group": "People who use cell phones and mobile devices",
+   "how": "The security of the networks and devices they use would be studied, though the bill itself would not directly change their service."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would require the Justice Department to propose mental health programs for police, firefighters, and 911 dispatchers with job-related PTSD.",
+ "what_it_does": "The bill would require a Justice Department office, Community Oriented Policing Services, to write a report proposing one or more programs to provide mental health care to public safety officers and 911 dispatchers. Any proposed program would be run by the Justice Department and would offer treatment and preventive care for job-related post-traumatic stress disorder or acute stress disorder. The report would also have to include draft wording for new laws and an estimated cost for each proposed program. The bill would not itself create a care program.",
+ "who_it_affects": [
+  {
+   "group": "Public safety officers, such as police officers and firefighters",
+   "how": "They could later gain access to Justice Department programs for job-related PTSD or acute stress disorder if Congress acts on the report."
+  },
+  {
+   "group": "Public safety telecommunicators, such as 911 dispatchers",
+   "how": "They would be included in the proposed programs for treatment and preventive care for job-related stress disorders."
+  },
+  {
+   "group": "The Justice Department's Community Oriented Policing Services office",
+   "how": "It would have to prepare a report with proposed programs, draft legislative language, and cost estimates."
+  },
+  {
+   "group": "Congress",
+   "how": "It would receive proposals and draft bill language it could use to create these programs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,16 @@
+{
+ "headline": "Senate-passed bill on federal land payments to small counties; details not yet summarized and it is not law.",
+ "what_it_does": "Based on its title, this bill would change Payments in Lieu of Taxes (PILT), the money the federal government pays to local governments with tax-exempt federal land. The title suggests it would aim to make these payments more even for small counties. No official summary is available, so the exact changes are unclear. The Senate passed it, and it is now waiting for action in the House.",
+ "who_it_affects": [
+  {
+   "group": "Small counties with federal land inside their borders",
+   "how": "Their PILT payments from the federal government would likely change, though the official details are not yet available."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

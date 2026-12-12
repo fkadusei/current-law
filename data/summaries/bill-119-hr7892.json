@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the Education Department to screen every FAFSA for identity fraud and require extra ID checks for flagged applicants.",
+ "what_it_does": "Starting October 1, 2026, the Department of Education would have to use a fraud detection system to review every FAFSA and flag applicants who raise a reasonable suspicion of identity fraud. Flagged applicants and the colleges listed on their FAFSA would be notified. Colleges could not pay out federal student aid to a flagged applicant until the college confirms the person's identity in person or by live video, and then tells the Department. The Department would set rules for how colleges do these checks.",
+ "who_it_affects": [
+  {
+   "group": "Students applying for federal financial aid through the FAFSA",
+   "how": "Every application would be screened, and flagged students would have to prove their identity in person or by live video before receiving aid."
+  },
+  {
+   "group": "Colleges and universities that give out federal student aid",
+   "how": "They would have to verify the identity of flagged applicants before paying aid and report confirmed identities to the Department of Education."
+  },
+  {
+   "group": "The U.S. Department of Education",
+   "how": "It would have to run a fraud detection system on all FAFSA forms, notify flagged applicants and schools, and write guidelines for identity checks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, FAFSA fraud screening would be required beginning October 1, 2026.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

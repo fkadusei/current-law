@@ -1,0 +1,20 @@
+{
+ "headline": "Senate-passed bill would bar TSA from giving members of Congress faster or special access through airport security.",
+ "what_it_does": "This bill would stop the Transportation Security Administration (TSA) from using its funds to let members of Congress skip passenger or bag screening at airports. It would also bar TSA from giving members of Congress priority or faster access to a screening line because of their position. TSA would have to update its policies and procedures to follow these rules.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress",
+   "how": "They would go through the same TSA passenger and baggage screening as other travelers, without special or faster access based on their job."
+  },
+  {
+   "group": "Transportation Security Administration (TSA)",
+   "how": "The agency would be barred from spending money on special screening treatment for members of Congress and would have to revise its policies to match."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

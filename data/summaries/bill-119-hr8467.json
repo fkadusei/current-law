@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would shift federal improper-payment rules to focus on overpayments that actually cost the government money.",
+ "what_it_does": "The bill would narrow how federal agencies track and report improper payments, focusing on payments above the correct amount that cause a financial loss to the government. Payments made to the right person for the right amount but that miss paperwork steps would no longer count, unless the steps were needed to check that the payment was valid. Agencies would have to assess their programs every three years for this risk, report steps they take to prevent such payments (such as using the Do Not Pay system), and include an estimate of these payments in their yearly budget requests. Programs could get back up to 75% of money recovered through audits, up from 25% today.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies",
+   "how": "They would have to change how they assess, track, and report improper payments, with risk reviews every three years and new estimates in their budget requests."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "It would have to write guidance to help agencies assess the risk of payments that cause financial loss."
+  },
+  {
+   "group": "Federal programs that recover overpaid money through audits",
+   "how": "They could keep up to 75% of recovered funds instead of the current 25%."
+  },
+  {
+   "group": "People and organizations that receive federal payments",
+   "how": "Agencies would focus more on catching overpayments, including through checks like the Do Not Pay system."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

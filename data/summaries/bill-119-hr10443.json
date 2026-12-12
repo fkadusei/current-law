@@ -1,0 +1,28 @@
+{
+ "headline": "Pending House-passed bill would expand the federal AbilityOne jobs program to more people with disabilities and change rules for participating employers.",
+ "what_it_does": "The bill would change AbilityOne, a federal program in which nonprofits employ blind or severely disabled people to provide goods and services to federal agencies. It would let more people with disabilities take part, including those who face job barriers because of a disability, and allow them to work in supervisory and administrative roles. Participating employers would need at least 51% of work hours done by these workers instead of 75%, would have to offer professional development, and could include state agencies. Prices for program goods and services would consider maximum employment of blind and significantly disabled people, not just fair market value.",
+ "who_it_affects": [
+  {
+   "group": "People with disabilities who face barriers to employment",
+   "how": "More of them would qualify for AbilityOne jobs, including people whose disabilities do not fully prevent competitive employment."
+  },
+  {
+   "group": "Blind and significantly disabled workers in AbilityOne",
+   "how": "They could hold supervisory and administrative roles and would receive professional development from their employers."
+  },
+  {
+   "group": "Nonprofits and state agencies that employ AbilityOne workers",
+   "how": "They would face a lower 51% work-hour requirement for disabled employees and a new duty to provide professional development, and state agencies could participate."
+  },
+  {
+   "group": "Federal agencies that buy through AbilityOne",
+   "how": "Prices they pay could reflect the goal of maximizing employment for blind and significantly disabled people, not only fair market value."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

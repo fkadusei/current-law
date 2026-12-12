@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the FAA to publish a yearly list of medications pilots and air traffic controllers can safely take.",
+ "what_it_does": "The Federal Aviation Administration (FAA) would have to create a list of prescription and over-the-counter medications that pilots and air traffic controllers may safely use while still getting their medical certification or clearance. The FAA would have to update the list every year, post it publicly on its website, and give it to people applying for a license and medical certification. Today, the FAA has lists of medications that block certification or flying, but no list of approved ones.",
+ "who_it_affects": [
+  {
+   "group": "Pilots",
+   "how": "They would have a public list showing which medications they can take without affecting their FAA medical certification."
+  },
+  {
+   "group": "Air traffic controllers",
+   "how": "They would have a public list showing which medications are acceptable for their FAA medical clearance."
+  },
+  {
+   "group": "People applying for pilot licenses and medical certificates",
+   "how": "They would receive the approved medication list as part of the application process."
+  },
+  {
+   "group": "Federal Aviation Administration",
+   "how": "The agency would have to compile, publish, and update the medication list each year."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

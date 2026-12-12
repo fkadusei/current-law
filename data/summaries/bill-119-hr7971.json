@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require the IRS to post live phone wait data online and expand taxpayers' online access to their tax records.",
+ "what_it_does": "The IRS would have to show on its website, in real time, how many callers are talking to a person, using an automated system, or waiting, plus the longest and estimated wait times and whether callbacks are available. It would also post monthly figures like average and median wait times and call lengths. The IRS would have to let taxpayers see their returns, IRS notices and letters, return and refund status, and an estimated refund date through a website or mobile app. The bill also states Congress's view that by 2028 the IRS should offer a callback for any call not answered within five minutes, but this part is not a requirement.",
+ "who_it_affects": [
+  {
+   "group": "People who call the IRS for help",
+   "how": "They would be able to check live wait times, caller counts, and callback availability on the IRS website before or while calling."
+  },
+  {
+   "group": "Individual taxpayers waiting on a refund",
+   "how": "They would be able to see their return and refund status and an estimated refund date online or in a mobile app."
+  },
+  {
+   "group": "Taxpayers who receive IRS notices or letters",
+   "how": "They would be able to view documents the IRS sent them, and documents they filed with the IRS, through an online account or app."
+  },
+  {
+   "group": "The Internal Revenue Service",
+   "how": "It would have to build and maintain public phone-wait reporting and expanded online taxpayer accounts."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

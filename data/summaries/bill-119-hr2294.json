@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would renew NOAA's coastal and ocean monitoring system through 2030 and push agencies to share ocean data with regional networks.",
+ "what_it_does": "This bill would renew funding authority for the Integrated Ocean Observing System, run by the National Oceanic and Atmospheric Administration (NOAA), through fiscal year 2030. The system uses radar, buoys, underwater gliders, ships, and computer models to track conditions along U.S. coasts and in ocean waters. The bill would also require the federal committee that coordinates the system to set rules and processes so federal agencies' regional offices and federally funded projects work with regional coastal observing systems to share data.",
+ "who_it_affects": [
+  {
+   "group": "National Oceanic and Atmospheric Administration (NOAA)",
+   "how": "NOAA's ocean observing program would be authorized to keep operating through fiscal year 2030."
+  },
+  {
+   "group": "Federal agencies on the Interagency Ocean Observation Committee",
+   "how": "The committee would have to create requirements and processes for agency regional offices and federally funded projects to share data with regional coastal observing systems."
+  },
+  {
+   "group": "Regional coastal observing systems",
+   "how": "These regional networks would be expected to work with federal agencies' regional offices and projects on sharing ocean and coastal data."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the reauthorization would run through fiscal year 2030.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

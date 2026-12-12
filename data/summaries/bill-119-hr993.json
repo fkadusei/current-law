@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require Customs and Border Protection to plan how to adopt new technologies like AI and advanced sensors for border security.",
+ "what_it_does": "If it became law, this bill would require U.S. Customs and Border Protection (CBP) and the Homeland Security science office to write a plan for finding and using new technologies, such as artificial intelligence, automation, fiber-optic sensors, radar, and imaging systems, to improve border security. It would let CBP set up Innovation Teams to study and adapt technologies already sold commercially. The plan would have to include goals, timelines, ways to measure results, how older border technology might be replaced, and the expected privacy and security impact on people living in border communities. CBP would also have to report to Congress every year on what the Innovation Teams are doing.",
+ "who_it_affects": [
+  {
+   "group": "U.S. Customs and Border Protection",
+   "how": "The agency would have to create a technology plan, could form Innovation Teams, and would have to report to Congress each year."
+  },
+  {
+   "group": "People who live in border communities",
+   "how": "The plan would have to describe how new security technology could affect their privacy and security."
+  },
+  {
+   "group": "Companies that make security and sensor technology",
+   "how": "CBP's Innovation Teams would research and adapt commercial technologies the agency might buy and use."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive the plan within 180 days and yearly reports on the Innovation Teams."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, CBP would have to give Congress the plan within 180 days of enactment and then report on the Innovation Teams every year.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

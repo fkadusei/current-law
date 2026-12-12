@@ -1,0 +1,24 @@
+{
+ "headline": "Would cancel an HHS policy on when the department must follow the federal rulemaking law's public-comment steps; failed in the Senate, 50-50.",
+ "what_it_does": "This resolution would use the Congressional Review Act to cancel an HHS policy called \"Policy on Adhering to the Text of the Administrative Procedure Act.\" That policy appears to end HHS's long-standing voluntary practice of asking for public comment on some rules, such as those about grants, benefits, and contracts, that the law does not require comment on. If the resolution became law, the policy would have no effect, and HHS could not issue a substantially similar policy without new approval from Congress. The Senate voted on it on December 18, 2025, and it failed 50-50.",
+ "who_it_affects": [
+  {
+   "group": "Department of Health and Human Services",
+   "how": "HHS would lose this policy and could not adopt a substantially similar one unless Congress later allows it."
+  },
+  {
+   "group": "People, groups, and businesses that comment on HHS rules",
+   "how": "They could keep more chances to give public input before HHS sets rules on certain grants, benefits, and contracts."
+  },
+  {
+   "group": "Organizations that receive HHS grants or contracts",
+   "how": "Rule changes affecting their grants or contracts might be more likely to go through a public notice-and-comment process first."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

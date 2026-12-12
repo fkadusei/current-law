@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would create a Treasury pilot program letting licensed private firms make small transactions while investigating sanctions violations.",
+ "what_it_does": "The bill would require the Treasury Department's Office of Foreign Assets Control (OFAC), which enforces US economic sanctions, to set up a pilot program. Under it, OFAC would license eligible private companies to make small, token (\"nominal\") financial transactions as part of their investigations into possible sanctions violations. Licensed firms would have to send OFAC monthly reports on what they did under the license. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Private investigation and compliance firms",
+   "how": "Eligible firms could apply for a license to make small financial transactions as part of sanctions-related investigations, and would have to file monthly reports if licensed."
+  },
+  {
+   "group": "Office of Foreign Assets Control (Treasury Department)",
+   "how": "The office would have to create and run the pilot licensing program and review monthly reports from licensed firms."
+  },
+  {
+   "group": "People and businesses subject to US sanctions",
+   "how": "They could face investigations by licensed private firms that are allowed to make small transactions with them to gather information."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

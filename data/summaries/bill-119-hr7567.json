@@ -1,0 +1,32 @@
+{
+ "headline": "This pending farm bill would renew and change many Agriculture Department programs, from crop support to food aid, through 2031.",
+ "what_it_does": "This bill, known as the farm bill, would renew many Department of Agriculture programs through fiscal year 2031 and make changes to them. It covers crop and price support for farmers, conservation, trade and food aid abroad, nutrition assistance, farm loans, rural development, research, forestry, energy, crop insurance, and livestock. It would also address foreign investment in U.S. farmland. The summary does not give details on the specific changes.",
+ "who_it_affects": [
+  {
+   "group": "Farmers and ranchers",
+   "how": "Would renew and change programs for crop support, crop insurance, conservation, farm loans, and livestock."
+  },
+  {
+   "group": "People who get federal food assistance",
+   "how": "Would renew and change nutrition assistance programs run by the Department of Agriculture."
+  },
+  {
+   "group": "Rural communities",
+   "how": "Would renew and change rural development programs."
+  },
+  {
+   "group": "Foreign investors in U.S. farmland",
+   "how": "Would include provisions dealing with foreign ownership of or investment in U.S. agricultural land."
+  },
+  {
+   "group": "Researchers and extension programs, including at universities",
+   "how": "Would renew and change agricultural research and extension activities."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; programs would be renewed through fiscal year 2031.",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "The PERMIT Act would narrow which waters are covered by the federal Clean Water Act by listing several types of water features as excluded.",
+ "what_it_does": "The bill would change the legal definition of \"navigable waters,\" which sets which waters the Clean Water Act covers. It would leave out five things: waste treatment systems, streams or channels that flow only right after rain or snow, farmland that was converted from wetlands in the past (\"prior converted cropland\"), groundwater, and any other features the U.S. Army Corps of Engineers decides to exclude. This summary describes the version first introduced in the House, and the version that passed the House may differ.",
+ "who_it_affects": [
+  {
+   "group": "Farmers with prior converted cropland",
+   "how": "Their former-wetland farmland would be written into law as outside the Clean Water Act's definition of covered waters."
+  },
+  {
+   "group": "Landowners, builders, and businesses with rain-only streams or channels on their property",
+   "how": "Features that flow only after rain or snow would no longer count as covered waters, which could change whether federal Clean Water Act permits are needed for work affecting them."
+  },
+  {
+   "group": "Operators of waste treatment systems",
+   "how": "Their treatment systems would be excluded from the definition of covered waters."
+  },
+  {
+   "group": "U.S. Army Corps of Engineers",
+   "how": "The agency would have authority to decide on additional water features to exclude from Clean Water Act coverage."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

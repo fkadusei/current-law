@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require US sanctions on foreign people involved in forced organ harvesting in China.",
+ "what_it_does": "This bill would require the President to sanction foreign persons who knowingly and directly took part in or helped with the forced removal of organs from people in China. Sanctions would include blocking their entry into the US and freezing their property under US control. The sanctions could not apply to imported goods or to certain humanitarian aid transactions. The power to impose these sanctions would end five years after the bill becomes law.",
+ "who_it_affects": [
+  {
+   "group": "Foreign individuals and entities involved in forced organ harvesting in China",
+   "how": "They would be barred from getting US visas, and their property and assets under US control would be frozen."
+  },
+  {
+   "group": "The President and federal agencies that handle sanctions",
+   "how": "They would be required to identify and sanction people who meet the bill's standard."
+  },
+  {
+   "group": "Groups providing humanitarian aid",
+   "how": "Certain humanitarian transactions would be protected from these sanctions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the sanctions authority would then expire five years after enactment.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would reduce some older financial statements that newer public companies must file with the SEC.",
+ "what_it_does": "The bill would ease certain reporting rules for emerging growth companies, which are newer public companies with yearly revenue below a set limit. These companies would not have to file some financial statements of businesses they buy if those statements cover time before the earliest audited period shown for their initial public offering (IPO). Companies that used to be emerging growth companies also would not have to file financial statements older than their earliest audit done for their IPO.",
+ "who_it_affects": [
+  {
+   "group": "Emerging growth companies (newer public companies with lower revenue)",
+   "how": "They would have to give the SEC fewer older financial statements about companies they acquire."
+  },
+  {
+   "group": "Companies that used to qualify as emerging growth companies",
+   "how": "They would not have to present financial statements from before their earliest IPO-related audit."
+  },
+  {
+   "group": "Investors in these companies",
+   "how": "They would see fewer older financial statements in these companies' SEC filings."
+  },
+  {
+   "group": "Securities and Exchange Commission (SEC)",
+   "how": "The agency would receive less historical financial information from these companies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

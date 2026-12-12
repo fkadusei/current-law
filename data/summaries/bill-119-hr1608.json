@@ -1,0 +1,28 @@
+{
+ "headline": "Would require Homeland Security to report to Congress on its efforts to prevent and respond to attacks that use vehicles as weapons.",
+ "what_it_does": "The bill would direct the Department of Homeland Security (DHS), working with the TSA and the Cybersecurity and Infrastructure Security Agency, to write a report on vehicle-based terrorism. The report would cover current and emerging threats, at-risk places and events such as airports and government buildings, how DHS works with police at all levels, and recommended technologies to detect and stop such attacks. The full report would be classified, but DHS could include an unclassified summary, which it would have to post on its website. DHS would also have to brief Congress on the findings.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security, TSA, and CISA",
+   "how": "These agencies would have to prepare the report, post any public summary online, and brief Congress."
+  },
+  {
+   "group": "State, local, tribal, and territorial law enforcement agencies",
+   "how": "Their coordination with DHS on preventing vehicle attacks would be described and reviewed in the report."
+  },
+  {
+   "group": "Operators of airports, government facilities, and other critical sites and large events",
+   "how": "Their locations could be reviewed as possible targets, and the report could recommend new detection or protection technologies."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive the classified report and a briefing on its findings and recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

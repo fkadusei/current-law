@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let CBP air and marine officers help foreign governments fight smuggling and let CBP pay damage claims abroad.",
+ "what_it_does": "The bill would allow officers and agents of the Air and Marine Operations unit of U.S. Customs and Border Protection (CBP) to support foreign governments. That support could include tracking and deterring smuggling of drugs, people, or goods toward the United States, tracking terrorist threats, emergency humanitarian work, and training to build up local law enforcement. It would also let CBP use its funds to pay money damages to people harmed in foreign countries by CBP employees acting in their official jobs. Right now, federal law generally does not allow these kinds of claims for acts that happen abroad.",
+ "who_it_affects": [
+  {
+   "group": "CBP Air and Marine Operations officers and agents",
+   "how": "They would be allowed to carry out support missions with foreign governments on smuggling, security threats, humanitarian aid, and training."
+  },
+  {
+   "group": "Foreign governments working with the U.S.",
+   "how": "They could receive help from CBP air and marine teams for law enforcement, monitoring, and emergencies."
+  },
+  {
+   "group": "People in foreign countries harmed by CBP operations",
+   "how": "They could seek money for injury, death, or property loss caused by CBP employees, but would have to file within two years of the incident."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, CBP's authority to pay damage claims for incidents abroad would end five years after the law is signed, and each claim would have to be filed within two years of the incident.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

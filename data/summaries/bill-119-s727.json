@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would give certain border officers hired around July 2008 a special transitional retirement benefit, including retroactive corrections.",
+ "what_it_does": "The bill would let U.S. Customs and Border Protection (CBP) officers who got a tentative job offer before July 6, 2008, but started work on or after that date, receive a transitional enhanced retirement benefit (a 'proportional annuity') without the usual mandatory retirement rules. The Office of Personnel Management would have to fix these officers' retirement payment calculations, including going back in time, using a list made by the Department of Homeland Security (DHS). DHS could also waive mandatory retirement requirements for these officers after the fact. The Government Accountability Office would have to report on CBP's policies for enhanced retirement benefits.",
+ "who_it_affects": [
+  {
+   "group": "CBP officers who received a tentative job offer before July 6, 2008, and started work on or after that date",
+   "how": "They would become eligible for the transitional enhanced retirement benefit, with their retirement payments recalculated, including retroactively."
+  },
+  {
+   "group": "Retired CBP officers in this group",
+   "how": "Their existing retirement payments could be corrected back in time, and DHS could waive mandatory retirement rules that applied to them."
+  },
+  {
+   "group": "Office of Personnel Management and Department of Homeland Security",
+   "how": "DHS would have to compile a list of affected officers, and OPM would have to correct their retirement calculations."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to study and report on CBP's policies and procedures for enhanced retirement benefits."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; corrections to retirement calculations could apply retroactively.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

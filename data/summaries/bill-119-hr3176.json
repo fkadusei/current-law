@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would extend funding approval for the U.S. volcano early warning and monitoring system through 2030.",
+ "what_it_does": "This bill would reauthorize the National Volcano Early Warning and Monitoring System, run by the U.S. Geological Survey (USGS), through fiscal year 2030. The system works with the National Oceanic and Atmospheric Administration and includes a network of monitoring equipment, volcano observatories, a national data center, and research grants to outside groups. The bill passed the House and is now pending in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "People who live near active volcanoes, such as in Alaska, Hawaii, and the Pacific Northwest",
+   "how": "They would continue to be covered by federal volcano monitoring and early warnings."
+  },
+  {
+   "group": "U.S. Geological Survey and NOAA staff",
+   "how": "The agencies would keep legal authority to run the volcano monitoring network, observatories, and data center through 2030."
+  },
+  {
+   "group": "Volcano researchers at universities and other outside organizations",
+   "how": "They could continue to apply for research grants offered through the system."
+  },
+  {
+   "group": "Airlines and air travelers",
+   "how": "Ongoing volcano monitoring helps track eruptions and ash that can affect flights."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the reauthorization would then run through fiscal year 2030.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

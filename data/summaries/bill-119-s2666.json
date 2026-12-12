@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would tighten FCC rules on phone companies tied to illegal robocalls, especially calls from outside the U.S.",
+ "what_it_does": "The bill would have the FCC write rules that could require some phone companies to post a bond (a sum of money held as a guarantee) before filing yearly anti-robocall certifications, which they need to stay on the U.S. phone network. Companies that cannot show they are legitimate, properly regulated, or able to pay fines could face this bond, while certain classes of legitimate companies would be exempt. The FCC's private traceback group, which tracks where illegal robocalls come from, would be protected from lawsuits over sharing information about suspected illegal calls and could publish a list of phone companies linked to illegal robocalls or that refuse to help trace them. The bill would also create a federal task force on robocalls that come from outside the United States.",
+ "who_it_affects": [
+  {
+   "group": "Phone companies (voice service providers)",
+   "how": "Some could be required to post a bond to stay listed in the FCC's Robocall Mitigation Database and could be named on a public list if tied to illegal robocalls or if they refuse to help trace calls."
+  },
+  {
+   "group": "The FCC's traceback consortium",
+   "how": "It would gain legal protection for sharing or publishing information about suspected illegal calls and new authority to publish a list of problem providers."
+  },
+  {
+   "group": "People who receive phone calls",
+   "how": "They could see changes in how illegal robocalls, including those from overseas, are tracked and blocked."
+  },
+  {
+   "group": "Federal agencies",
+   "how": "Agencies would take part in a new task force advising the government on foreign robocalls."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

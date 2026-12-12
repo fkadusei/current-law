@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require the SBA to report yearly on how many small businesses are certified in four federal contracting programs.",
+ "what_it_does": "This bill would require the Small Business Administration (SBA) to send Congress a yearly report as part of the President's budget request. The report would cover four programs that help certain small businesses win federal contracts: 8(a) Business Development, Women-Owned Small Business, HUBZone, and Service-Disabled Veteran-Owned Small Business. It would list how many different businesses are certified in each program, how many applied for two or more programs, and what share of applicants got two or more certifications. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small Business Administration",
+   "how": "The SBA would have to collect and report certification numbers for these four programs every year."
+  },
+  {
+   "group": "Small businesses certified in or applying to these four contracting programs",
+   "how": "Data on their certifications, including businesses holding more than one, would be counted and reported to Congress."
+  },
+  {
+   "group": "Women-owned, service-disabled veteran-owned, HUBZone, and 8(a) small businesses",
+   "how": "Information about how many of these businesses take part in the programs would become part of a yearly public report."
+  },
+  {
+   "group": "Congress",
+   "how": "Lawmakers would receive yearly data on these programs along with the President's budget request."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

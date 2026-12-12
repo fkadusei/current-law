@@ -1,0 +1,20 @@
+{
+ "headline": "Resolution would block a proposed civilian nuclear cooperation agreement between the United States and Saudi Arabia from taking effect.",
+ "what_it_does": "This joint resolution would state that Congress disapproves of a proposed agreement for civilian nuclear cooperation between the United States and Saudi Arabia. Such agreements are reviewed under section 123 of the Atomic Energy Act of 1954 and set the rules for sharing nuclear materials, equipment, and technology for non-military uses. If this resolution became law, it would stop the agreement from taking effect. It is still pending, and on December 8, 2026, the Senate voted 49-50 against a motion to begin debating it.",
+ "who_it_affects": [
+  {
+   "group": "US companies that sell nuclear power equipment, materials, or technology",
+   "how": "They would not be able to rely on this agreement to export civilian nuclear goods and services to Saudi Arabia."
+  },
+  {
+   "group": "The government of Saudi Arabia",
+   "how": "It would not receive US civilian nuclear cooperation under the terms of this agreement."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

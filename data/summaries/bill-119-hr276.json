@@ -1,0 +1,20 @@
+{
+ "headline": "A bill to rename the Gulf of Mexico as the Gulf of America in federal use has passed the House and awaits Senate action.",
+ "what_it_does": "If it became law, this bill would rename the Gulf of Mexico as the Gulf of America under federal law. It would direct federal agencies to update their documents and maps to use the new name.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies",
+   "how": "They would have to update their official documents and maps to use the name Gulf of America."
+  },
+  {
+   "group": "People who use federal maps and documents",
+   "how": "They would see the name Gulf of America instead of Gulf of Mexico on federal materials."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

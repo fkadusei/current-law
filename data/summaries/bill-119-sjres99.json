@@ -1,0 +1,24 @@
+{
+ "headline": "Would cancel a USCIS rule that ended automatic extensions of work permits for some immigrants waiting on renewal.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn a U.S. Citizenship and Immigration Services (USCIS) rule called \"Removal of the Automatic Extension of Employment Authorization Documents.\" Employment Authorization Documents are work permits for certain noncitizens. If the resolution became law, the rule would have no legal effect, and USCIS could not issue a substantially similar rule unless Congress later authorizes it. The bill text does not spell out the rule's details; based on its title, the rule ended automatic extensions of work permits while renewal applications are pending.",
+ "who_it_affects": [
+  {
+   "group": "Noncitizens who hold work permits and apply to renew them",
+   "how": "They would not be subject to the USCIS rule removing automatic extensions, which may affect whether they can keep working while waiting for a renewal decision."
+  },
+  {
+   "group": "Employers who hire workers with work permits",
+   "how": "The rules employers follow when checking whether a worker with a pending permit renewal can keep working could be affected."
+  },
+  {
+   "group": "U.S. Citizenship and Immigration Services",
+   "how": "The agency's rule would be voided, and it could not reissue a substantially similar rule without new authority from Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would end the EPA's required Clean Air Act review of certain federal projects and rules already reviewed under NEPA.",
+ "what_it_does": "Under the Clean Air Act, the Environmental Protection Agency (EPA) must currently review and comment on major federal projects and actions, as well as proposed federal regulations. This bill would remove that requirement for newly authorized federal construction projects and other major federal actions that already need review under the National Environmental Policy Act (NEPA), and for proposed federal regulations. Those projects would still go through NEPA review. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Environmental Protection Agency (EPA)",
+   "how": "The EPA would no longer be required under the Clean Air Act to review and comment on these federal projects and proposed rules."
+  },
+  {
+   "group": "Federal agencies that plan construction projects or write regulations",
+   "how": "These agencies would no longer have to receive EPA's Clean Air Act review for projects already covered by NEPA review or for proposed rules."
+  },
+  {
+   "group": "Companies and communities involved in major federal projects",
+   "how": "Federal projects affecting them would go through one less required EPA review step before moving forward."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

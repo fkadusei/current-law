@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would change how the State Department hires, trains, and assigns Foreign Service diplomats, including a focus on work in high-risk areas.",
+ "what_it_does": "The bill would require the State Department to plan ways to get diplomats more able and willing to work directly in high-risk places outside embassies. It would create a program to recruit veterans and people leaving the military into the Foreign Service, and a pilot program for a trained reserve of people who could be called up during foreign crises. It would also set training rules, such as required leadership training before taking leadership jobs and a service commitment for diplomats who get long, paid language training. The bill has passed the House but is not law and is now with a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Foreign Service members (U.S. diplomats)",
+   "how": "They would face new training requirements, a push toward work in high-risk settings, and protections so time spent in approved outside training would not hurt their chances for promotions or raises."
+  },
+  {
+   "group": "Diplomats seeking leadership posts",
+   "how": "They would have to complete set leadership and management training before taking on leadership assignments."
+  },
+  {
+   "group": "Diplomats who receive more than six months of full-time, State Department-paid language training",
+   "how": "They would have to serve at least three tours in a row in jobs that use that language, starting right after the training."
+  },
+  {
+   "group": "Veterans and service members leaving the military",
+   "how": "They would be recruited into the Foreign Service, including through military transition programs."
+  },
+  {
+   "group": "People interested in reserve diplomatic service",
+   "how": "A pilot program would test a trained reserve group that could be brought in to add staff during foreign emergencies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

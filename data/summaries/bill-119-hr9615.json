@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would ease storage rules for facilities holding lithium-ion batteries before recycling them.",
+ "what_it_does": "The bill would change how federal waste law treats lithium-ion batteries waiting to be recycled. Certain facilities that store these batteries before recycling would follow the rules for large handlers of \"universal waste\" instead of the stricter hazardous waste rules that apply now. This would let them store the batteries without a special permit. The stated goal is to make it easier to recycle the batteries and recover critical minerals from them.",
+ "who_it_affects": [
+  {
+   "group": "Battery recycling companies and facilities that store lithium-ion batteries before recycling",
+   "how": "They would follow less strict universal waste rules and would not need a special hazardous waste permit to store these batteries."
+  },
+  {
+   "group": "Businesses that recover critical minerals from used batteries",
+   "how": "They could find it easier to get used lithium-ion batteries into the recycling process."
+  },
+  {
+   "group": "Federal and state environmental regulators",
+   "how": "They would oversee these storage facilities under universal waste rules instead of hazardous waste permit rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

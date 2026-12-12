@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let qualified active and retired police officers carry concealed guns in more places, including school zones and national parks.",
+ "what_it_does": "This bill would expand an existing federal law that lets qualified active and retired law enforcement officers carry concealed firearms across state lines. It would allow them to carry concealed guns and ammunition, including magazines, in school zones, national parks, public-facing state, local, or private property, and certain federal buildings open to the public. It would also let states require retired officers to meet firearm qualification standards less often. The bill passed the House but is not law; it is waiting in the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "Qualified active law enforcement officers",
+   "how": "They would be allowed to carry concealed firearms in more places, such as school zones, national parks, and some federal facilities open to the public."
+  },
+  {
+   "group": "Qualified retired law enforcement officers",
+   "how": "They would gain the same expanded carry rights and might have to meet firearm qualification standards less often, depending on their state."
+  },
+  {
+   "group": "State governments",
+   "how": "States would be allowed to reduce how often retired officers must re-qualify to carry concealed firearms."
+  },
+  {
+   "group": "Owners of private property open to the public",
+   "how": "Qualified officers would be allowed to carry concealed firearms on their property when it is open to the public."
+  },
+  {
+   "group": "Schools, national parks, and certain federal facilities",
+   "how": "Qualified officers would be allowed to carry concealed firearms in these places."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

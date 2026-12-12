@@ -1,0 +1,32 @@
+{
+ "headline": "Pending Senate-passed bill would bar insurers from penalizing living organ donors and would protect donors' jobs during recovery.",
+ "what_it_does": "This bill would stop life, disability, and long-term care insurance companies from denying, canceling, charging more for, or adding conditions to coverage because a person is a living organ donor. It would state that recovering from organ donation surgery counts as a serious health condition, so eligible workers could take job-protected medical leave. It would also require the Department of Health and Human Services to update its educational materials on living donation, covering benefits, risks, and how donation affects access to insurance. The bill passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Living organ donors and people thinking about donating",
+   "how": "They could not be denied or charged more for life, disability, or long-term care insurance because they donated an organ."
+  },
+  {
+   "group": "Workers who donate an organ",
+   "how": "Eligible employees would be clearly entitled to job-protected medical leave while recovering from donation surgery."
+  },
+  {
+   "group": "Life, disability, and long-term care insurance companies",
+   "how": "They could not use a person's status as a living organ donor to deny, cancel, price, or limit coverage."
+  },
+  {
+   "group": "Employers covered by federal medical leave rules",
+   "how": "They would have to treat recovery from organ donation surgery as a qualifying reason for job-protected leave."
+  },
+  {
+   "group": "Department of Health and Human Services",
+   "how": "It would have to update its living donation educational materials to include benefits, risks, and insurance information."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

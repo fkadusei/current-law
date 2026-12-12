@@ -1,0 +1,32 @@
+{
+ "headline": "Pending Senate-passed bill would require more aircraft to carry ADS-B In tracking gear and narrow exceptions for government flights.",
+ "what_it_does": "The bill would generally require aircraft to carry ADS-B In equipment, which shows pilots where other aircraft are and gives traffic alerts. It would limit which flights count as sensitive government missions that can skip broadcasting their location with ADS-B Out (for example, not training flights), add reporting rules for that exception, and repeal a 2025 law that let certain military helicopters skip ADS-B Out near Washington, DC. It would also require audits and reviews by the GAO and inspectors general, a new FAA office to coordinate military aircraft airspace use, and safety information-sharing agreements between the FAA and military agencies.",
+ "who_it_affects": [
+  {
+   "group": "Aircraft owners and operators",
+   "how": "They would generally have to equip their aircraft with ADS-B In technology, which current law does not require."
+  },
+  {
+   "group": "Military and other government flight crews",
+   "how": "Fewer of their flights, such as training flights, could skip broadcasting location data, and using the exception would require more reporting and notices."
+  },
+  {
+   "group": "Military helicopter units in the Washington, DC area",
+   "how": "They would lose a 2025 exemption from ADS-B Out requirements in the DC metropolitan area."
+  },
+  {
+   "group": "Federal Aviation Administration",
+   "how": "It would have to create an office to coordinate military aircraft airspace use, review safety of flight routes near airports, and sign information-sharing agreements with military agencies."
+  },
+  {
+   "group": "Army and Department of Transportation inspectors general and the GAO",
+   "how": "They would have to audit or review how the ADS-B Out exception is used and how the Army coordinates with the FAA."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

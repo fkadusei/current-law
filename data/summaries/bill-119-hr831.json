@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would create an interest-earning account for state and local money paid into a Colorado River endangered species program.",
+ "what_it_does": "The bill would set up an interest-bearing account to hold money that states, local agencies, and other non-federal partners pay into the Lower Colorado River Multi-Species Conservation Program. This program, run jointly with the federal government in Arizona, California, and Nevada, works to help recover species protected under the Endangered Species Act. Money deposited by these partners could be used for the program later without Congress having to approve it again. However, any interest the account earns could be spent only if Congress approves it through the yearly funding process.",
+ "who_it_affects": [
+  {
+   "group": "State and local agencies and water and power users in Arizona, California, and Nevada that pay into the program",
+   "how": "Their contributions would go into a separate account that earns interest and could be used for the program in later years."
+  },
+  {
+   "group": "The federal agencies that manage the program",
+   "how": "They could spend the partners' deposited money in the future without new approval from Congress, but would need congressional approval to spend the interest."
+  },
+  {
+   "group": "Endangered and threatened species along the lower Colorado River",
+   "how": "Money for their recovery work could be saved and used later, since funding currently comes in faster than the work is done."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

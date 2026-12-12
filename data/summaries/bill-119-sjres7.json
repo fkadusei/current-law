@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed resolution would cancel an FCC rule letting schools and libraries use E-Rate discounts for Wi-Fi hotspots used off-site.",
+ "what_it_does": "This resolution would cancel a Federal Communications Commission rule published on August 20, 2024. That rule lets schools and libraries in the E-Rate program buy Wi-Fi hotspots and mobile internet service at a discount so students, school staff, and library patrons can use them away from school or the library. The rule also requires these schools and libraries to have policies saying the hotspots must be used mainly for education. Under the Congressional Review Act, cancelling the rule would also generally block the FCC from issuing a substantially similar rule later unless Congress authorizes it.",
+ "who_it_affects": [
+  {
+   "group": "Schools and libraries in the E-Rate program",
+   "how": "They would no longer be able to use E-Rate discounts to buy Wi-Fi hotspots and mobile service for use off their premises."
+  },
+  {
+   "group": "Students and school staff",
+   "how": "They could lose access to school-provided hotspots paid for with E-Rate discounts for use at home or elsewhere."
+  },
+  {
+   "group": "Library patrons",
+   "how": "They could lose access to library-lent hotspots paid for with E-Rate discounts."
+  },
+  {
+   "group": "Federal Communications Commission",
+   "how": "Its 2024 hotspot rule would be voided, and it would generally be barred from issuing a substantially similar rule without new approval from Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

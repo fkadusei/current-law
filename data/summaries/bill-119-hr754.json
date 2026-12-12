@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let banks put up to 15% of their capital into funds that invest in small businesses, up from 5% today.",
+ "what_it_does": "This bill would raise how much certain banks can invest in small business investment companies (SBICs). SBICs are private investment funds that provide money to small businesses. Today, banks can invest up to 5% of their capital and surplus in these funds, and this bill would raise that limit to 15%. The higher limit would also apply to entities set up to invest only in SBICs. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Banks and other covered banking entities",
+   "how": "They would be allowed to invest up to three times as much of their capital and surplus in SBICs as they can now."
+  },
+  {
+   "group": "Small business investment companies (SBICs)",
+   "how": "They could receive more investment money from banks."
+  },
+  {
+   "group": "Small businesses that seek funding from SBICs",
+   "how": "They could have access to more investment money if banks choose to invest more in SBICs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

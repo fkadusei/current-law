@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would extend federal bone marrow and cord blood transplant programs through 2031 and change how the cord blood supply is managed.",
+ "what_it_does": "This bill would renew, through fiscal year 2031, federal programs run by the Health Resources and Services Administration (HRSA) that help patients get bone marrow or umbilical cord blood transplants from unrelated donors. It would continue the C.W. Bill Young Cell Transplantation Program, which works to increase donations, match donors with patients, and share information and research. It would replace the National Cord Blood Inventory's goal of 150,000 units with a 'sufficient supply' set by HRSA, and HRSA would manage the inventory to make it as useful and efficient as possible. It would also expand regular reviews of stem cell science to include the use of high-quality cord blood and other new technologies for possible new treatments.",
+ "who_it_affects": [
+  {
+   "group": "Patients who need bone marrow or cord blood transplants",
+   "how": "The federal programs that help them find and receive matched transplants from unrelated donors would continue through 2031."
+  },
+  {
+   "group": "Bone marrow and cord blood donors",
+   "how": "Programs that recruit donors and collect donations would keep running under federal support."
+  },
+  {
+   "group": "Cord blood banks that contract with HRSA",
+   "how": "They would work under a new inventory goal set by HRSA, and their units would need to meet current industry standards and FDA requirements to count as high quality."
+  },
+  {
+   "group": "Stem cell researchers",
+   "how": "Federal reviews of stem cell science would be expanded to look at uses of high-quality cord blood and other new technologies for possible new therapies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if so, the programs would be reauthorized through fiscal year 2031.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

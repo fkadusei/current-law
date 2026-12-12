@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require regulators and GAO to report to Congress after a bank failure triggers a federal \"systemic risk\" decision.",
+ "what_it_does": "If a federally insured bank fails and the Treasury Department decides the failure poses a systemic risk to the financial system, banking regulators would have to send Congress reports within 90 days and again 210 days later. These reports would cover supervisory information about the bank, any mismanagement by its executives and board, any failures by the regulators themselves, and ideas to make similar banks safer. The Government Accountability Office (GAO) would also have to report within 60 days and again 180 days later, including a review of mismanagement, executive pay practices, and regulators' actions and shortcomings.",
+ "who_it_affects": [
+  {
+   "group": "Federal banking regulators",
+   "how": "They would have to prepare and send detailed reports to Congress, including on their own shortcomings, after a systemic risk decision tied to a bank failure."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to cover more topics, such as executive pay and board mismanagement, in its reports on these decisions and meet set deadlines."
+  },
+  {
+   "group": "Executives and board members of failed insured banks",
+   "how": "Their management decisions and pay practices would be reviewed and described in reports to Congress."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive scheduled reports with more information after major bank failures."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, regulator reports would be due 90 and 210 days after a systemic risk determination, and GAO reports 60 and 180 days after.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

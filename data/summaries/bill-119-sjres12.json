@@ -1,0 +1,20 @@
+{
+ "headline": "Senate resolution would cancel an EPA rule on how oil and gas companies comply with a fee on excess methane emissions.",
+ "what_it_does": "This resolution would use the Congressional Review Act to cancel an EPA rule published on November 18, 2024. That rule set out how oil and gas companies must comply with the Methane Emissions Reduction Program, including netting and exemptions. Under that program, the EPA collects a yearly charge from oil and gas companies whose methane and other greenhouse gas emissions go above set limits. The Senate indefinitely postponed this resolution on February 27, 2025, so it is not moving forward for now.",
+ "who_it_affects": [
+  {
+   "group": "Oil and natural gas companies",
+   "how": "They would no longer follow the EPA's rule on how to comply with the waste emissions charge, including its netting and exemption procedures."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "The agency would lose this rule and could not issue a substantially similar one unless Congress later allows it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

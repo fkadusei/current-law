@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would let Wisconsin trade about 32 acres of Black River State Forest land with a local moss business.",
+ "what_it_does": "The U.S. Forest Service currently holds a right, called a reversionary interest, that requires about 31.83 acres in Black River State Forest to be used for public purposes. This bill would direct the Forest Service to give up that right if Wisconsin offers to swap those acres for about 37.27 acres owned by Deli, Inc., a sphagnum moss business in Millston, Wisconsin. The Forest Service would then have to issue a deed confirming the release as quickly as practical.",
+ "who_it_affects": [
+  {
+   "group": "Deli, Inc. (sphagnum moss business in Millston, Wisconsin)",
+   "how": "The company could receive about 31.83 acres of state forest land without the public-use requirement, in exchange for about 37.27 acres it owns."
+  },
+  {
+   "group": "State of Wisconsin",
+   "how": "The state could trade the forest acres for the company's land, gaining about 5.4 more acres overall."
+  },
+  {
+   "group": "U.S. Forest Service",
+   "how": "The agency would have to give up its public-use claim on the land and issue a deed confirming the release."
+  },
+  {
+   "group": "Visitors to Black River State Forest",
+   "how": "The specific forest acres traded away would no longer have to be used for public purposes, while the acres the state receives would become state land."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

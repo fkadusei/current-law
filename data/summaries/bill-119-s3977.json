@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would raise debt limits for small business and individual repayment-plan bankruptcies, restoring higher limits that expired in 2024.",
+ "what_it_does": "The bill would raise the most debt a small business can have and still use Subchapter V, a faster, simpler bankruptcy reorganization, from about $3.4 million to $7.5 million. It would also raise the debt limit for Chapter 13, a bankruptcy where people with regular income repay debts over time, from about $2.1 million to $2.75 million. Instead of separate limits for secured debt (like a mortgage) and unsecured debt (like credit cards), Chapter 13 would have one combined limit. These changes would bring back rules that were in place before they expired in 2024.",
+ "who_it_affects": [
+  {
+   "group": "Small businesses in financial trouble",
+   "how": "Businesses with up to $7.5 million in debt would be able to use the simpler Subchapter V bankruptcy process to reorganize."
+  },
+  {
+   "group": "Individuals with regular income who are deep in debt",
+   "how": "People with up to $2.75 million in combined secured and unsecured debt would be able to file a Chapter 13 repayment plan."
+  },
+  {
+   "group": "Creditors and lenders",
+   "how": "More businesses and individuals owing them money would be able to use these streamlined bankruptcy options."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

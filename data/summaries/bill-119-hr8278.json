@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require federal financial regulators to review their technology and buying practices and report to Congress every five years.",
+ "what_it_does": "Eight federal financial agencies would have to study the technology they use to oversee banks and other firms, including whether they can check on those firms in real time. They would also review their rules for buying or building new tech systems and look for ways to make that process simpler. Every five years, each agency would report to certain congressional committees on its technology, planned upgrades, buying practices, tech workforce, and data-sharing procedures.",
+ "who_it_affects": [
+  {
+   "group": "Federal financial regulators (Federal Reserve Board, CFPB, FDIC, Treasury, OCC, FinCEN, FHFA, and NCUA)",
+   "how": "They would have to assess their technology and procurement rules and send reports to Congress every five years."
+  },
+  {
+   "group": "Banks, credit unions, and other firms these agencies supervise",
+   "how": "The reviews would look at how well regulators can monitor these firms, possibly leading to changes in how oversight is done."
+  },
+  {
+   "group": "Congressional committees that oversee financial agencies",
+   "how": "They would receive regular reports on the agencies' technology, staff, and data-sharing practices."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

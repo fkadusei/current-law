@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would narrow when federal environmental reviews are required and speed up those reviews under the National Environmental Policy Act.",
+ "what_it_does": "The SPEED Act would change the National Environmental Policy Act (NEPA), the law that requires federal agencies to study the environmental effects of major actions. It would narrow which actions count as 'major federal actions,' so federal funding alone would not trigger a review, and it would skip NEPA review for actions already reviewed under a similar federal, state, or tribal law. Agencies would study only effects directly caused by the project itself, not effects that are speculative, distant in time or place, or tied to separate projects. The bill would also limit court challenges to NEPA decisions.",
+ "who_it_affects": [
+  {
+   "group": "Developers and companies building projects that need federal approval",
+   "how": "Fewer of their projects would need a full NEPA review, and reviews that are required would likely be narrower and faster."
+  },
+  {
+   "group": "State, local, and tribal governments receiving federal funds",
+   "how": "Projects would not need NEPA review just because they use federal money, and projects already reviewed under their own qualifying environmental laws could skip NEPA review."
+  },
+  {
+   "group": "Federal agencies",
+   "how": "They would review fewer actions and would have to limit their environmental studies to effects directly caused by the project."
+  },
+  {
+   "group": "Residents, community groups, and environmental organizations",
+   "how": "Their ability to challenge NEPA decisions in court would be limited, and reviews would not cover indirect or separate-project effects."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

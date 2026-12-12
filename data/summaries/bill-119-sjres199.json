@@ -1,0 +1,24 @@
+{
+ "headline": "Pending resolution would cancel an HHS rule titled \"Restoring Flexibility in the Child Care and Development Fund.\"",
+ "what_it_does": "This resolution uses the Congressional Review Act to overturn a Department of Health and Human Services rule on the Child Care and Development Fund (CCDF), the federal program that helps pay for child care for eligible families. If it became law, the rule would have no effect, and HHS could not issue a substantially similar rule unless Congress later allowed it. No official summary is available, so the rule's specific changes are not described here. On July 30, 2026, the Senate voted 47-52 against taking up the resolution.",
+ "who_it_affects": [
+  {
+   "group": "States, territories, and tribes that run CCDF child care assistance programs",
+   "how": "They would have to follow the program rules that applied before this HHS rule, not the changes the rule made."
+  },
+  {
+   "group": "Families who get help paying for child care through the CCDF",
+   "how": "The rules on how their child care assistance works could change if the HHS rule is canceled."
+  },
+  {
+   "group": "Child care providers paid through CCDF subsidies",
+   "how": "The rules on how they are paid or take part in the program could change if the HHS rule is canceled."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

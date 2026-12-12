@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require Homeland Security to review its use of Energy Department labs and report a plan for biodetection research.",
+ "what_it_does": "The bill would direct the Department of Homeland Security (DHS) to study how it has used Department of Energy national laboratories and sites for research and development in its work. DHS would then have to give Congress a strategy for how it plans to do biodetection research, meaning research on detecting harmful germs or biological threats, working with those labs and sites. It passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "DHS would have to review its past use of Energy Department labs and send Congress a biodetection research strategy."
+  },
+  {
+   "group": "Department of Energy national laboratories and sites",
+   "how": "These labs and sites would be included in DHS's review and in its plan for future biodetection research."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "Congress would receive the DHS assessment and strategy to use in overseeing the department."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

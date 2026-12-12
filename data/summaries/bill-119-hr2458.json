@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would bar the FCC from granting satellite licenses or U.S. access to companies tied to equipment deemed a national security risk.",
+ "what_it_does": "The bill would stop the Federal Communications Commission (FCC) from granting satellite licenses or earth station (ground station) authorizations to certain companies and their affiliates. It would also stop the FCC from letting foreign-licensed satellites from those companies connect with U.S. ground stations. The ban would cover companies that make or provide communications equipment or services on the FCC's 'Covered List' of items considered an unacceptable risk to U.S. national security, such as Huawei and ZTE.",
+ "who_it_affects": [
+  {
+   "group": "Companies on the FCC's Covered List and their affiliates (for example, Huawei and ZTE)",
+   "how": "They would be blocked from getting U.S. satellite licenses, ground station approvals, or access to the U.S. market for their satellites."
+  },
+  {
+   "group": "Foreign satellite operators connected to those companies",
+   "how": "Their satellites would not be allowed to communicate with U.S.-licensed ground stations."
+  },
+  {
+   "group": "The Federal Communications Commission",
+   "how": "It would have to deny satellite and ground station applications from these entities."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

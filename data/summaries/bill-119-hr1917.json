@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would write into law a federal program that tags hatchery-raised fish in the Great Lakes and let it expand.",
+ "what_it_does": "The bill would give legal backing in federal law to a U.S. Fish and Wildlife Service program, started on a small scale in 2010, that tags hatchery-raised fish released into the Great Lakes so they can be told apart from wild fish. It would let the agency buy equipment and hire more staff to tag and recover fish on a larger scale. The agency would have to share the data it collects with federal, state, and tribal fish management agencies. The data would be used to help guide fishery decisions, restoration goals, predator-prey balance, and reviews of habitat restoration work.",
+ "who_it_affects": [
+  {
+   "group": "U.S. Fish and Wildlife Service",
+   "how": "It would have clear legal authority to run and expand the fish-tagging program, including buying equipment and hiring more staff."
+  },
+  {
+   "group": "State and tribal fish management agencies in the Great Lakes region",
+   "how": "They would be required to receive data from the program to help them make decisions about managing Great Lakes fisheries."
+  },
+  {
+   "group": "Tribal, recreational, and commercial fishers on the Great Lakes",
+   "how": "The program's data would be used in part to support the economic health of the fisheries they depend on."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

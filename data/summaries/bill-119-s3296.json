@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let nurse practitioners and physician assistants treat and certify injuries for federal workers in the workers' compensation program.",
+ "what_it_does": "This bill would expand what nurse practitioners and physician assistants can do in the federal workers' compensation program, where mostly only physicians can act today. Working within the scope of their practice, they could prescribe or recommend treatment, certify the nature of an injury and how disabled a worker is likely to be, and provide prescribed treatment. They could also take part, alongside a physician chosen by the Department of Labor, in required exams of injured workers. The bill has passed both chambers but is not yet law.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees injured on the job",
+   "how": "They would be able to get treatment and injury certifications for workers' compensation from nurse practitioners and physician assistants, not just physicians."
+  },
+  {
+   "group": "Nurse practitioners and physician assistants",
+   "how": "They would be allowed to prescribe treatment, certify injuries and disability, provide care, and join required exams under the federal workers' compensation program."
+  },
+  {
+   "group": "Department of Labor",
+   "how": "It would need to accept these providers' work in the program and could pair them with designated physicians for required exams."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

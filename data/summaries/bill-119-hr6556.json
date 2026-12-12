@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would make it harder for regulators to let very large banks buy failing banks beyond the 10% national deposit cap.",
+ "what_it_does": "Current law bars a bank merger that would leave one company holding more than 10% of all insured US deposits, but regulators can waive that limit when a bank is failing or getting FDIC help. This bill would add two more conditions for that waiver: regulators would have to find the deal is needed to prevent serious economic disruption or financial instability, and the FDIC must not have received a qualified bid from a company under the cap. It would set money and management standards for what counts as a qualified bid. Regulators that grant a waiver would have to report to Congress explaining why.",
+ "who_it_affects": [
+  {
+   "group": "Very large banks near or above the 10% deposit cap",
+   "how": "They would face added hurdles before being allowed to buy a failing bank that pushes them over the limit."
+  },
+  {
+   "group": "Smaller and mid-sized banks and bank holding companies",
+   "how": "Their bids for failing banks could get priority if they meet the bill's capital and management standards."
+  },
+  {
+   "group": "Federal banking regulators, including the FDIC",
+   "how": "They would have to make new findings before granting a waiver and send reports to Congress when they do."
+  },
+  {
+   "group": "Customers of failing banks",
+   "how": "The rules would affect which company could end up taking over their accounts."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

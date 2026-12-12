@@ -1,0 +1,36 @@
+{
+ "headline": "Bill would adjust a 2026 permitting law, exempting some internet and telecom facilities from data center grid-cost rules and adding landowner protections.",
+ "what_it_does": "This bill would make changes to the Bipartisan American Affordability and Jobs Act of 2026. Facilities mainly used for internet, cable, or telephone services would no longer be covered by rules that make large computing sites, such as data centers, pay for grid upgrades instead of regular customers. It would let federal energy regulators require power line builders to restore land after construction, take action against builders who break land rules, and follow conduct rules when dealing with landowners, including holding public meetings. It would also require certain environmental permits to be made public and would narrow which projects get historic preservation review to those within a federal agency's control.",
+ "who_it_affects": [
+  {
+   "group": "Internet, cable, and telecommunications companies",
+   "how": "Their facilities used mainly for these services would be exempt from rules requiring large computing sites to pay for grid infrastructure."
+  },
+  {
+   "group": "Household and business electricity customers",
+   "how": "The exemption would change which large facilities must cover grid costs rather than having those costs fall on regular customers."
+  },
+  {
+   "group": "Landowners near new electric transmission lines",
+   "how": "Companies seeking permits would have to follow conduct standards, hold public meetings, and could be required to restore land after construction."
+  },
+  {
+   "group": "Companies building electric transmission lines",
+   "how": "They could face land restoration conditions on their permits and required corrective action if they fail to meet land requirements."
+  },
+  {
+   "group": "Developers of projects needing federal review",
+   "how": "Fewer projects would need historic preservation review, and certain environmental permits would have to be made public."
+  },
+  {
+   "group": "Members of the public",
+   "how": "They would be able to see federal environmental permits and authorizations that would be required to be made public."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

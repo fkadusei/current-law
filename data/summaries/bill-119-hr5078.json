@@ -1,0 +1,32 @@
+{
+ "headline": "The PILLAR Act would extend federal cybersecurity grants for state, local, and tribal governments through 2035 and widen what they can cover.",
+ "what_it_does": "The bill would keep the State and Local Cybersecurity Grant Program running through fiscal year 2035 and let the money also protect operational technology and systems that use artificial intelligence. Grant money could not be spent on software, hardware, or services that do not match guidance from the federal Cybersecurity and Infrastructure Security Agency (CISA). The federal government would pay a larger share of costs for recipients that set up multifactor authentication and identity and access tools for critical infrastructure by a set date. It would also add new reporting, review, and outreach requirements.",
+ "who_it_affects": [
+  {
+   "group": "State governments and Indian tribes",
+   "how": "They could keep receiving cybersecurity grants through 2035, would face limits on what products they buy, and would have to report on how they plan to pay for programs after the grants end."
+  },
+  {
+   "group": "Local governments, including rural and small communities",
+   "how": "CISA would have to reach out to tell them about free cybersecurity services it offers."
+  },
+  {
+   "group": "Operators of government-run critical infrastructure systems",
+   "how": "Systems like operational technology and AI tools run by or for state, local, or tribal governments could be secured with grant money, with a bigger federal cost share for adding multifactor login and access controls."
+  },
+  {
+   "group": "Cybersecurity and technology vendors",
+   "how": "Products and services that do not line up with CISA guidance could not be bought with these grant funds."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to review the program regularly, including how grant recipients are using artificial intelligence."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

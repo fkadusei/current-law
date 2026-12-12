@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would end Senators' right to sue the federal government for $500,000 or more when their office data is accessed without required notice.",
+ "what_it_does": "A recent government funding law (H.R. 5371) let a Senator sue the federal government if a phone or internet provider or the Senate Sergeant at Arms gave the Senator's office data to a federal agency without first giving the office written notice. That law allowed damages of at least $500,000 per violation, plus lawyer fees, and covered cases going back to January 1, 2022. This bill would repeal that right to sue. The summary does not clearly say whether the written notice requirement itself would also be removed.",
+ "who_it_affects": [
+  {
+   "group": "US Senators",
+   "how": "They would no longer be able to sue the federal government for money when their office data is handed to a federal agency without the required notice, including for past cases since 2022."
+  },
+  {
+   "group": "Federal government and taxpayers",
+   "how": "The government would no longer face possible payouts of $500,000 or more per violation, plus legal costs, under this provision."
+  },
+  {
+   "group": "Internet and phone service providers and the Senate Sergeant at Arms",
+   "how": "Their handling of legal requests for Senate office data would no longer be tied to lawsuits against the government under this provision."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would have the Congressional Budget Office estimate long-term savings from preventive health care in proposed laws, when Congress asks.",
+ "what_it_does": "If Congress asked, the Congressional Budget Office (CBO) would have to check whether a proposed bill would cut federal spending beyond the usual 10-year budget window through preventive health care, meaning efforts to protect health and prevent disease, disability, and early death. If CBO found net savings, its estimate would have to describe those savings and explain how it reached that conclusion. These estimates would be extra information only and could not be used to decide whether a bill follows federal budget rules. The bill passed the House and is now waiting in the Senate Budget Committee.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress and their committees",
+   "how": "They would be able to request CBO estimates of long-term savings from preventive health measures in bills they are considering."
+  },
+  {
+   "group": "Congressional Budget Office staff",
+   "how": "They would have to do these extra long-term analyses when asked and explain the basis for any savings they find."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

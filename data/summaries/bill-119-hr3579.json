@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would change the VA's job training program for disabled veterans, including an application step and a 365-day cap on employment help.",
+ "what_it_does": "This bill would change the VA's Veteran Readiness and Employment program, which gives job training and job help to veterans with service-connected disabilities. Veterans would have to submit an application to get a first evaluation for the program, and could not get employment help through it for more than 365 days. The VA would have to report to Congress on participants' jobs and wages before and after the program, and publish each year the average wait from request to first counselor meeting. The VA would also have to try to hire an outside expert group to review the program and make recommendations.",
+ "who_it_affects": [
+  {
+   "group": "Veterans with service-connected disabilities",
+   "how": "They would need to apply to be evaluated for the program, and their employment help through it would be limited to 365 days."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would have to file new reports to Congress, publish yearly wait-time data, and seek a contract with an outside group to review the program."
+  },
+  {
+   "group": "Vocational rehabilitation organizations outside the VA",
+   "how": "One such organization could receive a VA contract to review the program and give recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

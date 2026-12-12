@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require the Federal Protective Service to test, retrain, and better track contract guards who protect federal buildings.",
+ "what_it_does": "The bill would require the Federal Protective Service (FPS) to set up rules within one year for collecting and reviewing data from undercover security tests, and to require cause-specific retraining and an improvement plan for any contract guard who fails one. FPS would also have to update security training to cover failed tests, new threats, and best practices. Within 180 days, FPS would have to decide whether to replace or upgrade the system it uses to track which contract guards are available to work, and set up ways to tell building tenants about guard absences or gaps in coverage. FPS would have to report to Congress on this work, including annual reports.",
+ "who_it_affects": [
+  {
+   "group": "Contract security guards at federal buildings",
+   "how": "They would face regularly reviewed undercover testing, and anyone who fails a test would have to complete required retraining and a performance improvement plan."
+  },
+  {
+   "group": "Federal Protective Service",
+   "how": "It would have to create new testing and training rules, review test data every quarter, assess its guard-tracking system, and report to Congress."
+  },
+  {
+   "group": "Federal agencies and other tenants in federal buildings",
+   "how": "They would receive timely notice when contract guards are absent or there are gaps in security coverage."
+  },
+  {
+   "group": "Companies that supply contract security guards to the federal government",
+   "how": "Their workers would be subject to new FPS testing, retraining, and tracking requirements."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, testing and training rules would be due within one year, the tracking-system assessment within 180 days, and a report on that assessment within one year, followed by annual reports.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

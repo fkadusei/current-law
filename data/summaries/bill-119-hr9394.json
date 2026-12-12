@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require Homeland Security to run a drill on a biological attack targeting U.S. farms and food systems.",
+ "what_it_does": "If it became law, the Department of Homeland Security (DHS) would have to hold an exercise within four years to practice preventing, responding to, and recovering from agroterrorism, meaning attacks on farms and food systems. The practice scenario would involve attackers bringing a harmful biological agent, such as a germ, into the U.S. to damage key farm and food operations. The exercise would look at how government and private groups can work together to prepare and limit widespread disruption. Within 180 days after the exercise, DHS would have to send Congress a report on what it found, how it plans to use the lessons learned, and any suggested new laws.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "DHS would have to plan and run the agroterrorism exercise and report the results to Congress."
+  },
+  {
+   "group": "Farms, food companies, and other private businesses in the food supply chain",
+   "how": "They could be involved in planning how public and private groups would coordinate during a biological attack on agriculture."
+  },
+  {
+   "group": "Federal, state, and local agencies that handle emergencies, agriculture, and public health",
+   "how": "They could take part in the exercise to practice working together on prevention, response, and recovery."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive an after-action report with findings, lessons learned, and recommended legislation."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, DHS would have four years to hold the exercise and 180 days after it ends to report to Congress.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

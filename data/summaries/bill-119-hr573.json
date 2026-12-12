@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require a yearly federal report on how environmental reviews under NEPA affect projects, including lawsuits, costs, and delays.",
+ "what_it_does": "The bill would require the Council on Environmental Quality, a White House office, to report every year on how the National Environmental Policy Act (NEPA) affects projects that need environmental review. The report would cover NEPA lawsuits, including how many there are, their status, and how they turned out. It would also cover the length and cost of environmental impact statements and environmental assessments, and how long reviews take to finish. The report would be posted online and sent to certain committees in Congress.",
+ "who_it_affects": [
+  {
+   "group": "Council on Environmental Quality",
+   "how": "It would have a new duty to gather this information and publish a report every year."
+  },
+  {
+   "group": "Members of Congress on certain committees",
+   "how": "They would receive a yearly report on NEPA lawsuits, review costs, and review timelines."
+  },
+  {
+   "group": "Companies, agencies, and groups that build or plan projects needing NEPA review",
+   "how": "Data about the time, cost, and lawsuits tied to their type of reviews would be collected and made public."
+  },
+  {
+   "group": "Members of the public",
+   "how": "They could read the yearly report on the council's website."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

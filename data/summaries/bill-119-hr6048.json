@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would make it harder for the government to get court orders that keep tech companies from telling customers their data was requested.",
+ "what_it_does": "When the government demands someone's stored emails or account records from a tech company during an investigation, it can get a court order, called a nondisclosure order, that stops the company from telling the customer. This bill would raise the standard the government must meet to get or extend such an order, and would require a judge to explain in writing, based on specific facts, why the standard was met. Orders would have to be narrowly tailored and would generally last no more than 90 days, or up to one year in child sexual exploitation cases. The Justice Department would also have to report each year on how many of these orders are sought, granted, extended, or denied.",
+ "who_it_affects": [
+  {
+   "group": "People who use email, cloud storage, or other online services",
+   "how": "They would be more likely to be told, or told sooner, when the government obtains their stored communications or account records."
+  },
+  {
+   "group": "Email, cloud, and other online service providers",
+   "how": "They would face fewer and shorter court orders blocking them from notifying their customers about government data requests."
+  },
+  {
+   "group": "Federal prosecutors and law enforcement",
+   "how": "They would have to meet a higher standard and give specific facts to keep an investigation secret from the person whose data was taken, with time limits on those orders."
+  },
+  {
+   "group": "Judges in federal courts",
+   "how": "They would have to review the underlying warrant, order, or subpoena and issue a written finding before approving a nondisclosure order."
+  },
+  {
+   "group": "Members of the news media",
+   "how": "The Justice Department would have to report each year how many nondisclosure orders targeted members of the media or certain protected activities."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

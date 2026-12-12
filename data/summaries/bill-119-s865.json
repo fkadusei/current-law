@@ -1,0 +1,20 @@
+{
+ "headline": "Senate-passed bill would require registered lobbyists to say whether they are using an exemption from registering as foreign agents.",
+ "what_it_does": "This bill would require registered lobbyists to state on their disclosures whether they are exempt from registering as foreign agents. Under current law, some people who lobby for foreign clients can skip foreign agent registration because they are already registered as lobbyists. This bill would make lobbyists disclose when they are relying on that exemption. It has passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Registered lobbyists, especially those working for foreign clients",
+   "how": "They would have to disclose whether they are relying on the exemption from registering as foreign agents."
+  },
+  {
+   "group": "Foreign governments, companies, and groups that hire US lobbyists",
+   "how": "It would become more publicly visible when lobbyists working for them are using the foreign agent registration exemption."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

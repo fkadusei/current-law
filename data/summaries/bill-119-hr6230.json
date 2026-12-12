@@ -1,0 +1,20 @@
+{
+ "headline": "House-passed bill would require the State Department to regularly report whether certain people and groups tied to Iran should face existing U.S. sanctions.",
+ "what_it_does": "The bill would require the State Department to decide, on a regular schedule, whether certain people and organizations named in the bill qualify for sanctions the U.S. already has. These include sanctions aimed at terrorism, human rights abuses, corruption, and activity in Iran. The first decisions would be due 90 days after the bill became law, then every 180 days for up to six years. The bill has passed the House and is now with the Senate Committee on Foreign Relations.",
+ "who_it_affects": [
+  {
+   "group": "Individuals and entities specified in the bill",
+   "how": "They would be reviewed regularly to see whether they should face existing U.S. sanctions, such as those tied to terrorism, human rights abuses, corruption, or Iran."
+  },
+  {
+   "group": "U.S. Department of State",
+   "how": "It would have to make and submit these sanctions determinations within 90 days and then every 180 days for up to six years."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the first State Department determinations would be due within 90 days, then every 180 days for up to six years.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

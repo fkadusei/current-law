@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would require two federal agencies to study how a 2024 Glen Canyon Dam decision affects a Colorado River hydropower fund.",
+ "what_it_does": "The bill would direct the Bureau of Reclamation and the Western Area Power Administration, working with the Glen Canyon Dam Adaptive Management Work Group, to sign a formal agreement (a memorandum of understanding). The agreement would look at how a 2024 decision changing dam operations affects the Upper Colorado River Basin Fund. That 2024 decision was meant to fight invasive smallmouth bass and protect the endangered humpback chub fish. The agreement would need a plan to deal with effects on the fund's obligations and on hydropower made at Glen Canyon Dam, and to identify effects on threatened or endangered species.",
+ "who_it_affects": [
+  {
+   "group": "Bureau of Reclamation and Western Area Power Administration",
+   "how": "These agencies would be required to enter into the agreement and create the required plan."
+  },
+  {
+   "group": "Glen Canyon Dam Adaptive Management Work Group",
+   "how": "The group would be consulted in shaping the agreement."
+  },
+  {
+   "group": "Customers who buy hydropower from Glen Canyon Dam",
+   "how": "The plan would examine how the 2024 decision affects power production at the dam, which these customers rely on."
+  },
+  {
+   "group": "Programs paid for by the Upper Colorado River Basin Fund",
+   "how": "The plan would address how the 2024 decision may affect the fund's ability to meet its obligations."
+  },
+  {
+   "group": "Threatened and endangered fish below Glen Canyon Dam, such as the humpback chub",
+   "how": "The agreement would identify how the 2024 decision has affected these species."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require federal guidance on warning workers in federal buildings about threats and emergencies.",
+ "what_it_does": "The bill would require the General Services Administration (GSA) and the Federal Protective Service (FPS) to create and share emergency communication guidance. Security committees at federal buildings owned and run by GSA and protected by FPS would use it during events that bring out first responders. The guidance would cover how to tell building tenants about threats and what safety steps people should take when there is a threat or higher risk. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees and other tenants in GSA-owned federal buildings",
+   "how": "They would get warnings about threats and safety instructions based on the new guidance."
+  },
+  {
+   "group": "Building facility security committees",
+   "how": "They would receive guidance with best practices and steps to follow for emergency communications."
+  },
+  {
+   "group": "General Services Administration and Federal Protective Service",
+   "how": "They would have to develop the emergency communication guidance and share it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

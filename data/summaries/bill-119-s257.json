@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have the Commerce Department study and strengthen supply chains for critical industries and plan for disruptions.",
+ "what_it_does": "The bill would require an office within the Commerce Department's International Trade Administration to map and model supply chains for critical industries, find weak spots, and study how disruptions could affect markets. It would create a Supply Chain Resilience Working Group that includes agencies such as Homeland Security, Defense, and State. The office would work with other governments and international partners and would develop a strategy and recommendations to make manufacturing and supply chains more secure, including for emerging technologies. It would also have to submit various reports.",
+ "who_it_affects": [
+  {
+   "group": "Department of Commerce",
+   "how": "Its International Trade Administration would take on new duties to assess supply chains, plan for disruptions, and write reports."
+  },
+  {
+   "group": "Departments of Homeland Security, Defense, and State",
+   "how": "They would send representatives to a new working group on supply chain resilience."
+  },
+  {
+   "group": "Companies in critical industries, including emerging technology makers",
+   "how": "Their supply chains would be studied by the government, and some nongovernmental groups would be consulted on a strategy to improve them."
+  },
+  {
+   "group": "Foreign partner governments",
+   "how": "The Commerce office would work with key international partners to find ways to reduce supply chain gaps."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

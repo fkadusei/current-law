@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require a federal agency to plan a system for tracking applications to put communications equipment on federal lands.",
+ "what_it_does": "This bill passed the House but is not law. If it became law, it would require the National Telecommunications and Information Administration (NTIA) to send Congress a plan for tracking applications to place or change communications equipment, like cell towers or transmitters, on public lands and National Forest System land. The plan would cover how these applications are accepted, processed, and decided. These applications include requests for easements, rights-of-way, leases, licenses, and similar permits.",
+ "who_it_affects": [
+  {
+   "group": "Telecommunications and broadband companies",
+   "how": "Their applications to build or modify communications equipment on federal lands would be covered by the tracking plan."
+  },
+  {
+   "group": "National Telecommunications and Information Administration",
+   "how": "It would have to create and submit a tracking plan to Congress."
+  },
+  {
+   "group": "Federal agencies that manage public lands and national forests",
+   "how": "Their handling of communications permit applications would be the subject of the tracking plan."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

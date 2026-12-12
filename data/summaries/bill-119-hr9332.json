@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would have federal energy regulators and states form regional boards to set best practices for predicting electricity demand.",
+ "what_it_does": "The bill would require the Federal Energy Regulatory Commission (FERC) to set up regional boards, run jointly with state utility commissions, to study and identify best practices for predicting electricity demand in ways that support reliable and affordable power. FERC would then recommend to Congress how utilities across states could use these practices consistently. State utility commissions would have to consider adopting the recommendations. States would also need to include steps to make electricity demand forecasts more accurate, better overseen, and more open to stakeholders in their energy conservation plans in order to get federal funding for those plans.",
+ "who_it_affects": [
+  {
+   "group": "Federal Energy Regulatory Commission",
+   "how": "It would have to create and chair regional boards on electricity demand forecasting and send recommendations to Congress."
+  },
+  {
+   "group": "State public utility commissions",
+   "how": "They would help run the regional boards and would be required to consider adopting the recommended forecasting practices."
+  },
+  {
+   "group": "Electric utilities",
+   "how": "They could face new expectations to use the recommended practices for predicting electricity demand."
+  },
+  {
+   "group": "State energy offices",
+   "how": "Their federal funding for state energy conservation plans would depend on including programs to improve the accuracy, oversight, and transparency of utility demand forecasts."
+  },
+  {
+   "group": "Electricity customers",
+   "how": "The boards' goal would be forecasting practices that support reliable and affordable electric service."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

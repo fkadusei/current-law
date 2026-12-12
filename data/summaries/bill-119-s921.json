@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have a federal health agency study fentanyl testing in hospital emergency rooms and then issue guidance on it.",
+ "what_it_does": "The Substance Abuse and Mental Health Services Administration (SAMHSA) would study how often emergency rooms test overdose patients for fentanyl and related drugs, what resources such testing takes, and how it affects patients. Within nine months after finishing the study, SAMHSA would issue guidance on whether emergency rooms should routinely test overdose patients for fentanyl. The guidance would also cover making sure doctors know which drugs their standard drug tests check for, how testing may affect future overdose risk, and federal resources to help hospitals do this testing.",
+ "who_it_affects": [
+  {
+   "group": "Hospital emergency departments",
+   "how": "They would receive federal guidance on whether and how to routinely test overdose patients for fentanyl, along with information on federal help to do so."
+  },
+  {
+   "group": "Emergency room doctors and other clinicians",
+   "how": "The guidance would address making sure they know which substances their routine drug tests actually detect."
+  },
+  {
+   "group": "People treated in emergency rooms for a drug overdose",
+   "how": "They could be more likely to be tested for fentanyl if hospitals follow the guidance, though the bill itself would not require testing."
+  },
+  {
+   "group": "Substance Abuse and Mental Health Services Administration (SAMHSA)",
+   "how": "The agency would be required to carry out the study and then issue guidance within nine months of finishing it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, SAMHSA's guidance would be due within nine months after the study is completed.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

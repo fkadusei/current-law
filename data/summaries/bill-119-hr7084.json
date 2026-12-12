@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would let the President bar ships that stopped at US-owned ports seized by certain Western Hemisphere trade partners.",
+ "what_it_does": "The bill would let the President block a ship from entering the United States if it docked at a port, harbor, or marine terminal that a US company or person owned or controlled but that was seized (nationalized or expropriated) by a Western Hemisphere country with a US free trade agreement. The ban would end when the President decides the country gave the property back, paid agreed-upon compensation, the conditions no longer apply, or the dispute was otherwise settled to the President's satisfaction. Foreign ships otherwise barred could still enter in an emergency involving the ship or someone aboard, and in some cases where a US property owner allowed access to the port.",
+ "who_it_affects": [
+  {
+   "group": "US companies and individuals that owned or controlled ports in Western Hemisphere countries",
+   "how": "Their seized ports could become the basis for the President to block ships that used them, which could pressure those countries to return the property or pay for it."
+  },
+  {
+   "group": "Shipping companies and vessel operators",
+   "how": "Ships that stopped at a seized port could be barred from entering or operating in the United States."
+  },
+  {
+   "group": "Western Hemisphere countries with US free trade agreements",
+   "how": "If they seize US-owned ports, ships using those ports could lose access to the United States until the dispute is resolved."
+  },
+  {
+   "group": "Crew and passengers on barred foreign ships",
+   "how": "Their ship could still enter a US port during an emergency involving the vessel or a person on board."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

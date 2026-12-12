@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would require makers of internet-connected devices to tell buyers before purchase if the device has a camera or microphone.",
+ "what_it_does": "This bill would require companies that make internet-connected devices, such as smart appliances, to tell consumers before they buy if the device has a built-in camera or microphone. It would not apply to phones, laptops, or other devices that people would reasonably expect to have a camera or microphone. The bill has passed the House but is still waiting for action in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "Manufacturers of smart devices and appliances",
+   "how": "They would have to disclose before sale whether their internet-connected products include a camera or microphone."
+  },
+  {
+   "group": "People who buy smart home devices and appliances",
+   "how": "They would be told before buying whether a device has a camera or microphone."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

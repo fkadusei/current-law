@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would have a federal agency encourage U.S. companies to take part in groups that set global wireless technology standards.",
+ "what_it_does": "The bill would require the National Telecommunications and Information Administration (NTIA) to encourage companies and other interested parties to join organizations that set standards for wireless networks and equipment. NTIA would also have to offer technical help to make that participation easier. NTIA could not encourage or help companies or groups found to pose a threat to U.S. national security.",
+ "who_it_affects": [
+  {
+   "group": "Wireless and telecommunications companies",
+   "how": "They would get encouragement and technical help from NTIA to take part in groups that set wireless standards."
+  },
+  {
+   "group": "National Telecommunications and Information Administration (NTIA)",
+   "how": "The agency would have a new duty to promote participation in wireless standards groups and provide technical assistance."
+  },
+  {
+   "group": "Companies and groups considered a national security threat",
+   "how": "They would be excluded from NTIA's encouragement and help."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

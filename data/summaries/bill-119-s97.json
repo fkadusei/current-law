@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have a Commerce Department program gather state input and report to Congress on attracting foreign investment in US computer chip making.",
+ "what_it_does": "This bill would require SelectUSA, a Commerce Department program that works to attract business investment to the United States, to ask state economic development organizations for comments on federal efforts to draw foreign investment into semiconductor (computer chip) manufacturing. SelectUSA would then have to report to Congress on those comments. The report would also cover strategies SelectUSA could use to increase that investment and secure the US chip supply chain. It has passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "State economic development organizations",
+   "how": "They would be asked to give their views on federal efforts to attract foreign investment in chip manufacturing."
+  },
+  {
+   "group": "SelectUSA program at the Department of Commerce",
+   "how": "It would have to collect state comments and write a report to Congress on them and on possible investment strategies."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive a report on ways to increase foreign investment in US chip manufacturing and secure the chip supply chain."
+  },
+  {
+   "group": "Foreign companies that make semiconductors or related products",
+   "how": "They could become targets of strategies SelectUSA identifies to encourage investment in the United States."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

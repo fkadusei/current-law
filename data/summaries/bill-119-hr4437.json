@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would give smaller, healthy banks and credit unions lighter federal exams every other year and let them combine separate exams.",
+ "what_it_does": "Banks and credit unions with $6 billion or less in assets that were rated well-capitalized and well-managed in their last exam would get a limited-scope exam in the year after a full-scope exam. The federal regulator would decide what the limited exam covers. If a bank or credit union asks, the regulator would have to combine separate exams, such as safety-and-soundness and information technology exams, and do them at the same time. Recently acquired banks and institutions under certain formal enforcement actions would not qualify.",
+ "who_it_affects": [
+  {
+   "group": "Banks and credit unions with $6 billion or less in assets",
+   "how": "Those rated well-capitalized and well-managed would face narrower federal exams every other year and could ask to have separate exams done together."
+  },
+  {
+   "group": "Federal bank and credit union regulators",
+   "how": "They would have to give limited-scope exams to qualifying institutions and combine exams when asked."
+  },
+  {
+   "group": "Banks and credit unions under formal enforcement actions or recently acquired",
+   "how": "They would not get the limited exams or combined-exam option under the stated exceptions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

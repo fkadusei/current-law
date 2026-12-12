@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would require Homeland Security to study the threat from the Tren de Aragua gang and write a plan to counter it.",
+ "what_it_does": "This bill would require the Department of Homeland Security (DHS) to write a border threat assessment about Tren de Aragua, a gang that started in Venezuela, and other international criminal groups. The assessment would cover the gang's current and possible criminal threats, origins, goals, money sources, and growth in the U.S. Within one year after that assessment, DHS would have to submit a strategic plan. The plan would include ways to reduce the threat and to share information between DHS and other agencies and police groups that work on the border.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "DHS would have to produce a threat assessment and then a strategic plan within one year after the assessment."
+  },
+  {
+   "group": "Federal, state, and local law enforcement agencies with border-related missions",
+   "how": "They would be included in DHS efforts to share information about Tren de Aragua and similar criminal groups."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, DHS would have to submit the strategic plan no later than one year after submitting the threat assessment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

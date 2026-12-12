@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require yearly sensitivity training for VA staff handling military sexual trauma claims and require the VA to gather more service records for those claims.",
+ "what_it_does": "VA employees who process disability claims for mental health conditions, such as PTSD, linked to military sexual trauma would have to take sensitivity training every year, and the VA would have to update that training at least yearly. When helping with these claims, the VA would have to get the veteran's service medical record. If that record lacks credible supporting evidence of the trauma, the VA would also have to get the veteran's service personnel record. The VA would also have to report to Congress on its training and on sensitivity training for contracted examiners and schedulers, including plans to avoid retraumatizing veterans during exams.",
+ "who_it_affects": [
+  {
+   "group": "Veterans filing disability claims for mental health conditions linked to military sexual trauma",
+   "how": "Their claims would be handled by staff with yearly sensitivity training, and the VA would have to gather their service medical and, in some cases, personnel records."
+  },
+  {
+   "group": "VA employees who process military sexual trauma claims",
+   "how": "They would be required to complete sensitivity training every year."
+  },
+  {
+   "group": "Contracted health care professionals and schedulers who examine veterans for these claims",
+   "how": "Their sensitivity training would be reviewed in a VA report to Congress, along with plans to improve it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

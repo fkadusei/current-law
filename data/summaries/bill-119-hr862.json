@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require TSA to study counting airport employees' travel time from parking and transit stops as paid work hours.",
+ "what_it_does": "The bill would direct the Transportation Security Administration (TSA) to study whether it is possible to count certain travel time as on-duty hours for its airport workers. This covers time spent getting between their regular work spots, airport parking lots, and bus or transit stops. TSA would have to send the study to Congress. The bill would not itself change how TSA employees are paid or how their hours are counted.",
+ "who_it_affects": [
+  {
+   "group": "TSA employees who work at airports",
+   "how": "Their travel time between parking lots, transit stops, and duty stations would be studied as possible on-duty time, though the bill itself would not change their pay or hours."
+  },
+  {
+   "group": "Transportation Security Administration",
+   "how": "The agency would have to look into whether this change is workable and report its findings to Congress."
+  },
+  {
+   "group": "Congress",
+   "how": "Lawmakers would receive the TSA study to help decide whether to take further action."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

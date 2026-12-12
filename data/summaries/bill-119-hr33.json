@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would create special federal tax rules for certain Taiwan residents who earn income from US sources.",
+ "what_it_does": "This bill would change the federal tax code to set special rules for how the US taxes certain residents of Taiwan on income they earn from sources in the United States. No official summary is available yet, so the specific rules, such as which taxes or rates would change, are not described here. The bill passed the House and is now with the Senate Finance Committee.",
+ "who_it_affects": [
+  {
+   "group": "Residents of Taiwan with US-source income",
+   "how": "They would be taxed under special rules on income they earn from sources in the United States."
+  },
+  {
+   "group": "US businesses and others that pay income to Taiwan residents",
+   "how": "They could face changes in how US tax on those payments is handled, depending on the final details."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

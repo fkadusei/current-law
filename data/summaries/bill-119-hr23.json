@@ -1,0 +1,36 @@
+{
+ "headline": "Pending bill would require US sanctions on foreign people and groups that help the International Criminal Court pursue Americans or certain allies.",
+ "what_it_does": "If it became law, this bill would require the President to block visas and freeze property of foreign individuals and organizations that help the International Criminal Court (ICC) investigate, arrest, detain, or prosecute protected people. Protected people would include Americans and people in the US, plus citizens and legal residents of US allies that have not joined the ICC or accepted its authority. Family members of sanctioned people would also be denied visas. The bill would cancel any US money set aside for the ICC and ban future US funding for it.",
+ "who_it_affects": [
+  {
+   "group": "International Criminal Court staff and foreign people who assist the court",
+   "how": "They could have their US visas blocked and their property in the US frozen if they help the ICC act against a protected person."
+  },
+  {
+   "group": "Immediate family members of sanctioned people",
+   "how": "They would be blocked from getting US visas."
+  },
+  {
+   "group": "Foreign companies and groups owned by, controlled by, or acting for sanctioned people",
+   "how": "They could also face US visa and property sanctions."
+  },
+  {
+   "group": "US citizens, US organizations, and people in the United States",
+   "how": "They would be treated as protected persons, meaning foreign people who help the ICC act against them would face US sanctions."
+  },
+  {
+   "group": "Citizens and legal residents of US allies that are not ICC members",
+   "how": "They would also be treated as protected persons under the bill."
+  },
+  {
+   "group": "The International Criminal Court",
+   "how": "It would lose any US government funding, now and in the future."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the funding cancellation would apply as soon as it is enacted.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

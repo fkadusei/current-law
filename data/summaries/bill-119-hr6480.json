@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would require the GSA to send Congress a yearly report on the federal buildings it owns and leases.",
+ "what_it_does": "This bill would require the General Services Administration (GSA) to report to Congress every year on the real estate managed by its Public Building Service for the previous calendar year. The Public Building Service handles office and other space for more than 100 federal agencies, covering about 8,500 buildings. Each report would have to include details such as the number of buildings owned, new construction finished, the agencies that use the most space, and the total number of leased spaces.",
+ "who_it_affects": [
+  {
+   "group": "General Services Administration",
+   "how": "The agency would have to gather information on its building portfolio and send a report to Congress each year."
+  },
+  {
+   "group": "Members of Congress and their committees",
+   "how": "They would receive yearly information about federal buildings owned and leased by the government."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

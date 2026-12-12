@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would block three federal agencies from banning or limiting lead ammunition and fishing tackle on federal lands and waters, with narrow exceptions.",
+ "what_it_does": "This bill would stop the Fish and Wildlife Service, the Bureau of Land Management, and the Forest Service from banning or regulating lead ammunition or lead fishing tackle on federal land or water. Certain existing rules named in the bill would stay in place. An agency could still limit lead at a specific site only if field data from that site show lead is the main cause of a drop in wildlife numbers there, and the state approves the rule. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Hunters and anglers who use federal land or water",
+   "how": "They would generally be able to keep using lead ammunition and lead fishing tackle on these lands unless a site-specific rule meets the bill's conditions."
+  },
+  {
+   "group": "Fish and Wildlife Service, Bureau of Land Management, and Forest Service",
+   "how": "These agencies would lose most of their power to restrict lead ammunition and tackle and would need site-level field data and state approval to do so."
+  },
+  {
+   "group": "State governments",
+   "how": "States would have to approve any new federal lead restriction at a specific site before it could take effect."
+  },
+  {
+   "group": "Makers and sellers of ammunition and fishing tackle",
+   "how": "Demand for lead products used on federal lands would not be reduced by new federal limits, except where the bill's exceptions apply."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

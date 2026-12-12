@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would create a Senior Investor Taskforce at the SEC and require reports on problems facing investors over 65.",
+ "what_it_does": "This bill would set up a Senior Investor Taskforce inside the Securities and Exchange Commission (SEC). The taskforce would have to report on issues affecting investors over age 65, including industry trends and serious problems they face. It would also recommend changes to laws or rules to address those problems. Separately, the Government Accountability Office would have to report on financial exploitation of senior citizens.",
+ "who_it_affects": [
+  {
+   "group": "Investors over age 65",
+   "how": "Their concerns and problems would be studied, and the findings could lead to new laws or rules to protect them."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "It would have to create and run a new taskforce that reports on senior investors and makes recommendations."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to study and report on the financial exploitation of senior citizens."
+  },
+  {
+   "group": "Investment and financial services firms",
+   "how": "Industry trends affecting older investors would be reviewed, which could lead to future rule changes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

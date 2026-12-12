@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the Justice Department to report each year on the demographics of people denied gun purchases after background checks.",
+ "what_it_does": "If it became law, this bill would require the Department of Justice to publish a yearly report on people found ineligible to buy a firearm through the National Instant Criminal Background Check System (NICS). The report would cover demographic data about those people. The bill would not change who can or cannot buy a gun. It passed the House and is now waiting in the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "Department of Justice",
+   "how": "It would have to collect and report demographic data on people denied firearm purchases every year."
+  },
+  {
+   "group": "People denied a gun purchase after a NICS background check",
+   "how": "Demographic information about them, as a group, would be included in yearly government reports."
+  },
+  {
+   "group": "Congress and the public",
+   "how": "They would get yearly data on the demographics of people blocked from buying guns by background checks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

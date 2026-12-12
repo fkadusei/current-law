@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the FDA to update its drug testing rules to allow alternatives to animal testing, as a 2023 law permitted.",
+ "what_it_does": "The bill would require the Food and Drug Administration (FDA) to issue a rule carrying out a 2023 law that allowed certain alternatives to animal testing before new drugs are tested in people. The rule would replace references to \"animal\" tests, data, studies, and models with \"nonclinical\" ones throughout the FDA's rules for investigational new drug applications. The FDA would have to publish the rule within one year, and it would take effect right away as an interim final rule.",
+ "who_it_affects": [
+  {
+   "group": "Drug companies and researchers developing new medicines",
+   "how": "They would be able to rely on the updated FDA rules when using nonclinical methods, not only animal tests, to support requests to test new drugs in people."
+  },
+  {
+   "group": "Food and Drug Administration (FDA)",
+   "how": "The agency would have to write and publish the updated rule within one year of the bill becoming law."
+  },
+  {
+   "group": "Laboratory animals used in drug testing",
+   "how": "FDA rules would no longer specifically refer to animal testing for early drug testing, which could affect how often animals are used."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the FDA would have to publish the rule within one year, and the rule would take effect immediately when published.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

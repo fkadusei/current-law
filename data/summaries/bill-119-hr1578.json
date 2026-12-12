@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require the VA to tell veterans filing first-time benefit claims without help about free, accredited claim assistance.",
+ "what_it_does": "If it became law, when the VA receives a first-time benefits claim from someone without an accredited helper, it would have to tell them that accredited people can help and that veterans service organizations can represent them for free. The VA would also have to share a search tool for finding accredited helpers and explain how to report unaccredited people who charged a fee for claim help. The VA's online portal would have to warn users about fees that agents or attorneys may charge. Current law generally bans fees for filing an initial claim.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and others filing a first VA benefits claim on their own",
+   "how": "They would get notices about free help from veterans service organizations, a tool to find accredited helpers, and how to report improper fees."
+  },
+  {
+   "group": "People who help with VA claims without VA accreditation",
+   "how": "Claimants would be told how and where to report them if they charged a fee."
+  },
+  {
+   "group": "Accredited attorneys, agents, and veterans service organizations",
+   "how": "The VA would point claimants toward them, and the VA website would warn users about fees agents and attorneys may charge."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would have to send these notices to unrepresented claimants and add a fee warning to its web portal."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require event ticket sellers to show full prices up front, ban selling tickets they don't have, and require refunds for canceled events.",
+ "what_it_does": "Ticket sellers for concerts, shows, sports, and similar events, including resale sellers, would have to show the total ticket price, fees included, when a ticket is first shown and throughout checkout. Before purchase, sellers would have to list the base price and each fee separately, and ads and price lists would have to show the total price. Sellers and resale sites could not sell or advertise tickets they do not actually have, though they could offer a clearly labeled service to try to get a ticket for a buyer. Sellers would have to refund the total ticket price if an event is canceled or postponed, and the Federal Trade Commission would enforce these rules.",
+ "who_it_affects": [
+  {
+   "group": "People who buy tickets to concerts, sporting events, and shows",
+   "how": "They would see the full price including fees from the start and could get a full refund if an event is canceled or postponed."
+  },
+  {
+   "group": "Ticket sellers and resale ticket websites",
+   "how": "They would have to change how they display prices and fees, stop selling tickets they do not possess, and issue refunds for canceled or postponed events."
+  },
+  {
+   "group": "Federal Trade Commission",
+   "how": "It would be responsible for enforcing the new ticket pricing, disclosure, and refund rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

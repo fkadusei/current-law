@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would have the U.S. seek to remove China from six global financial groups if the President reports China threatens Taiwan.",
+ "what_it_does": "If the President tells Congress that China's actions threaten Taiwan's security, economy, or society and endanger U.S. interests, U.S. policy would be to try to exclude Chinese representatives from six international financial organizations. These are the G20, the Bank for International Settlements, the Financial Stability Board, the Basel Committee on Banking Supervision, the International Association of Insurance Supervisors, and the International Organization of Securities Commissions. The Treasury Department, the Federal Reserve, and the Securities and Exchange Commission would have to take all necessary steps to carry out this policy. The President could waive the policy for any of these organizations if doing so is in the U.S. national interest.",
+ "who_it_affects": [
+  {
+   "group": "The Treasury Department, Federal Reserve, and Securities and Exchange Commission",
+   "how": "These agencies would be required to work to exclude China from the listed organizations once the President informs Congress of a threat to Taiwan."
+  },
+  {
+   "group": "The President",
+   "how": "The President would decide whether to inform Congress of such a threat, which triggers the policy, and could waive it for specific organizations."
+  },
+  {
+   "group": "Chinese government representatives",
+   "how": "They could face U.S. efforts to remove them from six international financial and regulatory bodies."
+  },
+  {
+   "group": "People in Taiwan",
+   "how": "The bill's actions would be tied to whether China's actions are found to threaten Taiwan's security, economy, or society."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

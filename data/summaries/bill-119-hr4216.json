@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require a yearly State Department review of which U.S. weapons sales could be handled directly by U.S. companies.",
+ "what_it_does": "The State Department would have to review each year which defense items and services can now be sold to foreign governments only through the U.S. government, and decide which could also be sold directly by U.S. companies. For each item, the review would compare how long sales take under each method, the workload effect on the State and Defense Departments, and the benefits to U.S. national security and competitiveness. The State Department would have to report the results to Congress within 30 days of finishing each review.",
+ "who_it_affects": [
+  {
+   "group": "U.S. defense companies",
+   "how": "More of their products and services could become eligible for direct sale to foreign governments if the review recommends it."
+  },
+  {
+   "group": "Foreign governments that buy U.S. military equipment",
+   "how": "They could gain another way to buy certain U.S. defense items, possibly with different timelines."
+  },
+  {
+   "group": "State Department and Department of Defense staff",
+   "how": "The State Department would have to do a new yearly review and report, and the review would look at how changes affect both agencies' workloads."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive a yearly report on which defense sales could move to direct company-to-government sales."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

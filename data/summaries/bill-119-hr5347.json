@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let Medicare accountable care organizations keep using older quality-reporting methods through 2029 and test new digital reporting options.",
+ "what_it_does": "Accountable care organizations (ACOs) in the Medicare Shared Savings Program are groups of doctors and hospitals that can share in savings from coordinating patient care. A 2024 federal rule requires them to report quality measures through a certain electronic system starting in 2025. This bill would let ACOs keep using earlier reporting methods through 2029. It would also require the Centers for Medicare & Medicaid Services (CMS) to run a pilot program from 2028 to 2032 testing other digital reporting methods, and to publicly post an analysis and any recommendations.",
+ "who_it_affects": [
+  {
+   "group": "Accountable care organizations in the Medicare Shared Savings Program",
+   "how": "They would be able to keep using older ways of reporting quality measures through 2029, and those in the pilot program would be exempt from other reporting methods."
+  },
+  {
+   "group": "Doctors, hospitals, and other providers that belong to ACOs",
+   "how": "They would face a delay in the new electronic quality-reporting requirement and could take part in testing other digital reporting methods."
+  },
+  {
+   "group": "Centers for Medicare & Medicaid Services (CMS)",
+   "how": "The agency would have to set up and run the pilot program and publicly post an analysis and recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, ACOs could use older reporting methods through 2029, and the pilot program would run from 2028 to 2032.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

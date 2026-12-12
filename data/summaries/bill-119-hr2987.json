@@ -1,0 +1,24 @@
+{
+ "headline": "The House-passed CEASE Act would cap the number of for-profit small business lending companies allowed to make SBA 7(a) loans at 16.",
+ "what_it_does": "This bill would limit how many for-profit small business lending companies (SBLCs) can be licensed to make 7(a) loans at any one time. The cap would be 16. The 7(a) program is the Small Business Administration's main loan guarantee program for small businesses. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "For-profit small business lending companies",
+   "how": "No more than 16 of these companies could be authorized to make 7(a) loans at any time, which would limit new companies from entering the program."
+  },
+  {
+   "group": "Small businesses seeking SBA 7(a) loans",
+   "how": "The number of non-bank lenders that could offer them 7(a) loans would be capped."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would be limited in how many for-profit SBLC licenses for 7(a) lending it could have in effect."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

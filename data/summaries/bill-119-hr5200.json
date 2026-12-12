@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the FCC to study 9-1-1 outages and hold yearly public hearings on major disaster-related communications outages.",
+ "what_it_does": "The Federal Communications Commission (FCC) would have to publish a report on 9-1-1 outages that phone and internet companies do not currently have to report, whether outage notices from providers should include visual information such as maps, and what rule changes it recommends. The FCC would also have to hold public hearings each year on events where its Disaster Information Reporting System was turned on for at least a week. After each hearing, the FCC would issue a public report on the number, length, and type of outages, plus ideas for making communications networks more reliable.",
+ "who_it_affects": [
+  {
+   "group": "Phone, internet, and other communications providers",
+   "how": "Their outages during major disasters would be reviewed in public FCC hearings and reports, and the FCC could later recommend new outage reporting rules for them."
+  },
+  {
+   "group": "People who rely on 9-1-1 during emergencies",
+   "how": "More information about 9-1-1 outages would be studied and made public, which could lead to recommended rule changes."
+  },
+  {
+   "group": "Residents of areas hit by severe weather or other disasters",
+   "how": "Communications outages in their areas lasting a week or more of disaster reporting would be the subject of yearly public hearings and reports."
+  },
+  {
+   "group": "The Federal Communications Commission",
+   "how": "The agency would have new duties to investigate outages, hold annual hearings, and post reports on its website."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

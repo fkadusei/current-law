@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require DHS to protect civil rights and privacy when handling intelligence and to train intelligence staff on those protections.",
+ "what_it_does": "If it became law, this bill would require certain Department of Homeland Security (DHS) officials to make sure some intelligence information is shared, stored, and passed along in ways that protect civil rights, civil liberties, and privacy. It would also write into law a requirement that DHS train its intelligence staff on civil rights, civil liberties, privacy rights, and privacy rules. The training would focus on staff who share DHS-analyzed information or review it before it is shared. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "DHS intelligence employees",
+   "how": "Staff who share or review intelligence information would have to receive training on civil rights, civil liberties, and privacy rules."
+  },
+  {
+   "group": "DHS officials overseeing intelligence",
+   "how": "Designated officials would be responsible for making sure intelligence information is handled in ways that protect civil rights, civil liberties, and privacy."
+  },
+  {
+   "group": "People whose information appears in DHS intelligence",
+   "how": "Their information would have to be stored and shared in ways consistent with protecting their civil rights, civil liberties, and privacy."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

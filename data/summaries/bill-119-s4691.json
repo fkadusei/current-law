@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would direct the FCC to review its disaster communications procedures and give local officials plain-language guides on emergency coordination.",
+ "what_it_does": "The bill would require the Federal Communications Commission (FCC) to review and update, as needed, how it tells phone and internet companies when its Disaster Information Reporting System is turned on or off during disasters. It would also require the FCC to create plain-language materials for state, local, tribal, and territorial officials explaining federal tools for keeping communications working in emergencies. The FCC would also have to consider improving how it updates these officials on service outages and helps them coordinate with communications companies before, during, and after disasters.",
+ "who_it_affects": [
+  {
+   "group": "Phone, cell, and internet service providers",
+   "how": "They could see updated FCC procedures for being notified when the disaster outage-reporting system is activated or deactivated."
+  },
+  {
+   "group": "State, local, tribal, and territorial officials",
+   "how": "They would get plain-language FCC resources on federal emergency communications programs and could get better updates on service status during disasters."
+  },
+  {
+   "group": "Federal Communications Commission",
+   "how": "The agency would have to review its disaster procedures, produce new guidance materials, and consider expanding its coordination role."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

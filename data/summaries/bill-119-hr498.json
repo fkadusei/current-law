@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would bar federal Medicaid funds from paying for gender transition procedures for people under 18, with some exceptions.",
+ "what_it_does": "The bill would stop federal Medicaid money from paying for gender transition procedures for anyone under age 18. These procedures would include certain surgeries, implants, and medications such as hormones meant to change the body so it no longer matches the person's biological sex. Some care would still be covered if a parent or guardian consents, such as treatment for early puberty, genetic or chromosome conditions, reversing a past transition, or preventing death or serious harm to a major body function. The bill passed the House and is now with the Senate Finance Committee.",
+ "who_it_affects": [
+  {
+   "group": "Transgender youth under 18 enrolled in Medicaid",
+   "how": "Federal Medicaid funds would no longer help pay for surgeries, implants, or hormones used for gender transition."
+  },
+  {
+   "group": "Parents and guardians of minors on Medicaid",
+   "how": "They would need to find other ways to pay for covered gender transition care, while consent-based exceptions would still apply for certain medical conditions."
+  },
+  {
+   "group": "Doctors, clinics, and hospitals that treat Medicaid patients",
+   "how": "They could not receive federal Medicaid payment for these procedures for patients under 18."
+  },
+  {
+   "group": "State Medicaid programs",
+   "how": "States would lose federal matching funds for these procedures for minors."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

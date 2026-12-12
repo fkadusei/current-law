@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would void contract clauses that bar people from speaking about sexual abuse of minors.",
+ "what_it_does": "The bill would make nondisclosure clauses in contracts void and unenforceable to the extent they stop a victim or alleged victim of child sexual abuse from talking about the abuse or related facts. It would also void such clauses for anyone else barred from sharing facts about the abuse. This would apply to contracts signed before, on, or after the bill becomes law. It would override any state law that allows these clauses to be enforced.",
+ "who_it_affects": [
+  {
+   "group": "Victims and alleged victims of sexual abuse as minors",
+   "how": "They would be free to talk about the abuse even if they signed a settlement or other contract promising to stay silent."
+  },
+  {
+   "group": "Other people bound by nondisclosure agreements, such as witnesses or family members",
+   "how": "They could share facts about the sexual abuse of a minor without the contract's silence clause being enforced against them."
+  },
+  {
+   "group": "Organizations and individuals who settled child sexual abuse claims, such as schools, churches, or youth programs",
+   "how": "They could no longer enforce confidentiality terms that keep the abuse secret, including in past settlements."
+  },
+  {
+   "group": "States",
+   "how": "State laws that allow enforcement of these silence clauses would be overridden on this issue."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; it would then also apply to contracts signed before that date.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would create a Treasury program pairing small, minority, and rural banks with larger institutions for mentoring.",
+ "what_it_does": "This bill would set up a Financial Agent Mentor-Protégé Program inside the Department of the Treasury. Small financial institutions, including minority-owned and rural banks and credit unions, would be paired with large financial institutions or with Treasury's designated financial agents for mentorship. The goal would be to help these smaller institutions improve their services or become able to act as financial agents for the federal government. The bill has passed the House but is not law; it is now before a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Minority depository institutions",
+   "how": "They could join the program to get mentoring that may help them grow their services or qualify to do financial work for the federal government."
+  },
+  {
+   "group": "Rural banks and small financial institutions",
+   "how": "They could take part as protégés and receive guidance from larger institutions."
+  },
+  {
+   "group": "Large financial institutions and Treasury's designated financial agents",
+   "how": "They could serve as mentors to smaller institutions under the program."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "It would have to create and run the new mentor-protégé program."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

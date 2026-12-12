@@ -1,0 +1,20 @@
+{
+ "headline": "Resolution would cancel an EPA rule that changed when companies must start sending required reports about PFAS chemicals.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn an Environmental Protection Agency (EPA) rule. That rule changed the start date for when companies must begin submitting reports and keeping records about PFAS, a group of long-lasting man-made chemicals, under the Toxic Substances Control Act. If the resolution became law, the EPA rule would have no effect, and the EPA could not issue a substantially similar rule unless Congress later allowed it. The source does not say what the new start date was or what date would apply instead.",
+ "who_it_affects": [
+  {
+   "group": "Companies that make or import PFAS chemicals or products containing them",
+   "how": "The timing of when they must begin filing PFAS reports with the EPA could change if the rule is overturned."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "The agency's rule changing the reporting start date would be canceled, and it would be limited in issuing a similar rule."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

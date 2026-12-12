@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would reorganize the State Department's economic affairs office into four bureaus and two offices with set duties.",
+ "what_it_does": "This bill would restructure the State Department's Office of the Under Secretary for Economic Affairs into four bureaus covering commercial diplomacy; water, environment, and space; energy security; and sanctions policy. Each bureau would be led by an assistant secretary with specific duties. It would also create or define an Office of the Chief Economist and an Office of Subnational Diplomacy. The economic affairs office would run the International Technology Security and Innovation Fund, which supports technology security and semiconductor supply chain work.",
+ "who_it_affects": [
+  {
+   "group": "State Department staff in economic affairs",
+   "how": "Their offices would be reorganized into new bureaus and offices with duties spelled out in law."
+  },
+  {
+   "group": "State and local governments",
+   "how": "A State Department office would work with them on attracting foreign investment, countering foreign malign influence, and supporting U.S. foreign policy goals."
+  },
+  {
+   "group": "U.S. businesses involved in trade and foreign investment",
+   "how": "A Bureau of Commercial Diplomacy would handle trade and investment promotion, international finance, and transportation affairs."
+  },
+  {
+   "group": "Semiconductor and technology supply chain partners",
+   "how": "The economic affairs office would administer the fund that pays for technology security and semiconductor supply chain activities."
+  },
+  {
+   "group": "People and companies subject to U.S. sanctions",
+   "how": "A dedicated Bureau of Sanctions Policy would develop sanctions policies and strategies."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

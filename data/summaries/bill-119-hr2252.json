@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would let North Dakota trade state trust land inside Indian reservations for federal land elsewhere in the state.",
+ "what_it_does": "North Dakota would be allowed to swap state land grant parcels that sit wholly or partly inside Indian reservations for federal land in North Dakota run by the Bureau of Land Management, as long as the values are substantially equal. The state uses these parcels for oil, gas, and farm leases that raise money for schools and other public needs. If a tribe asks, the Department of the Interior would have to hold the traded land inside that tribe's reservation in trust for the tribe. Existing grazing on traded land would be allowed to continue.",
+ "who_it_affects": [
+  {
+   "group": "Indian tribes in North Dakota",
+   "how": "Land the state gives up inside their reservations could be held in trust for them by the federal government if they ask."
+  },
+  {
+   "group": "North Dakota schools and other state programs funded by trust lands",
+   "how": "They could gain revenue if the state receives federal land it can lease for oil, gas, or farming."
+  },
+  {
+   "group": "North Dakota Board of University and School Lands",
+   "how": "It would gain authority to arrange land swaps with the Department of the Interior."
+  },
+  {
+   "group": "Ranchers with grazing operations on affected land",
+   "how": "Their active grazing would be allowed to continue after a land swap."
+  },
+  {
+   "group": "Bureau of Land Management",
+   "how": "Some federal land it manages in North Dakota could be transferred to the state."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

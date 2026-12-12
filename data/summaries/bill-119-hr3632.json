@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would let federal regulators order power plants to stay open up to five years if closing them could threaten grid reliability.",
+ "what_it_does": "The bill would let state utility commissions and regional grid operators ask the Federal Energy Regulatory Commission (FERC) to keep a power plant from retiring if its closure would make electric service inadequate now or within five years. FERC could order the plant to stay open for up to five years, with possible extensions, and would have to set the rates to pay for the extra costs and decide who pays them. Plant owners would have to give at least five years' notice before retiring a generating unit, except in emergencies. Actions a plant takes to follow such an order would be exempt from federal, state, and local environmental laws and rules.",
+ "who_it_affects": [
+  {
+   "group": "Power plant owners and operators",
+   "how": "They would have to give five years' notice before retiring a generating unit and could be ordered to keep running for up to five years or longer."
+  },
+  {
+   "group": "State utility commissions",
+   "how": "They could file complaints asking FERC to keep a plant open, and could ask FERC to extend an order."
+  },
+  {
+   "group": "Regional transmission organizations (grid operators)",
+   "how": "They would gain the ability to file complaints with FERC and request extensions of orders keeping plants open."
+  },
+  {
+   "group": "Electricity customers",
+   "how": "They could be charged rates FERC sets to cover the added costs of keeping a plant running, depending on how FERC divides those costs."
+  },
+  {
+   "group": "People living near affected power plants",
+   "how": "Plant actions taken to follow a FERC order would not have to meet federal, state, or local environmental laws and rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

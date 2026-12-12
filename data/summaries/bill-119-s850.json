@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would require regular threat reviews and an updated security strategy for the U.S.-Canada border.",
+ "what_it_does": "The Department of Homeland Security (DHS) would have to study threats along the northern U.S. border every three years, including terrorism, crime, and recent changes in arrests of people crossing. DHS would have to update its northern border strategy using those findings and brief certain congressional committees in a classified setting. The Air and Marine Operations part of U.S. Customs and Border Protection would have to create measures to judge how well it secures the northern border by air and water between official crossing points.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would have to do a northern border threat study every three years and update its border strategy every five years."
+  },
+  {
+   "group": "U.S. Customs and Border Protection's Air and Marine Operations",
+   "how": "It would have to develop performance measures for its air and water patrols along the northern border."
+  },
+  {
+   "group": "Congressional homeland security committees",
+   "how": "They would receive a classified briefing on northern border threats and strategy."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the summary says DHS would have to update its northern border strategy by September 2, 2026, and every five years after that.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

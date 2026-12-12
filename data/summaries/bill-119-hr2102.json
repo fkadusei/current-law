@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let more veterans with combat-related disabilities collect full military retirement pay alongside VA disability pay.",
+ "what_it_does": "If it became law, this bill would let veterans with a combat-related disability receive their military retirement pay without a reduction while also getting disability compensation. It would cover veterans who served fewer than 20 years, not just those with 20 or more years. Today, some of these veterans have their retirement pay reduced when they also receive these other benefits. The bill passed the House and is now in the Senate Armed Services Committee.",
+ "who_it_affects": [
+  {
+   "group": "Veterans with combat-related disabilities who served fewer than 20 years",
+   "how": "They would be able to receive both military retirement pay and disability compensation without their retirement pay being reduced."
+  },
+  {
+   "group": "Veterans who currently receive combat-related special compensation and retirement pay",
+   "how": "The current offset that reduces their retirement pay for getting both benefits would no longer apply."
+  },
+  {
+   "group": "Federal taxpayers",
+   "how": "The government would pay more in combined benefits to eligible veterans, though the summary does not give a cost."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

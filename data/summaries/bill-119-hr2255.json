@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let federal law enforcement officers buy the retired service guns their agencies issued to them.",
+ "what_it_does": "This bill would direct the General Services Administration (GSA) to set up a program for federal law enforcement officers. Under the program, an officer could buy a retired firearm from the federal agency that issued that gun to them. The summary does not give details such as prices or eligibility rules. The bill has passed the House but is still waiting in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "Federal law enforcement officers",
+   "how": "They would be able to buy the retired service firearm their agency had issued to them."
+  },
+  {
+   "group": "Federal law enforcement agencies",
+   "how": "They would sell retired firearms to the officers who carried them, under a program set up by GSA."
+  },
+  {
+   "group": "General Services Administration",
+   "how": "It would be required to create and run the purchase program."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

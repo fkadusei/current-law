@@ -1,0 +1,36 @@
+{
+ "headline": "Pending bill would fund the Department of Homeland Security through the rest of fiscal year 2026 and end its partial shutdown.",
+ "what_it_does": "The bill would provide money to the Department of Homeland Security (DHS) for the rest of fiscal year 2026, ending a partial shutdown that began February 14, 2026, when its temporary funding ran out. It would fund DHS offices and agencies including Customs and Border Protection, ICE, TSA, the Coast Guard, the Secret Service, FEMA, the cybersecurity agency CISA, and Citizenship and Immigration Services. It would allow back pay, under current law, for federal workers affected by the shutdown. It would also approve certain spending commitments DHS made during the shutdown to protect life and property.",
+ "who_it_affects": [
+  {
+   "group": "DHS federal employees",
+   "how": "They would be paid back wages for the time affected by the partial shutdown, in line with current law."
+  },
+  {
+   "group": "Air travelers",
+   "how": "TSA airport screening would be funded through the rest of fiscal year 2026."
+  },
+  {
+   "group": "People applying for immigration benefits",
+   "how": "U.S. Citizenship and Immigration Services would receive funding for the rest of the fiscal year."
+  },
+  {
+   "group": "Communities hit by disasters",
+   "how": "FEMA would receive funding for disaster response and recovery for the rest of the fiscal year."
+  },
+  {
+   "group": "Coast Guard members",
+   "how": "The Coast Guard would be funded through the rest of fiscal year 2026."
+  },
+  {
+   "group": "Immigrants and people crossing the border",
+   "how": "Border Protection and Immigration and Customs Enforcement would receive funding for enforcement for the rest of the fiscal year."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; funding would cover the remainder of fiscal year 2026, which ends September 30, 2026.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

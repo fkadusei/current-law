@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would update the Government Publishing Office, its depository library program, and move the Constitution Annotated to digital-only publishing.",
+ "what_it_does": "This bill would update how the Government Publishing Office (GPO) runs, including the program that gives libraries free access to federal publications, so that it covers digital formats and drops a minimum book count for depository libraries. It would require GPO to catalog government information with metadata and protect the privacy of people using its online repository. It would rename the Joint Committee on Printing as the Joint Committee on Publishing, let GPO accept gifts, raise GPO's simplified purchasing limit, and change some employee leave and pay rules. The Library of Congress would publish the Constitution Annotated online in digital form instead of printing hardbound copies.",
+ "who_it_affects": [
+  {
+   "group": "Libraries in the Federal Depository Library Program",
+   "how": "They would no longer have to keep a minimum number of books and would handle government information in all formats, including digital."
+  },
+  {
+   "group": "People who look up government documents online",
+   "how": "GPO would be required to protect their privacy when they use its digital repository and to provide catalog records with metadata."
+  },
+  {
+   "group": "GPO employees",
+   "how": "Some rules on carrying over leave and on pay would be updated."
+  },
+  {
+   "group": "Businesses that sell to GPO",
+   "how": "GPO could make larger purchases under simpler buying rules because the purchase threshold would go up."
+  },
+  {
+   "group": "Readers of the Constitution Annotated",
+   "how": "New editions and supplements would be published online in digital form instead of as hardbound books."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the digital Constitution Annotated rule would apply starting with the supplement after the Supreme Court term beginning October 2026 and all later editions.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

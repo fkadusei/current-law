@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would require FCC reports and hearings after major communications outages and reclassify 911 dispatchers as protective service workers.",
+ "what_it_does": "If the Disaster Information Reporting System, which tracks phone and internet outages during disasters, is turned on for at least seven days, the FCC would have to report on the outages, hold a public hearing in the affected area, and issue a final report with ideas to make networks stronger. The FCC would also have to report on 911 outages that current rules don't require companies to report, and on whether adding visual information to outage notices would help public safety agencies. Within 30 days, the White House budget office would have to classify 911 dispatchers and similar workers as a protective service occupation. The FCC's inspector general would report on how well Kari's Law, which lets people dial 911 directly from office and hotel phone systems, has been carried out.",
+ "who_it_affects": [
+  {
+   "group": "911 dispatchers and other public safety telecommunicators",
+   "how": "Their job would be officially grouped with protective service occupations like police and firefighters in the federal job classification system."
+  },
+  {
+   "group": "People living in areas hit by major disasters",
+   "how": "They would get a local public FCC hearing and federal reports about phone and internet outages after long disaster events."
+  },
+  {
+   "group": "Phone, internet, and wireless companies",
+   "how": "Their outages during long disaster events would be reviewed in FCC reports that include recommendations for improving their networks."
+  },
+  {
+   "group": "Public safety agencies",
+   "how": "The FCC would study unreported 911 outages and whether visual information in outage notices would be useful to them."
+  },
+  {
+   "group": "Businesses and buildings with multiline phone systems, such as offices and hotels",
+   "how": "The FCC's inspector general would review how well the rule requiring direct 911 dialing from these systems has been put in place."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the job reclassification for 911 dispatchers would be due within 30 days after enactment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

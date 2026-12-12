@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require managers of workplace retirement plans to base investment choices mainly on expected financial risk and return.",
+ "what_it_does": "This bill would require people who manage employer-sponsored retirement plans (called fiduciaries) to make investment decisions based only on financial factors that are expected to affect risk or return. Non-financial factors could be considered only in certain cases, such as when choosing investment options in plans where workers pick their own investments, or when financial factors alone cannot separate the choices. It would also bar plan managers from discriminating when hiring or keeping advisers, lawyers, employees, or service providers, and would require them to vote shares and use shareholder rights only in the interest of plan members. Plan managers would have to give certain notices about plans that let workers choose from a set menu of investments.",
+ "who_it_affects": [
+  {
+   "group": "Workers and retirees with employer-sponsored retirement plans, such as 401(k)s and pensions",
+   "how": "Their retirement savings would be invested under rules that focus decisions on expected financial risk and return, and they would get certain notices when their plan offers a menu of investment options."
+  },
+  {
+   "group": "Employers and others who manage workplace retirement plans",
+   "how": "They would have to follow new rules on what factors they may weigh in investment decisions, how they exercise shareholder voting rights, and what notices they must provide."
+  },
+  {
+   "group": "Investment firms, advisers, and service providers to retirement plans",
+   "how": "Plan managers would be barred from discriminating against them when selecting, monitoring, or keeping them."
+  },
+  {
+   "group": "Companies whose stock is held by retirement plans",
+   "how": "Shareholder votes cast by plan managers would have to be based solely on the interests of plan participants, though not every proxy would have to be voted."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

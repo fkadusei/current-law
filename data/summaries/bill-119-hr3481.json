@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would require the VA to let veterans using education benefits send and receive related letters electronically.",
+ "what_it_does": "If it became law, this bill would require the Department of Veterans Affairs (VA) to set up a way for people entitled to VA education benefits to send and receive messages about those benefits electronically. The VA would also have to give these people a chance to choose, or opt in, to getting this correspondence electronically. The bill passed the House and is waiting for action in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and others eligible for VA education benefits, such as GI Bill users",
+   "how": "They would be able to choose to send and receive education-benefit correspondence with the VA electronically instead of only by paper mail."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would have to create an electronic correspondence system for education benefits and offer people a way to opt in."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

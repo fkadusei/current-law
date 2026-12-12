@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would extend and expand an Energy Department program that helps protect energy systems from cyber and security threats through 2031.",
+ "what_it_does": "The bill would renew an Energy Department pilot program on cyber resilience for the energy sector through fiscal year 2031 and widen its goals to include sharing information about adversaries' tactics and national security risks. It would let the department set up an Energy Threat Analysis Center at one or more locations and sign contracts, grants, and other deals using faster, preapproved processes. Decisions about who gets help or information would be up to the Energy Secretary alone and could not be challenged. The program would also be exempt from certain public disclosure rules, and it would no longer provide technical help to small electric utilities.",
+ "who_it_affects": [
+  {
+   "group": "Energy companies and utilities",
+   "how": "They could work more closely with the Energy Department and receive threat information, but only at the Energy Secretary's discretion."
+  },
+  {
+   "group": "Small electric utilities",
+   "how": "They would no longer get technical assistance under this program."
+  },
+  {
+   "group": "Contractors and private organizations",
+   "how": "They could receive contracts, grants, or partnerships through faster, preapproved processes to help run the program."
+  },
+  {
+   "group": "The public and news media",
+   "how": "They would have less access to information about the program because of exemptions from certain disclosure rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the program would be authorized through fiscal year 2031 if it becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

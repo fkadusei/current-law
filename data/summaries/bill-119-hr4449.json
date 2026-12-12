@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would create small business offices inside three SEC divisions that handle company filings, investment funds, and trading markets.",
+ "what_it_does": "This bill would require the Securities and Exchange Commission (SEC) to set up an Office of Small Business in each of three divisions: Corporation Finance, Investment Management, and Trading and Markets. These new offices would have to work with the SEC's existing Office of the Advocate for Small Business Capital Formation on rules and policy priorities about how businesses raise money. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Securities and Exchange Commission (SEC)",
+   "how": "The SEC would have to create three new offices and have them coordinate with its small business advocate office."
+  },
+  {
+   "group": "Small businesses that raise money from investors",
+   "how": "SEC rules and policies on raising money could get more input from offices focused on small businesses."
+  },
+  {
+   "group": "Smaller investment funds and market firms",
+   "how": "The offices in the investment and trading divisions could give more attention to small businesses in those areas when rules and policies are made."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

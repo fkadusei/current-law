@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require Homeland Security to regularly report to Congress on terrorism threats involving generative AI.",
+ "what_it_does": "The Department of Homeland Security (DHS) would have to give Congress regular assessments of how terrorists could use generative AI, meaning AI that creates images, videos, audio, text, and other content, to threaten the United States. DHS would also have to review and share related information collected by state and big-city fusion centers, where government agencies pool information on crime and terrorism. Other federal agencies would be required to share related information with DHS.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "DHS would have to produce regular threat assessments on terrorist use of generative AI and share related information from fusion centers."
+  },
+  {
+   "group": "State and major urban area fusion centers",
+   "how": "Information they gather about terrorist use of generative AI would be reviewed and shared more widely by DHS."
+  },
+  {
+   "group": "Other federal agencies",
+   "how": "They would be required to share information about terrorist use of generative AI with DHS."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive regular reports from DHS on terrorism threats tied to generative AI."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

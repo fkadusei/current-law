@@ -1,0 +1,24 @@
+{
+ "headline": "Pending resolution would direct the President to remove US troops from fighting with Iran unless Congress approves it.",
+ "what_it_does": "This joint resolution would direct the President to remove US Armed Forces from hostilities within or against Iran. That would apply unless Congress passes a declaration of war or a specific authorization to use military force against Iran. It would not stop the US from defending itself against an attack on the country or on US personnel or facilities abroad. On April 22, 2026, the Senate voted 46-51 against a motion to pull it out of committee, so it remains in the Senate Foreign Relations Committee.",
+ "who_it_affects": [
+  {
+   "group": "US service members",
+   "how": "Those involved in hostilities with Iran would be withdrawn unless Congress authorizes the use of force, though they could still defend against attacks."
+  },
+  {
+   "group": "The President",
+   "how": "The President would need approval from Congress to continue military hostilities against Iran beyond self-defense."
+  },
+  {
+   "group": "Congress",
+   "how": "Lawmakers would have to pass a declaration of war or a use-of-force authorization for US forces to keep fighting Iran."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

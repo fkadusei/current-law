@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would extend a TSA pilot program that lets airports and others pay for extra screening, and expand it to 14 locations.",
+ "what_it_does": "This bill would extend the Transportation Security Administration's Reimbursable Screening Services Program through fiscal year 2031. The program lets TSA be paid back for setting up and running passenger screening outside an airport terminal's main screening area. The bill would also let TSA expand the pilot from no more than 8 locations to up to 14. It passed the House and is now in a Senate committee; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "Transportation Security Administration (TSA)",
+   "how": "TSA would be allowed to keep running the reimbursable screening pilot through FY2031 and add up to 6 more locations."
+  },
+  {
+   "group": "Airports and other parties that pay for extra screening",
+   "how": "More of them could arrange and pay for TSA screening outside the main terminal checkpoint, with up to 14 locations allowed."
+  },
+  {
+   "group": "Airline passengers",
+   "how": "Travelers at participating locations could go through TSA screening at spots outside the terminal's main checkpoint."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the program would then be extended through fiscal year 2031.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

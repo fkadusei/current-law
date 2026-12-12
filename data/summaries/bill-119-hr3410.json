@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let civilian planes fly faster than sound over US land if no sonic boom reaches the ground.",
+ "what_it_does": "Right now, civilian planes generally cannot fly faster than the speed of sound (Mach 1) over US land without special permission from the Federal Aviation Administration (FAA). This bill would require the FAA to change its rules so these flights would be allowed without special permission, as long as no sonic boom reaches the ground in the United States. The FAA would also have to set noise limits so supersonic planes are no louder during takeoff and landing than regular planes. The FAA would have to create a process to review and update those noise limits over time as technology improves.",
+ "who_it_affects": [
+  {
+   "group": "Companies that build or plan to build supersonic aircraft",
+   "how": "They would be able to design planes for faster-than-sound flights over US land without needing special FAA permission, if the planes meet the sonic boom and noise rules."
+  },
+  {
+   "group": "Airlines and private jet operators",
+   "how": "They could offer supersonic flights over US land if their planes keep sonic booms from reaching the ground and meet takeoff and landing noise limits."
+  },
+  {
+   "group": "Air travelers",
+   "how": "They could have access to faster flights over US land if supersonic planes enter service under the new rules."
+  },
+  {
+   "group": "People who live near airports",
+   "how": "Supersonic planes would have to be no louder during takeoff and landing than regular planes."
+  },
+  {
+   "group": "Federal Aviation Administration",
+   "how": "The agency would have to write or revise rules for supersonic flight and set and periodically update noise standards."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

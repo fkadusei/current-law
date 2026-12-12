@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the Small Business Administration to report each year to Congress on how it uses artificial intelligence.",
+ "what_it_does": "The Small Business Administration (SBA) would have to send Congress a yearly report on its use of artificial intelligence and machine learning. The report would cover the benefits and risks of that use and steps the SBA could take to manage them, including how to keep people involved in decisions shaped by AI. Within 30 days of each report, the SBA would have to brief the small business committees in the House and Senate. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to prepare a yearly report on its AI and machine learning use and brief Congress on it."
+  },
+  {
+   "group": "Members of the House and Senate small business committees",
+   "how": "They would receive yearly reports and briefings on how the SBA uses AI."
+  },
+  {
+   "group": "Small business owners and others who use SBA services",
+   "how": "They could be affected indirectly if the reports lead to changes in how AI is used in SBA decisions, such as keeping people involved in those decisions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, reports would be due every year, and each briefing would be due within 30 days after a report is submitted.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

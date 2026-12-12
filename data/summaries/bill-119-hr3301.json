@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would write into law two SEC filing options: shorter financial history for emerging growth companies and confidential draft reviews for all issuers.",
+ "what_it_does": "The bill would put into federal law certain rules for registration statements filed with the Securities and Exchange Commission (SEC), the agency that oversees the sale of stocks and other securities. Emerging growth companies would be allowed to include profit and loss statements for the past two years instead of the three years required of other reporting companies. Any company or other issuer selling securities would be allowed to submit a draft registration statement to the SEC for private review before filing it publicly. The CRS summary describes these as giving these requirements authority in statute.",
+ "who_it_affects": [
+  {
+   "group": "Emerging growth companies (generally newer, smaller companies going public)",
+   "how": "They would be allowed by law to file two years of profit and loss statements instead of three when registering securities."
+  },
+  {
+   "group": "Companies and other issuers registering securities with the SEC",
+   "how": "They would have a legal right to submit draft registration statements for confidential SEC review before making them public."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "The agency would be required by statute to accept the shorter financial history and to offer confidential review of draft filings."
+  },
+  {
+   "group": "Investors",
+   "how": "They could see two years rather than three of profit and loss history for emerging growth companies, and would not see draft filings until they are made public."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

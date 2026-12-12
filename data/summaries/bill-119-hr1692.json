@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would extend Homeland Security's flexible research deal-making power through 2028 and add AI reporting rules for Congress.",
+ "what_it_does": "The bill would let the Department of Homeland Security (DHS) keep using \"other transactions\" through fiscal year 2028. These are special agreements for research and prototype projects that skip many normal federal buying rules, used when regular contracts or grants don't fit. DHS would have to tell Congress within 72 hours when it uses this power for artificial intelligence research and offer to explain why. DHS would also have to post contract awards worth $1 million or more on its website, down from the current $4 million cutoff.",
+ "who_it_affects": [
+  {
+   "group": "Companies and researchers that work with DHS on new technology",
+   "how": "They could keep getting DHS research and prototype deals under these flexible, less rule-bound agreements through 2028."
+  },
+  {
+   "group": "Businesses developing artificial intelligence for homeland security",
+   "how": "DHS deals with them under this authority would trigger quick notice to Congress."
+  },
+  {
+   "group": "DHS contractors with awards between $1 million and $4 million",
+   "how": "Their contract awards would be publicly listed on the DHS website."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would get notices within 72 hours and offers of briefings when DHS uses this authority for AI research."
+  },
+  {
+   "group": "The public",
+   "how": "People could see more DHS contract awards online because of the lower reporting threshold."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the research deal-making authority would then last through fiscal year 2028.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

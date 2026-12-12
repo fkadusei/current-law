@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would require immigration detention for certain non-citizens accused of theft-related crimes and let states sue over federal immigration decisions.",
+ "what_it_does": "The Department of Homeland Security (DHS) would have to detain non-U.S. nationals who are in the country unlawfully, or lacked proper papers when seeking entry, if they are charged with, arrested for, convicted of, or admit to burglary, theft, larceny, or shoplifting. States would also be allowed to sue the federal government to stop or force certain immigration actions if those actions caused the state or its residents harm, including more than $100 in financial harm. Decisions states could sue over would include releasing people from custody, gaps in border inspection or asylum interview rules, misuse of immigration parole, failing to detain people ordered removed, and failing to stop visas for countries that refuse to take back their citizens.",
+ "who_it_affects": [
+  {
+   "group": "Non-U.S. nationals without legal status or entry documents",
+   "how": "They would be held in DHS custody if arrested for, charged with, convicted of, or admitting to burglary, theft, larceny, or shoplifting, even before any conviction."
+  },
+  {
+   "group": "Department of Homeland Security",
+   "how": "The agency would be required to detain these individuals and could face lawsuits from states over its immigration decisions."
+  },
+  {
+   "group": "State governments",
+   "how": "States would gain the right to sue the federal government in court to stop or require certain immigration enforcement actions."
+  },
+  {
+   "group": "People seeking asylum or immigration parole",
+   "how": "Federal handling of their inspections, interviews, and parole could be challenged in court by states."
+  },
+  {
+   "group": "Travelers from countries that refuse to take back their deported citizens",
+   "how": "States could sue to push the federal government to stop issuing visas to people from those countries."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

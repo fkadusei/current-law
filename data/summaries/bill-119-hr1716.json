@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require reports on Chinese officials' money and bar U.S. banks from major deals with them if China threatens U.S. interests.",
+ "what_it_does": "If the President decides China poses a threat to U.S. interests, the Treasury Department would have to report to Congress on money held by certain Chinese Communist Party members, including how much, what kind, and which financial institutions hold it. Treasury would also brief Congress on how that money was gained and any corrupt or illegal methods used. After the report, Treasury would have to block significant transactions between U.S. financial institutions and these officials, and possibly their immediate family. There would be exceptions for intelligence, law enforcement, and national security work, and the President could waive the ban in certain cases.",
+ "who_it_affects": [
+  {
+   "group": "Certain senior members of the Chinese Communist Party and their immediate family",
+   "how": "Their funds would be reported to Congress, and U.S. financial institutions could be barred from significant transactions with them."
+  },
+  {
+   "group": "U.S. banks and other financial institutions",
+   "how": "They would be prohibited from significant transactions with the named officials once the ban is triggered."
+  },
+  {
+   "group": "The Treasury Department",
+   "how": "It would have to prepare reports and briefings for Congress and enforce the transaction ban."
+  },
+  {
+   "group": "The President",
+   "how": "The President would decide whether a threat exists to trigger the bill and could waive the transaction ban in certain cases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; its requirements would start only after the President determines that China poses a threat to U.S. interests.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

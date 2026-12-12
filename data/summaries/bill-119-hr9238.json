@@ -1,0 +1,24 @@
+{
+ "headline": "Would extend the government's Section 702 foreign intelligence surveillance powers under FISA Title VII until July 2, 2026.",
+ "what_it_does": "This bill would extend the surveillance authorities in Title VII of the Foreign Intelligence Surveillance Act (FISA) until July 2, 2026. Title VII covers collecting foreign intelligence by targeting people outside the United States, including the program known as Section 702. Section 702 lets the government collect communications of non-U.S. persons believed to be abroad. Information about Americans can be swept up along the way and later searched under certain conditions.",
+ "who_it_affects": [
+  {
+   "group": "U.S. intelligence and law enforcement agencies",
+   "how": "They would keep their legal authority to carry out Title VII surveillance, including Section 702, through July 2, 2026."
+  },
+  {
+   "group": "People who are not U.S. citizens or residents and are located outside the United States",
+   "how": "Their communications could continue to be collected to gather foreign intelligence."
+  },
+  {
+   "group": "Americans who communicate with people outside the United States",
+   "how": "Their communications could continue to be collected incidentally and later searched under certain circumstances."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the authorities would then be extended until July 2, 2026.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

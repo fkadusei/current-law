@@ -1,0 +1,36 @@
+{
+ "headline": "House-passed bill would give Treasury new duties and a new inspector general office to prevent fraud and improper federal payments.",
+ "what_it_does": "The bill would put Treasury's Bureau of the Fiscal Service in charge of the Do Not Pay system, which checks who is eligible before federal money goes out, and of a voluntary data-sharing program to help catch fraud. It would create a new Office of the Inspector General for Fraud, Accountability, and Recovery inside Treasury to audit and investigate certain federal spending, including COVID-19 relief funds, federal awards of $50,000 or more, and emergency disaster or economic recovery spending. That office would have to quickly report suspected crimes to the Department of Justice. Treasury would also have to set up data-sharing agreements with other federal agencies and allowed private entities.",
+ "who_it_affects": [
+  {
+   "group": "People and businesses that received COVID-19 relief funds, loans, or tax credits",
+   "how": "Their use of those funds could be audited or investigated by the new inspector general office."
+  },
+  {
+   "group": "Recipients of federal awards of $50,000 or more",
+   "how": "Their use of the money could be audited or investigated by the new office."
+  },
+  {
+   "group": "Recipients of emergency disaster relief or economic recovery funds",
+   "how": "Their use of that spending could be reviewed for fraud."
+  },
+  {
+   "group": "State, local, and tribal governments that run federally funded programs",
+   "how": "They could use Treasury's Do Not Pay system and voluntary data-sharing program to check eligibility and spot fraud before paying people."
+  },
+  {
+   "group": "Federal agencies",
+   "how": "They would enter into data-sharing agreements with Treasury to help prevent fraud and improper payments."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "Its Bureau of the Fiscal Service would take on new fraud-prevention duties, and a new inspector general office would be created within it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

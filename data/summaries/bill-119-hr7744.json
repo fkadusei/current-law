@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would fund the Department of Homeland Security for the rest of fiscal year 2026 and end its partial shutdown.",
+ "what_it_does": "This bill would provide money to the Department of Homeland Security (DHS) for the rest of the 2026 budget year and end the partial DHS shutdown that began on February 14, 2026. It would fund agencies including Customs and Border Protection, Immigration and Customs Enforcement, TSA, the Coast Guard, the Secret Service, FEMA, the cybersecurity agency CISA, and U.S. Citizenship and Immigration Services. It would also allow back pay, under current law, for DHS workers affected by the shutdown and approve certain spending made during the shutdown. It passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "DHS federal employees",
+   "how": "Workers affected by the partial shutdown would get back pay under current law, and their agencies would be funded again."
+  },
+  {
+   "group": "Air travelers",
+   "how": "The Transportation Security Administration, which screens passengers at airports, would receive full-year funding."
+  },
+  {
+   "group": "People affected by disasters",
+   "how": "FEMA, which helps with disaster response and recovery, would receive funding for the rest of the budget year."
+  },
+  {
+   "group": "Immigrants and people applying for immigration benefits",
+   "how": "Agencies that handle immigration enforcement and applications, including ICE, CBP, and USCIS, would receive funding."
+  },
+  {
+   "group": "Coast Guard members",
+   "how": "The U.S. Coast Guard would receive funding for the rest of fiscal year 2026."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; funding would cover the remainder of fiscal year 2026.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

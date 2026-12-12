@@ -1,0 +1,28 @@
+{
+ "headline": "Resolution would end the national energy emergency declared by the President in January 2025; it failed in the Senate 47-51.",
+ "what_it_does": "This resolution would end the national energy emergency declared in Executive Order 14156 on January 20, 2025. That order told federal agencies to use emergency powers to speed up approval of domestic energy projects and infrastructure, especially in the Northeast, West Coast, and Alaska, including emergency environmental permitting. It also had the Defense Department review its ability to get and move energy and allowed emergency military construction to fix problems found. Ending the emergency would remove the basis for using these emergency powers. The Senate voted it down 47-51 on October 8, 2025.",
+ "who_it_affects": [
+  {
+   "group": "Energy companies and developers of oil, gas, coal, uranium, mining, hydropower, geothermal, and biofuel projects",
+   "how": "They would no longer get faster approvals and emergency permits tied to the energy emergency."
+  },
+  {
+   "group": "Federal agencies that approve energy projects",
+   "how": "They would lose the emergency authority the order directed them to use to speed up energy development and permitting."
+  },
+  {
+   "group": "Department of Defense",
+   "how": "It could no longer use emergency military construction authority under this declaration to address energy supply weaknesses."
+  },
+  {
+   "group": "Residents of the Northeast, West Coast, and Alaska",
+   "how": "Energy infrastructure projects the order singled out for faster completion in these regions would no longer get emergency priority."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

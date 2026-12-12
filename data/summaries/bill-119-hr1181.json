@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would bar card networks from using special merchant codes that single out gun stores; it is now in the Senate.",
+ "what_it_does": "This bill would stop payment card networks, like the companies that run credit and debit card systems, from using merchant category codes that separate firearms retailers from general-merchandise or sporting-goods stores. Gun store purchases would be coded the same way as those at general or sporting-goods stores. The Department of Justice would enforce the rule and would have to report each year on its investigations and cases. The bill passed the House and is waiting in a Senate committee; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "Payment card networks (credit and debit card companies)",
+   "how": "They would be banned from using merchant codes that identify firearms retailers separately and could face Justice Department enforcement."
+  },
+  {
+   "group": "Firearms retailers",
+   "how": "Their sales would be classified under the same codes as general-merchandise or sporting-goods stores instead of a gun-store-specific code."
+  },
+  {
+   "group": "People who buy guns or ammunition with cards",
+   "how": "Their card purchases at gun stores would not be labeled as firearms-retailer purchases in card network codes."
+  },
+  {
+   "group": "Department of Justice",
+   "how": "It would enforce the ban and file a yearly report on related investigations and cases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

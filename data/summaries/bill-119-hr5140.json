@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let prosecutors try 14-year-olds as adults for certain serious crimes in Washington, DC.",
+ "what_it_does": "Under current DC law, people under 18 are generally tried as juveniles in family court. Right now, 16- and 17-year-olds charged with certain serious crimes, such as murder, first-degree sexual abuse, first-degree burglary, or armed robbery, can be tried as adults. Also, people 15 and older accused of a felony can be moved to adult court if a judge finds it serves public welfare and there is no reasonable chance of rehabilitation. This bill would lower the minimum age in both of these cases to 14.",
+ "who_it_affects": [
+  {
+   "group": "14- and 15-year-olds in Washington, DC, charged with serious crimes",
+   "how": "They could be tried in adult criminal court instead of family court for the listed offenses or for felonies that meet the required findings."
+  },
+  {
+   "group": "Families of young people charged with crimes in DC",
+   "how": "Their children could face adult court proceedings and adult penalties at a younger age."
+  },
+  {
+   "group": "DC prosecutors, courts, and defense lawyers",
+   "how": "They would handle adult criminal cases involving defendants as young as 14."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

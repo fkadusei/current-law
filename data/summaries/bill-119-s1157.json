@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require HHS to review and update federal lung cancer research and screening efforts focused on women and certain other groups.",
+ "what_it_does": "The Department of Health and Human Services (HHS) would have to lead a review across federal agencies of lung cancer research, prevention, diagnosis, and treatment as they relate to women and some other groups, such as people aged 50 to 80 who have smoked. The review would look at what is already known, find gaps in research, spot chances for joint research, and assess how well screening and public awareness efforts work. HHS would update federal activities as needed and report its findings, changes, and recommendations to Congress.",
+ "who_it_affects": [
+  {
+   "group": "Women at risk of or living with lung cancer",
+   "how": "Federal research and screening efforts would be reviewed and possibly updated with a focus on lung cancer in women."
+  },
+  {
+   "group": "People aged 50 to 80 who have a history of smoking",
+   "how": "Federal lung cancer screening and prevention strategies for this group would be reviewed and could be changed."
+  },
+  {
+   "group": "Federal health agencies within HHS",
+   "how": "They would have to work together on the review, update their lung cancer activities as needed, and help prepare a report to Congress."
+  },
+  {
+   "group": "Lung cancer researchers",
+   "how": "The review would identify research gaps and new chances for joint research, which could shape future federal research priorities."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

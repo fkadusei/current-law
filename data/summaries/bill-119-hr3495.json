@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would treat real estate agents and direct sellers as non-employees under federal minimum wage and overtime law.",
+ "what_it_does": "This bill would exclude real estate agents and direct sellers of consumer products from the definition of \"employee\" under the Fair Labor Standards Act (FLSA). Workers counted as employees under the FLSA must be paid at least the federal minimum wage and are generally eligible for overtime pay for hours over 40 in a workweek. If it became law, these workers would not be covered by those FLSA protections. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Real estate agents",
+   "how": "They would not count as employees under the FLSA, so federal minimum wage and overtime rules would not apply to them."
+  },
+  {
+   "group": "Direct sellers of consumer products (for example, people who sell products in homes or person-to-person)",
+   "how": "They would not count as employees under the FLSA, so federal minimum wage and overtime rules would not apply to them."
+  },
+  {
+   "group": "Real estate brokerages and direct sales companies",
+   "how": "They would not have to meet FLSA minimum wage and overtime requirements for these workers."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

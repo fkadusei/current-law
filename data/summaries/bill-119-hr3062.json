@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would replace presidential permits for energy pipelines and power lines crossing the Canada and Mexico borders with agency certificates.",
+ "what_it_does": "The bill would require anyone building or running an oil or gas pipeline or electric power line across the U.S. border with Canada or Mexico to get a \"certificate of crossing.\" The Federal Energy Regulatory Commission (FERC) would issue certificates for pipelines, and the Department of Energy (DOE) would issue them for power lines, both under set deadlines. This would replace the current process run under presidential executive orders. FERC would also face a deadline to approve requests to import or export natural gas to or from Canada or Mexico, and the President would need Congress's approval to revoke existing border-crossing permits.",
+ "who_it_affects": [
+  {
+   "group": "Companies that build or operate cross-border oil and natural gas pipelines",
+   "how": "They would apply to FERC for a certificate of crossing instead of a presidential permit, with FERC required to decide by a deadline."
+  },
+  {
+   "group": "Companies that build or operate cross-border electric power lines",
+   "how": "They would apply to DOE for a certificate and would have to meet DOE's required policies and standards for those lines."
+  },
+  {
+   "group": "Companies that import or export natural gas with Canada or Mexico",
+   "how": "FERC would have to act on their applications within a set deadline."
+  },
+  {
+   "group": "Holders of existing presidential border-crossing permits",
+   "how": "Their permits could not be revoked by the President without approval from Congress."
+  },
+  {
+   "group": "The President, FERC, and DOE",
+   "how": "Approval power would shift from the President to FERC and DOE, and the President's power to revoke permits would be limited."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

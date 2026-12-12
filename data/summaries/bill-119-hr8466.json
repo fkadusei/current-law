@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require federal agencies to make plans to prevent fraud and improper payments in emergency spending like disaster aid.",
+ "what_it_does": "This bill would require federal agencies to create plans to prevent fraud and wrong payments when they spend emergency money, such as for disasters or pandemics. The Office of Management and Budget (OMB) would write guidance for these plans, based on Government Accountability Office frameworks, and review it every three years. Agencies would have to submit plans within one year, including steps to assess fraud risk, set safeguards before money goes out when possible, and monitor payments for unusual activity. OMB would send the plans to Congress each year, along with suggestions for emergency spending laws.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that hand out emergency funds",
+   "how": "They would have to write, carry out, and update fraud-prevention plans at least every three years."
+  },
+  {
+   "group": "Office of Management and Budget",
+   "how": "It would have to issue and regularly review guidance and report the agencies' plans to Congress every year."
+  },
+  {
+   "group": "People, businesses, and local governments that receive federal disaster or pandemic aid",
+   "how": "Their payments could face more risk checks and monitoring before and after money is sent."
+  },
+  {
+   "group": "Congress",
+   "how": "It would receive yearly reports on agency plans and recommendations about emergency spending laws."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, agencies would have one year to submit their plans to OMB, and plans and guidance would be reviewed at least every three years.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would treat students who finish high school through state-recognized home schooling as high school graduates for federal student aid.",
+ "what_it_does": "This bill would make clear that students who complete high school in a home school setting recognized under state law count as high school graduates when applying for federal student aid. Federal student aid includes programs like federal grants and student loans for college. The bill has passed both chambers of Congress but is not yet law.",
+ "who_it_affects": [
+  {
+   "group": "Home-schooled students heading to college",
+   "how": "They would be treated as high school graduates when their eligibility for federal student aid is decided."
+  },
+  {
+   "group": "Parents who home school their children",
+   "how": "Their children's home school completion, if recognized under state law, would count as a high school diploma for federal student aid."
+  },
+  {
+   "group": "Colleges and financial aid offices",
+   "how": "They would need to treat state-recognized home school completion as high school graduation when checking federal aid eligibility."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

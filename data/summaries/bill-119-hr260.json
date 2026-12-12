@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require the State Department to create a strategy to discourage other countries and groups from giving money or supplies to the Taliban.",
+ "what_it_does": "The State Department would have to create and carry out a plan to discourage foreign countries and nongovernmental organizations from giving money or material support to the Taliban. That plan could include using US foreign aid to influence those countries and groups. The department would also have to report to Congress on who has supported the Taliban, US efforts to oppose that support, US-funded cash aid programs in Afghanistan, and the Afghan Fund, including Taliban influence over Afghanistan's central bank.",
+ "who_it_affects": [
+  {
+   "group": "US State Department",
+   "how": "It would have to develop and carry out the strategy and send several reports to Congress."
+  },
+  {
+   "group": "Foreign governments that receive US aid",
+   "how": "Their US foreign assistance could be used as leverage to discourage them from supporting the Taliban."
+  },
+  {
+   "group": "Nongovernmental organizations working in or near Afghanistan",
+   "how": "They could face US pressure, including through foreign aid, if they provide money or material support to the Taliban, and they could be named in reports to Congress."
+  },
+  {
+   "group": "Groups running US-funded cash assistance programs in Afghanistan",
+   "how": "Their programs would be described and reviewed in reports to Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

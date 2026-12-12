@@ -1,0 +1,40 @@
+{
+ "headline": "House-passed bill would change who appoints and removes the Librarian of Congress, the Government Publishing Office head, and the Register of Copyrights.",
+ "what_it_does": "The bill would have a bipartisan congressional commission, instead of the President with Senate approval, pick the Librarian of Congress and the Director of the Government Publishing Office (GPO). Only a majority vote of the top party leaders in the House and Senate could remove them. The Copyright Office would no longer be overseen by the Library of Congress, and its head, the Register of Copyrights, would be appointed by the President with Senate approval for a 10-year term that can be renewed. The bill would also create an Inspector General inside the Copyright Office and require GPO to set up a system for managing its workers.",
+ "who_it_affects": [
+  {
+   "group": "Librarian of Congress and Director of the Government Publishing Office",
+   "how": "They would be chosen by a bipartisan congressional commission, could be removed only by a vote of House and Senate party leaders, and would each have to name a deputy within a set time."
+  },
+  {
+   "group": "The President and the Senate",
+   "how": "They would lose the power to appoint the Librarian of Congress and the GPO Director but would gain the power to appoint the Register of Copyrights."
+  },
+  {
+   "group": "Register of Copyrights",
+   "how": "The Register would have to be a U.S. citizen with copyright law experience, would serve a 10-year term, and would take over powers now held by the Library of Congress, including hiring Copyright Office staff."
+  },
+  {
+   "group": "Congressional committee leaders",
+   "how": "The chair and top minority member of certain committees would jointly recommend three people the President could consider for Register of Copyrights."
+  },
+  {
+   "group": "Copyright Royalty Board judges",
+   "how": "Its three judges would be appointed by the Register of Copyrights instead of the Librarian of Congress."
+  },
+  {
+   "group": "Copyright Office employees",
+   "how": "They would be appointed by the Register and subject to audits and investigations by a new Inspector General inside the office."
+  },
+  {
+   "group": "Government Publishing Office employees",
+   "how": "GPO would have to create and maintain a new system for managing its workforce."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would have the Energy Department study how artificial intelligence and supercomputers could help run the nation's power grid.",
+ "what_it_does": "This bill would direct the Department of Energy to study how artificial intelligence and high-performance computing could be used on the bulk-power system, meaning the large network of power plants and high-voltage lines that supply electricity. The study would look at whether these tools could increase the grid's capacity, help it run reliably, and make it operate more efficiently. The department would then report its findings. The bill has passed the House but is not law; it is now with a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Department of Energy",
+   "how": "The department would have to carry out the assessment and issue a report on using AI and high-performance computing for the power grid."
+  },
+  {
+   "group": "Electric grid operators and utilities",
+   "how": "Their systems would be the subject of the study, though the summary does not describe any new rules or requirements for them."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

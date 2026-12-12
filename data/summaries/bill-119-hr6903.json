@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would require the State Department to revoke passports of people who owe more than $2,500 in child support.",
+ "what_it_does": "Under current law, the State Department must refuse to issue a passport to someone reported as owing more than $2,500 in child support, and it may choose to revoke a passport they already have. This bill would make that revocation required instead of optional. It would also give the State Department clear legal authority to issue such a person a short-term passport that only allows them to travel directly back to the United States. The bill passed the House and is now before the Senate Finance Committee.",
+ "who_it_affects": [
+  {
+   "group": "Parents who owe more than $2,500 in past-due child support",
+   "how": "They would have any existing passport revoked, not just be denied a new one."
+  },
+  {
+   "group": "Parents with child support debt who are outside the United States",
+   "how": "They could be given a limited-duration passport good only for returning directly to the United States."
+  },
+  {
+   "group": "Children and parents who are owed child support",
+   "how": "The bill aims to push parents who owe support to pay by tying payment to keeping a passport."
+  },
+  {
+   "group": "State child support agencies and the federal Office of Child Support Enforcement",
+   "how": "The information they report on unpaid support would now lead to required passport revocations."
+  },
+  {
+   "group": "US Department of State",
+   "how": "It would be required to revoke passports in these cases and could issue limited return-only passports."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the FCC to report on how well phone system makers follow Kari's Law for direct 911 dialing.",
+ "what_it_does": "Kari's Law already requires office-style phone systems with many lines, like those in hotels and office buildings, to let people dial 911 directly without first dialing a code such as 9. This bill would require the Federal Communications Commission (FCC) to publish a report on how that law is being enforced. The report would describe how well makers and sellers of these phone systems have followed the law and what has made it hard for them to comply. It would also include recommendations for changes to FCC policy or new laws, if needed.",
+ "who_it_affects": [
+  {
+   "group": "Makers and sellers of multiline telephone systems",
+   "how": "Their compliance with Kari's Law, and any problems they face in meeting it, would be reviewed and described in a public FCC report."
+  },
+  {
+   "group": "Federal Communications Commission",
+   "how": "The agency would have to study enforcement of Kari's Law and publish a report with findings and any recommendations."
+  },
+  {
+   "group": "People who use phones in hotels, offices, schools, and similar buildings",
+   "how": "The report would look at whether the phones they use let them reach 911 directly, which could lead to future rule or law changes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

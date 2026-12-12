@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would have the National Park Service study the status and cost of upgrading park emergency call centers to Next Generation 911.",
+ "what_it_does": "This bill passed the House and is waiting in the Senate; it is not law. If it became law, the National Park Service would have to review how far along its existing emergency communications centers are in setting up Next Generation 911 (NG911) systems. It would also have to estimate what those systems would cost. NG911 systems are digital, internet-based systems for receiving 9-1-1 calls that are designed to be secure and work with other systems.",
+ "who_it_affects": [
+  {
+   "group": "National Park Service",
+   "how": "The agency would have to assess NG911 progress and estimate costs at emergency communications centers in its park units."
+  },
+  {
+   "group": "Emergency dispatchers at national park communications centers",
+   "how": "Their centers would be reviewed for NG911 readiness and cost."
+  },
+  {
+   "group": "Visitors to national parks",
+   "how": "The study would look at the systems that handle 9-1-1 calls made in national parks, though the bill itself would not require upgrades."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

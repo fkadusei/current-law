@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require Homeland Security to create a policy protecting its research from unauthorized access and leaks of sensitive information.",
+ "what_it_does": "The Science and Technology Directorate at the Department of Homeland Security (DHS) would have to write a department-wide policy to protect research and development, and related purchases, from unauthorized access or disclosure of sensitive information. The Government Accountability Office (GAO) would have to report on whether DHS is following a 2021 presidential memo and related guidance. That memo required certain disclosures about government-funded research, such as conflicts of interest involving foreign governments. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "Its Science and Technology Directorate would have to create and apply a department-wide research security policy."
+  },
+  {
+   "group": "Researchers and contractors doing DHS-funded research and development",
+   "how": "They could face new rules for protecting sensitive information under the policy DHS would create."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to study and report on how well DHS follows the 2021 research disclosure requirements."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the SBA to report each year on agents who help small businesses get 7(a) loans, including fraud and fees.",
+ "what_it_does": "This bill would require the Small Business Administration (SBA) to send an annual report about 7(a) loan agents, who charge fees to refer small businesses to loans or help them apply. The report would list how many and what types of agents are helping applicants, how many fraudulent loans involved an agent, and the purchase rate of agent-assisted loans. It would also show the number and total dollar value of referral fees paid to these agents. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to collect data on 7(a) loan agents and report it every year."
+  },
+  {
+   "group": "7(a) loan agents and loan brokers",
+   "how": "Information about their numbers, the fees they are paid, and fraud and purchase rates on loans they helped with would be gathered and reported."
+  },
+  {
+   "group": "Small business owners who apply for 7(a) loans",
+   "how": "Loans they get with an agent's help would be counted in the SBA's data on fraud, purchase rates, and fees."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

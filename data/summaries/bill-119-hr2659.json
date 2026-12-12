@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would create a federal task force, led by CISA, to coordinate how agencies respond to Chinese state-sponsored hackers like Volt Typhoon.",
+ "what_it_does": "The bill would require the Cybersecurity and Infrastructure Security Agency (CISA) to set up and lead a joint task force of federal agencies focused on Chinese state-sponsored hackers, including the group known as Volt Typhoon. The task force would help agencies that oversee key sectors, such as Defense, Energy, and Agriculture, work together to detect, analyze, and respond to these threats. Homeland Security, CISA, the Justice Department, the FBI, and certain other agencies would have to share analysis, inspections, audits, and other information with the task force, following existing laws and security clearance rules. The task force would report to Congress each year on the threat and give recommendations.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that oversee critical sectors (such as the Departments of Defense, Energy, and Agriculture)",
+   "how": "They would be required to coordinate through the task force and share relevant information with it."
+  },
+  {
+   "group": "CISA and the Department of Homeland Security",
+   "how": "CISA would have to create and lead the new task force."
+  },
+  {
+   "group": "Department of Justice and FBI",
+   "how": "They would have to provide analysis and other information the task force needs."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive yearly reports and briefings on Chinese state-sponsored cyber threats and suggested fixes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the first report to Congress would be due within 540 days after the task force is set up, followed by yearly reports for six years.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

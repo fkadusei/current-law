@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would require a yearly U.S. review of the World Anti-Doping Agency and allow withholding U.S. dues if it falls short.",
+ "what_it_does": "The White House drug policy office (ONDCP) would have to review the World Anti-Doping Agency (WADA) every year, working with the U.S. Anti-Doping Agency, the U.S. Olympic and Paralympic Committee, and the Team USA Athletes' Advisory Council. The review would check whether WADA has independent leadership with fair U.S. representation, has carried out governance reforms, and fairly picks independent athletes for its boards and committees. If WADA falls short, ONDCP would have to use all available tools to push WADA to meet these standards. It could also hold back up to all of the yearly U.S. membership dues paid to WADA.",
+ "who_it_affects": [
+  {
+   "group": "Office of National Drug Control Policy",
+   "how": "It would have to do a yearly review of WADA and could withhold U.S. dues if WADA does not meet the standards."
+  },
+  {
+   "group": "World Anti-Doping Agency",
+   "how": "It could lose some or all of its U.S. membership dues if it is found to lack independent governance or fair athlete selection."
+  },
+  {
+   "group": "U.S. Olympic and Paralympic athletes",
+   "how": "Their athlete council would be consulted on the review, which would look at how independent athletes are chosen for WADA decision-making roles."
+  },
+  {
+   "group": "U.S. Anti-Doping Agency and U.S. Olympic and Paralympic Committee",
+   "how": "They would be consulted as part of the yearly review of WADA."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

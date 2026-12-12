@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would write into law NASA's ACERO project researching drones and advanced aircraft for fighting wildfires from the air.",
+ "what_it_does": "This bill would give legal authority to NASA's ACERO project, which researches how drones and other advanced aircraft can help respond to wildfires. The project would work on managing crowded airspace during wildfires, including real-time information sharing among response teams and a platform showing where aircraft are. It would also create a plan for federal, state, and local agencies to coordinate air responses to wildfires. NASA generally could not buy drones made or assembled by certain foreign companies, including those based in or controlled by China, for this project.",
+ "who_it_affects": [
+  {
+   "group": "NASA",
+   "how": "NASA would be required by law to run the ACERO project, consult other federal agencies to avoid duplicate work, and follow limits on which drones it can buy."
+  },
+  {
+   "group": "Wildfire response teams and federal, state, and local emergency agencies",
+   "how": "They would gain a shared plan and tools meant to coordinate aircraft and share information during wildfire responses."
+  },
+  {
+   "group": "Drone makers, including companies tied to China and other specified foreign countries",
+   "how": "Drones made or assembled by these foreign entities generally could not be bought for use in the ACERO project."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "Pending House-passed bill would change how the Energy Department sets energy-efficiency rules for home appliances and make them easier to revoke.",
+ "what_it_does": "The bill would change how the Department of Energy (DOE) creates or updates energy-saving standards for household appliances and other consumer products. DOE would update standards when needed instead of by set deadlines, would have to weigh more factors about product cost and availability, and could grant petitions to revoke or change standards that raise costs, save little energy or water, aren't technologically feasible, or make products like gas stoves unavailable. It would also require DOE to disclose meetings with certain groups, block new standards for distribution transformers, and allow certain new or amended standards for clothes washers and dishwashers.",
+ "who_it_affects": [
+  {
+   "group": "People who buy household appliances",
+   "how": "The rules that shape the price, energy use, and availability of appliances such as gas stoves, clothes washers, and dishwashers would be set under different criteria."
+  },
+  {
+   "group": "Appliance makers",
+   "how": "Manufacturers would face a different process for how efficiency standards are set, changed, or revoked, including a new way to petition DOE to revoke or amend standards."
+  },
+  {
+   "group": "Makers and buyers of distribution transformers, such as electric utilities",
+   "how": "DOE would be barred from issuing new or revised energy standards for distribution transformers."
+  },
+  {
+   "group": "The Department of Energy",
+   "how": "DOE would have to use new tests to decide if a standard is economically justified and would no longer be bound by fixed deadlines to update standards."
+  },
+  {
+   "group": "Groups that meet with DOE, such as those with ties to China, those that have pushed to limit certain types of energy, or those that receive federal funds",
+   "how": "DOE would have to publicly disclose its meetings with these groups."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

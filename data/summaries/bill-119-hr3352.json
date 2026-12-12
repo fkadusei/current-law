@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let startups present at certain investor events, like demo days, without breaking SEC rules on advertising private stock offerings.",
+ "what_it_does": "The bill would direct the SEC to change Regulation D so that presentations at certain events, such as product demos, would not count as banned general advertising or solicitation for private securities offerings. Companies could share only basic details, such as the type and amount of securities, how much is still unsold, and how the money would be used. Events would need more than one company presenting and a qualifying sponsor, such as an angel investor group not tied to brokers or investment advisers. The sponsor could not give investment advice, negotiate deals, or charge certain fees. Events generally could not be held in facilities owned or run by religious organizations, and online events would be limited to certain invited or qualified investors.",
+ "who_it_affects": [
+  {
+   "group": "Startups and small companies raising private funding",
+   "how": "They would be able to present at qualifying demo days and pitch events without that counting as banned advertising under Regulation D."
+  },
+  {
+   "group": "Angel investor groups and other event sponsors",
+   "how": "They could host multi-company pitch events, but only if they avoid giving investment advice, negotiating deals, and charging certain fees or receiving certain pay."
+  },
+  {
+   "group": "Accredited investors and others attending pitch events",
+   "how": "They could hear company presentations at these events, and online events would be limited to sponsor-linked investors, accredited investors, or people invited for their industry or investing experience."
+  },
+  {
+   "group": "Religious organizations",
+   "how": "Their facilities generally could not be used to host these exempt events."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "It would have to update its Regulation D rules to create this exemption."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

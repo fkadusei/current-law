@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would have a federal standards agency create AI guidance resources for small businesses; it is now pending in the Senate.",
+ "what_it_does": "The bill would direct the National Institute of Standards and Technology (NIST) to create or identify resources to help small businesses deal with concerns about using artificial intelligence. These resources would need to apply broadly, not favor any particular technology, and be based on voluntary international standards. NIST would work with the Small Business Administration to share the resources and would have to review and update them at least every two years.",
+ "who_it_affects": [
+  {
+   "group": "Small businesses that use or are considering using AI",
+   "how": "They would gain access to free federal resources meant to help them address concerns about using AI."
+  },
+  {
+   "group": "National Institute of Standards and Technology (NIST)",
+   "how": "The agency would be required to develop or identify these resources and update them at least every two years."
+  },
+  {
+   "group": "Small Business Administration (SBA)",
+   "how": "The agency would coordinate with NIST to help get the resources to small businesses."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

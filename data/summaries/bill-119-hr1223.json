@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the National Science Foundation to plan cybersecurity and internet upgrades for the U.S. academic ocean research ship fleet.",
+ "what_it_does": "The bill would require the National Science Foundation (NSF) to create a plan to improve cybersecurity and communications on the U.S. Academic Research Fleet, a group of U.S.-flagged ships used as floating labs for ocean science. The plan would assess network and cybersecurity needs, costs, and how long upgrades would take, and look at shared solutions such as group licensing or handling these services at one central facility. It would also lay out how NSF, the Office of Naval Research, non-federal ship owners, and ship users would split the costs. NSF would have to send the plan to Congress within 18 months and later report on progress.",
+ "who_it_affects": [
+  {
+   "group": "Ocean scientists, educators, and students who work aboard academic research ships",
+   "how": "They could see improved internet, data upload, and cybersecurity on the ships if the planned upgrades are carried out."
+  },
+  {
+   "group": "Universities and other non-federal owners of research ships in the fleet",
+   "how": "They would be included in a spending plan that addresses their share of the costs for upgrades."
+  },
+  {
+   "group": "National Science Foundation",
+   "how": "It would have to write the upgrade plan, deliver it to Congress within 18 months, and later report on its progress."
+  },
+  {
+   "group": "Office of Naval Research",
+   "how": "It would be part of the spending plan for covering upgrade costs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the plan would be due to Congress within 18 months after enactment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

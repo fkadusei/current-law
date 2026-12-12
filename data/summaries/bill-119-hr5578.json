@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would widen job protections for federal contractor and grant workers who report misconduct or refuse unlawful orders.",
+ "what_it_does": "Current law protects workers at federal contractors and grant recipients from being fired, demoted, or treated unfairly for reporting certain misconduct involving federal contracts, grants, or funds. This bill would also protect workers who refuse an order that would make them break a law, rule, or regulation tied to a federal contract or grant. It would make clear these protections cover current or former intelligence community members and state, local, and tribal government employees, and would bar workers from signing away these rights in arbitration agreements made before a dispute. It would also forbid executive branch officials from asking a contractor or grant recipient to punish a protected worker, and would let agencies propose discipline for officials who do.",
+ "who_it_affects": [
+  {
+   "group": "Employees of federal contractors, subcontractors, and grant recipients",
+   "how": "They would be protected from retaliation for refusing orders that would require them to break laws or rules related to federal contracts or grants."
+  },
+  {
+   "group": "Current or former intelligence community members working for federal contractors or grant recipients",
+   "how": "The bill would make clear that the contractor whistleblower protections apply to them."
+  },
+  {
+   "group": "State, local, and tribal government employees working on federal grants or contracts",
+   "how": "The bill would make clear that these whistleblower protections apply to them."
+  },
+  {
+   "group": "Federal contractors and grant recipients",
+   "how": "They could not enforce predispute arbitration agreements that waive these worker protections."
+  },
+  {
+   "group": "Executive branch officials",
+   "how": "They would be barred from asking contractors or grant recipients to retaliate against protected workers and could face proposed disciplinary action if they do."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

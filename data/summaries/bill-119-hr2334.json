@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let federal law override state squatter's rights laws for homes owned by servicemembers while they are on military duty.",
+ "what_it_does": "This bill would change the Servicemembers Civil Relief Act. If someone moves into and stays in a property owned by a servicemember without permission during the servicemember's military service, state laws that give that person squatter's rights would not apply. The bill passed the House and is now with the Senate Committee on Veterans' Affairs.",
+ "who_it_affects": [
+  {
+   "group": "Servicemembers who own homes or other property",
+   "how": "State squatter's rights laws could not be used against them for property occupied by a squatter during their military service."
+  },
+  {
+   "group": "People occupying a servicemember's property without permission",
+   "how": "They could not claim rights under state squatter's rights laws to stay in the property."
+  },
+  {
+   "group": "State governments and courts",
+   "how": "Their squatter's rights laws would be overridden by federal law in these cases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

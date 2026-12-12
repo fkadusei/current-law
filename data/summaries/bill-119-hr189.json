@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would end the SEC's power to lease its own office space and have the General Services Administration lease it instead.",
+ "what_it_does": "This bill would take away the Securities and Exchange Commission's (SEC) authority to lease general office space on its own. Instead, the General Services Administration, which handles buildings for many federal agencies, would lease that space for the SEC. Leases the SEC signed before the bill became law would not be affected. The Government Accountability Office would have to update a 2016 report on agencies with their own leasing powers and report its findings to Congress.",
+ "who_it_affects": [
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "The SEC would no longer be able to sign new leases for general office space by itself."
+  },
+  {
+   "group": "General Services Administration",
+   "how": "The GSA would take on the job of leasing general office space for the SEC."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "The GAO would have to review independent agency leasing authority, update its 2016 report, and report to Congress."
+  },
+  {
+   "group": "Commercial property owners and landlords",
+   "how": "Owners seeking to lease office space to the SEC would deal with the GSA instead of the SEC for new leases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

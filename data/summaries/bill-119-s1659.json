@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would raise some bankruptcy trustee fees, extend Chapter 11 fees for five years, and keep temporary bankruptcy judgeships longer.",
+ "what_it_does": "This bill would change how bankruptcy cases are run and paid for. It would increase the fees paid to trustees who handle Chapter 7 (liquidation) cases. It would extend for five more years the quarterly fees paid to the U.S. trustee in Chapter 11 (reorganization) cases, and raise the fee percentage for cases with large payouts, within limits. It would also extend temporary bankruptcy judgeships in various districts for five more years.",
+ "who_it_affects": [
+  {
+   "group": "Chapter 7 bankruptcy trustees",
+   "how": "They would receive higher fees for handling liquidation cases."
+  },
+  {
+   "group": "Businesses and others filing Chapter 11 bankruptcy",
+   "how": "They would keep paying quarterly U.S. trustee fees for five more years, and those with large payouts could pay a higher percentage."
+  },
+  {
+   "group": "Bankruptcy courts in certain districts",
+   "how": "Temporary bankruptcy judgeships in those districts would continue for five more years."
+  },
+  {
+   "group": "People and businesses with bankruptcy cases in affected districts",
+   "how": "They would continue to have their cases heard by courts that keep these extra temporary judges."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

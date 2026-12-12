@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the President to sanction foreign people and groups found to knowingly take part in sea piracy.",
+ "what_it_does": "If it became law, this bill would require the President to impose sanctions on any foreign person or organization the President determines knowingly engages in piracy. Those sanctions would block their property under US jurisdiction and bar them from getting US visas. People who violate, try to violate, plot to violate, or cause a violation of the related rules would face civil and criminal penalties. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Foreign individuals and organizations involved in piracy",
+   "how": "They would have their property in the US blocked and would be denied entry to the US."
+  },
+  {
+   "group": "People and businesses that deal with sanctioned parties",
+   "how": "They could face civil or criminal penalties if they break the sanctions rules."
+  },
+  {
+   "group": "The President and federal agencies",
+   "how": "They would be required to identify those engaged in piracy and carry out the sanctions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

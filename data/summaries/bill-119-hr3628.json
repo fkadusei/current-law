@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require state utility regulators to consider making some electric utilities plan 10 years ahead for steady, weather-resistant power sources.",
+ "what_it_does": "If it became law, this bill would require certain state agencies that regulate electric utilities to consider whether utilities' long-term plans must include steps to keep reliable power available over a 10-year period. This would apply to utilities that use integrated resource plans, which forecast future electricity demand, rather than utilities that rely on capacity markets. The steps could involve keeping 'reliable generation facilities' running or buying power from them. The bill defines these as plants that can run nonstop for at least 30 days, have at least 30 days of fuel on site or under contract, can operate during emergencies and severe weather, and help keep the grid's frequency and voltage stable.",
+ "who_it_affects": [
+  {
+   "group": "State utility regulators",
+   "how": "They would have to formally consider adding these reliability requirements to the long-term plans of the utilities they oversee."
+  },
+  {
+   "group": "Electric utilities that use integrated resource plans",
+   "how": "They could be required by their state to include 10-year plans to keep or buy power from plants that meet the bill's reliability standards."
+  },
+  {
+   "group": "Owners of power plants that can run continuously with on-site fuel",
+   "how": "Their plants could be favored in utility planning if states adopt the requirements."
+  },
+  {
+   "group": "Electricity customers served by these utilities",
+   "how": "Their utilities' long-term power supply choices could change if their state adopts the requirements."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

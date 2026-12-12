@@ -1,0 +1,44 @@
+{
+ "headline": "Pending Senate bill would fund the federal government through October 31, 2025, and permanently extend larger health insurance tax credits.",
+ "what_it_does": "This bill would keep federal agencies funded, mostly at 2025 levels, until October 31, 2025, or until regular yearly spending bills pass, to avoid a government shutdown. It would permanently extend the larger tax credits that lower premiums for health insurance bought through the marketplaces. It would also undo health care changes made by the One Big Beautiful Bill Act, including Medicaid funding cuts, and limit the White House budget office's power to hold back money Congress has approved. It would add money for public broadcasting and for security for federal officials, and extend several expiring programs.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees and agencies",
+   "how": "Agencies would keep running and workers would stay on the job through October 31, 2025, instead of facing a shutdown."
+  },
+  {
+   "group": "People who buy health insurance on their own through the marketplaces",
+   "how": "The bigger premium tax credits that lower their monthly costs would be made permanent instead of expiring."
+  },
+  {
+   "group": "People enrolled in Medicaid and the states that run it",
+   "how": "Medicaid funding cuts and other health changes from the One Big Beautiful Bill Act would be repealed."
+  },
+  {
+   "group": "Public broadcasting stations",
+   "how": "The Corporation for Public Broadcasting, which funds public TV and radio, would get extra money."
+  },
+  {
+   "group": "Federal officials",
+   "how": "Extra money would go toward their security."
+  },
+  {
+   "group": "District of Columbia residents and government",
+   "how": "D.C. could spend its own local money at the levels set in its 2026 local budget."
+  },
+  {
+   "group": "Veterans, farmers, and users of certain health and homeland security programs",
+   "how": "Several programs in these areas that were set to expire would be extended."
+  },
+  {
+   "group": "White House Office of Management and Budget",
+   "how": "Its ability to hold back money Congress has approved would be limited, and some withheld funds would stay available longer."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, government funding would last until October 31, 2025, or until regular 2026 spending bills pass, whichever comes first.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

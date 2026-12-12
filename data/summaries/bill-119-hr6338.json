@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require the President to sanction foreign fishing vessels and people involved in illegal, unreported, and unregulated fishing.",
+ "what_it_does": "If it became law, this bill would require the President to freeze any US-reachable property of foreign vessels and people tied to illegal, unreported, and unregulated fishing and to block transactions involving that property. Covered foreign people would be denied US visas or have them revoked. Breaking these sanctions, or trying or conspiring to, would bring civil and criminal penalties. The President could waive the sanctions for national security reasons after telling Congress, and would have to report to Congress regularly.",
+ "who_it_affects": [
+  {
+   "group": "Foreign fishing vessels that engage in illegal, unreported, or unregulated fishing",
+   "how": "Their property in the US or held by US persons would be frozen, and transactions involving it would be blocked."
+  },
+  {
+   "group": "Foreign vessel owners, captains, senior crew, and company officers or managers who knowingly take part in illegal fishing",
+   "how": "They would face frozen assets and would be denied US visas or have existing visas revoked."
+  },
+  {
+   "group": "US businesses and individuals, such as seafood buyers, banks, and shipping companies",
+   "how": "They would be barred from transactions involving blocked property and could face civil or criminal penalties for violations."
+  },
+  {
+   "group": "People giving emergency help at sea",
+   "how": "The bill includes exceptions, such as for providing life-saving assistance to a covered vessel."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

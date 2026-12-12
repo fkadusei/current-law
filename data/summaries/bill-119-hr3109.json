@@ -1,0 +1,28 @@
+{
+ "headline": "The REFINER Act would require a federal report on U.S. oil and petrochemical refineries, their risks, and ways to expand their capacity.",
+ "what_it_does": "This bill would require the Department of Energy to have the National Petroleum Council publish a report on petrochemical refineries in the United States. The report would cover how these refineries contribute to U.S. energy security, chances to expand their capacity, and risks they face. It would also look at any federal or state executive actions that have reduced refinery capacity and give recommendations for increasing capacity. The bill passed the House and is now in a Senate committee; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "Department of Energy",
+   "how": "It would have to direct the National Petroleum Council to produce and publish the refinery report."
+  },
+  {
+   "group": "National Petroleum Council",
+   "how": "It would be responsible for researching and publishing the report on U.S. refineries."
+  },
+  {
+   "group": "Petrochemical refinery owners and operators",
+   "how": "Their facilities, capacity, and the government actions affecting them would be studied in the report."
+  },
+  {
+   "group": "Federal and state agencies",
+   "how": "Their executive actions that may have reduced refinery capacity would be reviewed in the report."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

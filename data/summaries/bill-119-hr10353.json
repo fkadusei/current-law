@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require the SBA to post quarterly online reports on Small Business Investment Companies and the government-backed money they receive.",
+ "what_it_does": "The bill would require the Small Business Administration (SBA) to post a report on its website every three months about Small Business Investment Companies (SBICs). SBICs are private companies, licensed by the SBA, that lend to and invest in small businesses, often using SBA-guaranteed financing. Each report would include the number of licensed SBICs, how much government-backed financing each has received, how many new SBIC applicants were approved, and how many jobs were created or kept because of SBIC investments. Much of this information now appears in the SBA's yearly report.",
+ "who_it_affects": [
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to gather and publish SBIC data online every quarter instead of only in its annual report."
+  },
+  {
+   "group": "Small Business Investment Companies",
+   "how": "Information about the SBA-guaranteed financing they receive and the jobs tied to their investments would be made public more often."
+  },
+  {
+   "group": "Companies applying to become SBICs",
+   "how": "The number of applicants the SBA approves would be reported publicly each quarter."
+  },
+  {
+   "group": "Small businesses that get SBIC funding",
+   "how": "Jobs created or kept at these businesses because of SBIC investments would be counted and reported quarterly."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

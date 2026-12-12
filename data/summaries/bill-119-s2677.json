@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would let Customs share more details with trademark and copyright owners about imports suspected of being counterfeit.",
+ "what_it_does": "If it became law, this bill would widen what U.S. Customs and Border Protection (CBP) can share when it has a reasonable suspicion that imported goods break certain trademark or copyright laws. CBP could ask for help from more parties with an interest in the goods, not just the rights owners named in current law. It could share information and images of packing materials and shipping containers, not just the goods, packaging, and labels. It could also share nonpublic information it got from online marketplaces, express shippers, freight forwarders, and others involved in selling or shipping the goods into the U.S.",
+ "who_it_affects": [
+  {
+   "group": "Trademark and copyright owners",
+   "how": "They would be able to get more information and images from CBP to help check whether imported goods are counterfeit or pirated."
+  },
+  {
+   "group": "Importers of goods suspected of trademark or copyright violations",
+   "how": "More details about their shipments, including packing and shipping information, could be shared with outside parties."
+  },
+  {
+   "group": "Online marketplaces, express shipping companies, and freight forwarders",
+   "how": "Nonpublic information they give to CBP about imported goods could be passed along to rights owners and other interested parties."
+  },
+  {
+   "group": "U.S. Customs and Border Protection",
+   "how": "The agency would gain broader authority to share information and ask for help, based on a 'reasonable suspicion' standard instead of simple suspicion."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require Homeland Security to create a national plan to protect K-12 schools from terrorism.",
+ "what_it_does": "This bill would require the Department of Homeland Security (DHS) to write a national strategy to protect elementary and secondary schools from acts of terrorism. DHS would have to send this strategy to Congress. DHS would update the strategy each year through 2033 if needed, and would brief Congress every year on those updates.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would have to create, send to Congress, and update yearly a national school security strategy, and brief Congress on changes."
+  },
+  {
+   "group": "Elementary and secondary schools",
+   "how": "They would be the focus of a federal strategy for protecting schools from terrorism."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive the strategy and yearly briefings on any updates through 2033."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, yearly updates and briefings would continue through 2033.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

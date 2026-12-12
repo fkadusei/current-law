@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let the U.S. deny entry to or deport non-citizens over drunk or impaired driving offenses.",
+ "what_it_does": "This bill would make driving while drunk or impaired a reason to keep a non-U.S. citizen out of the country or to deport them. A person could be barred from entering if they were convicted of the offense or admitted to doing the acts that make up the offense. To be deported on this basis, the person would have to be convicted. The bill passed the House and is now waiting in the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "Non-citizens living in the U.S., including green card holders and visa holders",
+   "how": "They could be deported if convicted of driving while intoxicated or impaired."
+  },
+  {
+   "group": "Non-citizens seeking to enter the U.S.",
+   "how": "They could be denied entry if convicted of, or if they admit to, driving while intoxicated or impaired."
+  },
+  {
+   "group": "Immigration officials and immigration courts",
+   "how": "They would have a new ground to use when deciding who can enter or must leave the country."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

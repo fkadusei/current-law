@@ -1,0 +1,28 @@
+{
+ "headline": "Resolution would cancel a Medicare test program using outside companies and technology like AI to review prior authorization requests in six states.",
+ "what_it_does": "This resolution would overturn a July 2025 Medicare notice that created the WISeR Model, a six-year test program that started January 1, 2026. Under the program, contracted companies use enhanced technology, such as artificial intelligence, to review requests for approval before certain services are provided, and they are paid based on a share of the savings. If passed, Medicare would have to stop running the program. A Senate vote to begin debate on it failed 46 to 50 on July 16, 2026.",
+ "who_it_affects": [
+  {
+   "group": "People with traditional Medicare in New Jersey, Ohio, Oklahoma, Texas, Arizona, and Washington",
+   "how": "They would no longer need approval through this program's review process before getting certain services covered by the model."
+  },
+  {
+   "group": "Doctors and other health care providers in those six states",
+   "how": "They would no longer have to send prior authorization requests for the selected services to the contracted companies under this program."
+  },
+  {
+   "group": "Companies contracted to run the WISeR Model",
+   "how": "They would lose their role reviewing these Medicare requests and the payments tied to savings."
+  },
+  {
+   "group": "Centers for Medicare & Medicaid Services",
+   "how": "The agency would have to end the program and could not continue testing this model."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

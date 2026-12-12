@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would bar the SEC from limiting sales or listings of closed-end funds that invest in private investment funds.",
+ "what_it_does": "This bill would let closed-end funds put more of their money into private investment funds. A closed-end fund is a pool of investments with a fixed number of shares that trade on a stock exchange. The Securities and Exchange Commission (SEC) would not be allowed to limit the sale or exchange listing of a closed-end fund's shares just because the fund invests in private funds. The available summary describes only this part, though the bill's full title suggests it may contain more.",
+ "who_it_affects": [
+  {
+   "group": "Closed-end funds and their managers",
+   "how": "They would be able to invest more in private investment funds without the SEC limiting the sale or listing of their shares."
+  },
+  {
+   "group": "Business development companies",
+   "how": "Closed-end companies treated as business development companies would get the same treatment under the bill."
+  },
+  {
+   "group": "Everyday investors who buy exchange-traded fund shares",
+   "how": "They could gain more access, through closed-end funds, to private investment funds that are usually open only to wealthier or institutional investors."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "The agency would lose the power to limit the sale or listing of these closed-end funds' shares based on their private fund investments."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

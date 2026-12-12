@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would widen whistleblower protections for workers at federal contractors and grant recipients, including those who refuse unlawful orders.",
+ "what_it_does": "Under current law, workers at companies and groups that get federal contracts or grants are protected from being fired, demoted, or treated unfairly for reporting misconduct involving federal money. This bill would also protect workers who refuse to follow an order that would make them break a law, rule, or regulation tied to a federal contract or grant. These protections could not be signed away in an arbitration agreement made before a dispute, and such agreements would be unenforceable. Executive branch officials would be barred from asking a contractor or grant recipient to punish a protected worker, and agencies could propose discipline for officials who do.",
+ "who_it_affects": [
+  {
+   "group": "Employees of federal contractors, subcontractors, and grant recipients",
+   "how": "They would be protected from punishment for refusing orders that would require them to break laws or rules tied to federal contracts or grants."
+  },
+  {
+   "group": "Current and former intelligence community members working for federal contractors or grant recipients",
+   "how": "The bill would make clear that these whistleblower protections apply to them."
+  },
+  {
+   "group": "State, local, and tribal government employees working on federal grants or contracts",
+   "how": "The bill would make clear that these whistleblower protections apply to them."
+  },
+  {
+   "group": "Federal contractors and grant recipients",
+   "how": "They could not enforce pre-dispute arbitration agreements that waive these worker protections."
+  },
+  {
+   "group": "Executive branch officials",
+   "how": "They would be barred from asking contractors or grant recipients to retaliate against protected workers and could face discipline if they do."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

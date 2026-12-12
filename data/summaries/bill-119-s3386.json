@@ -1,0 +1,36 @@
+{
+ "headline": "Pending Senate bill would put federal money into some health savings accounts and limit Medicaid, CHIP, and exchange coverage in certain areas.",
+ "what_it_does": "The bill would have the government deposit $1,000 or $1,500 a year, depending on age, into the health savings accounts of certain people with bronze or catastrophic exchange plans in 2026 and 2027. Starting in 2027, it would fund cost-sharing reductions for some lower-income silver plan enrollees and let anyone buy a catastrophic plan. It would lower federal Medicaid expansion funding for states that give health benefits to certain noncitizens and change coverage rules while immigration status is being checked. It would also bar exchange plans, Medicaid, and CHIP from covering gender-transition procedures as described in the bill.",
+ "who_it_affects": [
+  {
+   "group": "Adults ages 18 to 64 with bronze or catastrophic exchange plans and income up to 700% of the federal poverty level",
+   "how": "They could get $1,000 or $1,500 a year deposited into a health savings account in 2026 and 2027."
+  },
+  {
+   "group": "People with silver exchange plans and income up to 250% of the federal poverty level",
+   "how": "Starting in 2027, federal funds would pay for cost-sharing reductions that lower their out-of-pocket costs."
+  },
+  {
+   "group": "People who buy health insurance on their own and are 30 or older",
+   "how": "Starting in 2027, they could enroll in a catastrophic plan, which is now mostly limited to people under 30 or with certain exemptions."
+  },
+  {
+   "group": "States that expanded Medicaid",
+   "how": "They would get a lower federal matching rate for the expansion group if they provide any health benefits to people who are not qualified aliens under federal law."
+  },
+  {
+   "group": "People applying for Medicaid or CHIP whose immigration status is being verified",
+   "how": "States would no longer have to cover them during verification, and federal payment for that period would depend on the status being verified."
+  },
+  {
+   "group": "People seeking gender-transition procedures through exchange plans, Medicaid, or CHIP",
+   "how": "Exchange plans could not cover these procedures as an essential health benefit, and Medicaid and CHIP could not receive federal payment for them."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the HSA payments would apply in 2026 and 2027, and the cost-sharing funding and open catastrophic plan enrollment would begin in 2027.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

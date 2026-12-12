@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would raise the dollar threshold for suing in federal court between parties from different states from $75,000 to $150,000.",
+ "what_it_does": "Federal courts can hear certain lawsuits between people or companies from different states if more than $75,000 is at stake. This bill would raise that minimum to $150,000. It would also adjust the amount for inflation every 10 years, starting in 2030.",
+ "who_it_affects": [
+  {
+   "group": "People and businesses in lawsuits with parties from other states",
+   "how": "Cases involving $150,000 or less would generally have to stay in state court instead of being filed in or moved to federal court."
+  },
+  {
+   "group": "Federal courts",
+   "how": "They would likely hear fewer of these cross-state civil cases."
+  },
+  {
+   "group": "State courts",
+   "how": "They would likely handle more cross-state civil cases that fall below the new threshold."
+  },
+  {
+   "group": "Lawyers who handle civil lawsuits",
+   "how": "They would need to follow the higher dollar limit, and its future inflation updates, when deciding where a case can be filed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, inflation adjustments would happen every 10 years beginning in 2030.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

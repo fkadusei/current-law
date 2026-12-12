@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would require the Interior Department to bring back a rule letting fish farms kill or remove double-crested cormorants without a permit.",
+ "what_it_does": "The bill would require the Department of the Interior to reissue a \"depredation order\" for double-crested cormorants, a fish-eating bird. The order would let certain people capture, kill, scare off, or move these birds without a permit when they are harming or threatening fish farms and state and federal fish hatcheries. An earlier version of this order was struck down by a court in 2016. The new order would cover more states and more people, and Interior would have to renew it every five years.",
+ "who_it_affects": [
+  {
+   "group": "Fish farm (aquaculture) owners, operators, tenants, and workers",
+   "how": "They would be allowed to take double-crested cormorants causing or threatening harm at their facilities without getting a federal permit."
+  },
+  {
+   "group": "State and federal fish hatcheries",
+   "how": "Cormorants harming or threatening these hatcheries could be taken under the order without a permit."
+  },
+  {
+   "group": "State-licensed private lake and pond managers",
+   "how": "They would be newly added to the people covered by the order."
+  },
+  {
+   "group": "Department of the Interior",
+   "how": "It would have to reissue the order with updates, including more states, and renew it every five years."
+  },
+  {
+   "group": "Double-crested cormorants",
+   "how": "More of these birds could be legally killed or removed in more states."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

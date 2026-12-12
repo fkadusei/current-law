@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would set national rules for college athletes' NIL deals, eligibility, and transfers, and limit some conference mergers.",
+ "what_it_does": "The bill would bar schools, conferences, and groups like the NCAA from stopping college athletes from making name, image, or likeness (NIL) deals, with some limits. It would generally give athletes five years to play and one transfer without penalty, and require Congress to approve extending a cap on revenue sharing set by a court settlement past 2035. It would let schools and conferences jointly sell certain TV and media rights without violating antitrust law, while limiting mergers and expansion among the biggest-earning conferences. It would also create competitive grants for some Historically Black Colleges and Universities to improve broadband, technology, and media facilities.",
+ "who_it_affects": [
+  {
+   "group": "College student athletes",
+   "how": "They would have a legal right to make NIL deals, five years of eligibility, and one penalty-free transfer, subject to limits in the bill."
+  },
+  {
+   "group": "Colleges, athletic conferences, and the NCAA",
+   "how": "They could not block athletes' NIL deals, could jointly sell media rights under a limited antitrust exemption, and would face new limits on conference mergers."
+  },
+  {
+   "group": "Large conferences with over $600 million in yearly revenue",
+   "how": "They could not merge with each other unless the new conference included at least 75% of Football Bowl Subdivision schools, and could not take over smaller conferences if it pushed them above 22 schools."
+  },
+  {
+   "group": "TV networks and media companies",
+   "how": "They could buy sports broadcast rights that schools and conferences pool and sell together."
+  },
+  {
+   "group": "Historically Black Colleges and Universities",
+   "how": "Eligible schools could compete for grants to improve broadband, technology, and media infrastructure."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

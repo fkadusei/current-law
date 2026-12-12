@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would place land in Monroe County, Tennessee, into federal trust for the Eastern Band of Cherokee Indians, including the Sequoyah Museum.",
+ "what_it_does": "The bill would put certain lands and easements in Monroe County, Tennessee, into federal trust for the Eastern Band of Cherokee Indians. These include the Sequoyah Museum, the Chota Memorial, the Tanasi Memorial, and land to support these sites and cultural programs. The Tennessee Valley Authority (TVA) would keep its right to manage the river there, including flooding some land from time to time, and would have to be paid for lost hydropower if the land is developed later. Gaming would be banned on these lands.",
+ "who_it_affects": [
+  {
+   "group": "Eastern Band of Cherokee Indians",
+   "how": "The tribe would gain trust land that includes the Sequoyah Museum and the Chota and Tanasi memorials, but could only build certain structures on flood-prone areas with TVA's written consent."
+  },
+  {
+   "group": "Tennessee Valley Authority",
+   "how": "TVA would keep its river control and flooding rights, would be owed payment for any lost hydropower from future development, and would keep some duties such as environmental cleanup."
+  },
+  {
+   "group": "Federal government",
+   "how": "The United States would hold the land in trust but would not be liable for certain losses or damage, such as from permanent flooding of nearby lands."
+  },
+  {
+   "group": "Gaming businesses and visitors",
+   "how": "Casinos and other gaming would not be allowed on these lands."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

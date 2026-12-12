@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed resolution would end the April 2025 national emergency the President used to impose broad tariffs on most imports.",
+ "what_it_does": "This joint resolution would end the national emergency President Trump declared on April 2, 2025. That emergency was used to place a 10% tariff on most goods imported into the United States, plus extra tariffs on goods from certain trading partners. Ending the emergency would remove the legal basis for those tariffs. It passed the Senate but has not passed the House or been signed by the President.",
+ "who_it_affects": [
+  {
+   "group": "US businesses that import goods",
+   "how": "They would no longer owe the 10% tariff and the extra country-specific tariffs tied to this emergency."
+  },
+  {
+   "group": "Consumers who buy imported products",
+   "how": "Prices on imported goods could be affected because the tariffs tied to this emergency would end."
+  },
+  {
+   "group": "Foreign countries and companies that export to the US",
+   "how": "Their goods would no longer face the tariffs imposed under this emergency."
+  },
+  {
+   "group": "US manufacturers and producers that compete with imports",
+   "how": "Imported goods they compete with would no longer carry these added tariffs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

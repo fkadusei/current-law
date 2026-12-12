@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require DHS's intelligence office to train new hires on privacy, civil rights, and intelligence standards.",
+ "what_it_does": "The bill would require the Office of Intelligence and Analysis at the Department of Homeland Security to give all new employees standard entry-level training, including on privacy rights, civil rights, and civil liberties. New analysts and new open-source intelligence collectors would get extra job-specific training on intelligence standards, legal use of data, and sharing intelligence with outside partners. The office would also have to create specialized training, track who completes training, and tell staff about training offered by other intelligence agencies and the Defense Department. The Government Accountability Office would report to Congress on how the training is carried out.",
+ "who_it_affects": [
+  {
+   "group": "New employees of DHS's Office of Intelligence and Analysis",
+   "how": "They would be required to complete entry-level training, including on privacy, civil rights, and civil liberties, plus extra training for analyst and open-source collection jobs."
+  },
+  {
+   "group": "Current employees of DHS's Office of Intelligence and Analysis",
+   "how": "They would have access to new specialized training and regular lists of training offered by other intelligence agencies and the Defense Department, with completion tracked."
+  },
+  {
+   "group": "State, local, tribal, territorial, and private sector partners that receive DHS intelligence",
+   "how": "New analysts who share intelligence with them would be trained on that information-sharing mission."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to report to Congress on how the training requirements are carried out and how they compare to other agencies' training."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

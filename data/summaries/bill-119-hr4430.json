@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let more companies qualify as \"well-known seasoned issuers,\" allowing faster sales of stock and other securities to the public.",
+ "what_it_does": "The bill would lower the minimum total market value of a company's publicly held common stock needed to count as a \"well-known seasoned issuer\" under federal securities rules. Companies with this status can use \"automatic shelf registration,\" which lets them offer securities to the public more quickly. The summary does not state the new dollar threshold. The bill passed the House and is now in a Senate committee; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "Publicly traded companies below the current size threshold",
+   "how": "More of these companies would qualify for faster, simpler public offerings of their securities."
+  },
+  {
+   "group": "Investors who buy stocks and bonds",
+   "how": "They could see more companies selling new securities through the quicker shelf registration process."
+  },
+  {
+   "group": "Securities and Exchange Commission (SEC)",
+   "how": "The agency would apply the lower threshold when deciding which companies get well-known seasoned issuer status."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

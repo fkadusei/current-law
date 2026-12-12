@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would extend and expand federal efforts to track, predict, and control harmful algal blooms and low-oxygen water through 2030.",
+ "what_it_does": "The bill would extend a federal law on harmful algal blooms and hypoxia (water low in oxygen) through fiscal year 2030 and change how it works. A federal task force, which would now include the Department of Energy, would have to send Congress a plan for algal blooms at least every five years. NOAA would have to build a national network to monitor, detect, and forecast blooms in oceans, coasts, and the Great Lakes, and start a program to develop new ways to prevent and control them. The EPA would have to develop and improve monitoring and forecasting of blooms in lakes, rivers, and reservoirs, and research them.",
+ "who_it_affects": [
+  {
+   "group": "People who live near or use coastal waters, the Great Lakes, lakes, rivers, and reservoirs",
+   "how": "They could get more monitoring and forecasts of toxic or harmful algal blooms in waters they use."
+  },
+  {
+   "group": "National Oceanic and Atmospheric Administration (NOAA)",
+   "how": "NOAA would take on new duties, including a national observing network and a program to develop bloom-control technologies."
+  },
+  {
+   "group": "Environmental Protection Agency (EPA)",
+   "how": "The EPA would have to run and improve freshwater algal bloom monitoring, forecasting, and research programs."
+  },
+  {
+   "group": "Department of Energy",
+   "how": "The department would join the federal task force on harmful algal blooms and hypoxia."
+  },
+  {
+   "group": "Researchers and developers of water-treatment technologies",
+   "how": "A new national incubator program would aim to increase the number of tools and methods for preventing and controlling algal blooms."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; program extensions would run through fiscal year 2030 if enacted.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

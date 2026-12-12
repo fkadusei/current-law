@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the FCC to report every two years on how network equipment availability affects broadband rollout.",
+ "what_it_does": "The NET Act would require the Federal Communications Commission (FCC) to study how the availability of network equipment affects the building of broadband internet service. The FCC would include this review in its existing report on the state of the communications marketplace. That report goes to Congress and is published for the public every other year. The bill has passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Federal Communications Commission",
+   "how": "The agency would have to add a review of network equipment availability and its effect on broadband rollout to its report every two years."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive this added information in the FCC's regular communications marketplace report."
+  },
+  {
+   "group": "Internet service providers and network equipment makers",
+   "how": "How easily equipment can be obtained for building broadband networks would be reviewed and described in a public FCC report."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

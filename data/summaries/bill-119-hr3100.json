@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would let child, elder, and disability care groups request FBI background checks on contractors and people they license or certify.",
+ "what_it_does": "Under current federal law, organizations that provide care for children, older adults, or people with disabilities can request national criminal background checks only on their employees, volunteers, owners, and operators. A 2018 law narrowed the list to those groups. This bill would expand it to also cover current or prospective contractors, the employees and volunteers of those contractors, and people the organization licenses or certifies. The bill has passed the House and is now before the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "Businesses and organizations that provide care or care placement for children, older adults, or people with disabilities",
+   "how": "They would be allowed to request national criminal history checks on more types of people they work with."
+  },
+  {
+   "group": "Contractors and their employees or volunteers who work with care-providing organizations",
+   "how": "They could be required to go through a national criminal background check."
+  },
+  {
+   "group": "People licensed or certified by care-providing organizations, such as caregivers certified by a placement agency",
+   "how": "They could be subject to national criminal background checks requested by the organization that licenses or certifies them."
+  },
+  {
+   "group": "Children, older adults, and people with disabilities who receive care",
+   "how": "More of the people serving them could be screened through national criminal records checks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require federal agencies to move environmental reviews onto shared digital systems, including an online permit portal.",
+ "what_it_does": "The bill would require the Council on Environmental Quality (CEQ), a White House office, to set data standards for environmental reviews done under the National Environmental Policy Act and to build and test digital tools for those reviews. Federal agencies that do environmental reviews or issue related permits would have to follow these standards, including sharing data automatically with other agencies. CEQ and agencies would, as far as practical, build a single connected data system with a shared cloud-based online portal for reviews and permits. A pilot of shared services would be required within a year, and the full system would be aimed for completion by December 1, 2027.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that conduct environmental reviews or issue permits",
+   "how": "They would have to adopt common data standards, share data with other agencies, and connect to a shared digital system."
+  },
+  {
+   "group": "Council on Environmental Quality",
+   "how": "It would have to write data standards and guidance, build prototype tools, run a pilot, and lead creation of the unified system and portal."
+  },
+  {
+   "group": "Companies, developers, and others applying for federal permits that require environmental review",
+   "how": "They would likely use a common online portal to go through environmental reviews and authorizations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, a pilot would be due within one year, and the unified data system would be targeted for December 1, 2027, as far as practical.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

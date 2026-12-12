@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let companies start building uranium enrichment plants before getting a federal license, like other nuclear fuel facilities.",
+ "what_it_does": "Under current law, a company must get a license from the Nuclear Regulatory Commission (NRC) before it builds a uranium enrichment plant. This bill would let construction begin before the license is issued, under the same rules that already apply to other nuclear fuel plants, such as uranium conversion and fuel-making plants. These plants would still need an NRC license before they could process or handle nuclear material. The NRC would have to write or update its rules within 180 days of the bill becoming law.",
+ "who_it_affects": [
+  {
+   "group": "Companies that build or plan to build uranium enrichment plants",
+   "how": "They would be allowed to start construction before receiving an NRC license, though they would still need a license to handle nuclear material."
+  },
+  {
+   "group": "Nuclear Regulatory Commission",
+   "how": "It would have to issue or revise regulations to carry out the change within 180 days of enactment."
+  },
+  {
+   "group": "Communities near proposed uranium enrichment sites",
+   "how": "Construction on these plants near them could begin earlier than it can under current law, before the NRC has issued a license."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the NRC would have 180 days after enactment to issue or update its rules.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

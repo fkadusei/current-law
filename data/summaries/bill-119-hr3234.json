@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would let banks hold more reciprocal deposits, with limits based on bank size, and loosen who qualifies.",
+ "what_it_does": "Reciprocal deposits let a bank split a large deposit across a network of other banks so more of it is covered by federal deposit insurance. This bill would raise how much of these deposits a bank can accept, using a tiered system based on the bank's total liabilities. It would also let banks with a supervisory health rating of 1, 2, or 3 on the 1-to-5 CAMELS scale qualify. Under current law, banks generally need a rating of outstanding or good, among other requirements.",
+ "who_it_affects": [
+  {
+   "group": "Banks and other insured depository institutions",
+   "how": "They would be allowed to accept more reciprocal deposits, with the limit depending on their total liabilities."
+  },
+  {
+   "group": "Banks rated 3 on the CAMELS scale",
+   "how": "They could become eligible to accept reciprocal deposits under the bill's rules, which current law generally limits to higher-rated banks."
+  },
+  {
+   "group": "Businesses, local governments, and people with deposits above the federal insurance limit",
+   "how": "They could find it easier to keep large deposits at their local bank while still getting deposit insurance coverage through the reciprocal network."
+  },
+  {
+   "group": "Federal bank regulators",
+   "how": "They would apply the new tiered limits and the CAMELS-based qualification rules when overseeing banks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

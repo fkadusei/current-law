@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require all DHS intelligence offices to take part in a national program that rotates intelligence staff to other agencies.",
+ "what_it_does": "This bill would require every part of the Department of Homeland Security's intelligence network to join the Intelligence Community Civilian Joint Duty Program, run by the Office of the Director of National Intelligence. That program lets civilian intelligence workers serve for up to three years at another intelligence agency, a related organization, or certain positions in their own agency to gain wider experience. The DHS intelligence network includes the DHS Office of Intelligence and Analysis plus intelligence units in nine other DHS organizations, such as the TSA, the Coast Guard, and U.S. Customs and Border Protection.",
+ "who_it_affects": [
+  {
+   "group": "Civilian intelligence employees at DHS",
+   "how": "They would gain access to temporary assignments of up to three years at other intelligence agencies or related offices."
+  },
+  {
+   "group": "DHS agencies with intelligence units, such as TSA, the Coast Guard, and U.S. Customs and Border Protection",
+   "how": "Their intelligence units would be required to take part in the joint duty rotation program."
+  },
+  {
+   "group": "Other U.S. intelligence agencies",
+   "how": "They could host DHS intelligence staff on rotation and send their own staff to DHS through the program."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

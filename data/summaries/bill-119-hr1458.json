@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would change GI Bill refunds, online-style study rules, and class completion for troops called to duty; now in Senate committee.",
+ "what_it_does": "The bill would require the VA to refund Montgomery GI Bill contributions within 60 days after a person uses up their Post-9/11 GI Bill benefits, whether or not they qualify for a housing stipend. It would require certain independent study programs to include regular, real interaction between students and instructors, and would let any college approved for federal student aid, including for-profit schools, offer such programs to veterans using benefits. It would let service members called to duty finish a course on terms agreed with their school if they have completed at least half of it. It would also extend a cap on pension payments for veterans in VA domiciliary care through March 31, 2033.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and service members who paid into the Montgomery GI Bill but switched to the Post-9/11 GI Bill",
+   "how": "They would get their Montgomery GI Bill payments refunded within 60 days of using up Post-9/11 benefits, regardless of housing stipend eligibility."
+  },
+  {
+   "group": "Veterans using education benefits for independent study programs",
+   "how": "Programs leading to a certificate would need regular, substantive contact with instructors, and more schools could offer covered programs."
+  },
+  {
+   "group": "Colleges, including for-profit schools, approved for federal student aid",
+   "how": "They would be allowed to offer independent study programs that veterans could pay for with VA education benefits."
+  },
+  {
+   "group": "Active-duty, reserve, and National Guard members who are students",
+   "how": "If called to duty after finishing at least half of a course, they could make an agreement with their school to complete it."
+  },
+  {
+   "group": "Veterans receiving pensions while in VA domiciliary care",
+   "how": "The existing cap on their pension payments would continue through March 31, 2033."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the pension cap extension would run through March 31, 2033, and refunds would be due within 60 days of a person using up Post-9/11 benefits.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

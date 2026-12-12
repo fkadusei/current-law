@@ -1,0 +1,28 @@
+{
+ "headline": "Would cancel a federal safety rule setting new fuel system and hydrogen tank standards for hydrogen-powered vehicles.",
+ "what_it_does": "This resolution would use the Congressional Review Act to cancel a National Highway Traffic Safety Administration rule published on January 17, 2025. That rule created two new federal safety standards for vehicles that run on hydrogen. One covers the fuel system during normal driving and after crashes. The other covers compressed hydrogen storage tanks and their valves and pressure relief devices, aiming to keep them from leaking or bursting, and is based on an international standard the U.S. helped develop.",
+ "who_it_affects": [
+  {
+   "group": "Makers of hydrogen-powered vehicles",
+   "how": "They would not have to meet the new federal fuel system and hydrogen tank safety standards set by the rule."
+  },
+  {
+   "group": "Makers of hydrogen tanks and valve parts",
+   "how": "Their storage tanks, check valves, shut-off valves, and pressure relief devices would not have to meet the rule's performance requirements."
+  },
+  {
+   "group": "People who drive or ride in hydrogen vehicles",
+   "how": "The specific federal safety standards for leaks, bursts, and crash performance of hydrogen fuel systems in the rule would no longer apply to their vehicles."
+  },
+  {
+   "group": "National Highway Traffic Safety Administration",
+   "how": "The agency's rule would be voided, and under the Congressional Review Act it generally could not issue a substantially similar rule without new approval from Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

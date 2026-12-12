@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would have the Commerce Department advise the President and set up advisory committees on blockchain technology and digital tokens.",
+ "what_it_does": "The bill would require the Department of Commerce to support U.S. leadership in blockchain and similar digital ledger technology, as well as digital tokens. Commerce would advise the President on policies about using this technology. It would also set up advisory committees to help develop best practices. Commerce would have to report to Congress each year and suggest any new laws to help U.S. competitiveness in blockchain.",
+ "who_it_affects": [
+  {
+   "group": "Department of Commerce",
+   "how": "It would take on new duties to advise the President, create advisory committees, and send yearly reports to Congress on blockchain technology."
+  },
+  {
+   "group": "Companies that build or use blockchain technology and digital tokens",
+   "how": "They could be involved in or affected by the best practices and policy advice developed through the new advisory committees."
+  },
+  {
+   "group": "Congress",
+   "how": "It would receive yearly reports from Commerce, including recommendations for possible new blockchain laws."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

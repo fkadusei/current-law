@@ -1,0 +1,28 @@
+{
+ "headline": "Pending House-passed bill would cut off federal education funding to K-12 schools that receive support from the Chinese government.",
+ "what_it_does": "The bill would bar federal education funding for elementary and secondary schools that partner with a Chinese government-funded cultural or language institute, such as a Confucius Institute, or run a Chinese government-supported Confucius Classroom. It would also cover schools getting teaching materials, staff, money, or other resources from anyone acting for the Chinese government. The Department of Education could grant a waiver to a school with an existing contract if the school shows the contract benefits the school and supports US security, stability, and economy. The Department would have to notify schools of the rules and give guidance on how to comply.",
+ "who_it_affects": [
+  {
+   "group": "Public elementary and secondary schools",
+   "how": "They would lose federal education funding if they receive direct or indirect support from the Chinese government, unless they get a waiver."
+  },
+  {
+   "group": "Schools with Confucius Classrooms or partnerships with Confucius Institutes",
+   "how": "They would need to end these arrangements or qualify for a waiver to keep federal education funds."
+  },
+  {
+   "group": "Students in affected schools",
+   "how": "Their schools' Chinese language or cultural programs supported by the Chinese government could end, or the schools could lose federal funding."
+  },
+  {
+   "group": "US Department of Education",
+   "how": "It would have to notify schools of the new rules, issue compliance guidance, and decide on waiver requests."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

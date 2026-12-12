@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require federal agencies to publicly post quarterly reports on disaster aid spending in one central online location.",
+ "what_it_does": "This bill would create a single central place to publish information about disaster aid given by federal agencies. The Small Business Administration, the Department of Housing and Urban Development, and other agencies that give disaster aid would have to share information with the public every three months. This would include the total aid each agency provided, how much was spent or committed, and a list of the projects or activities the money went to. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that provide disaster aid, including SBA and HUD",
+   "how": "They would have to report details on their disaster aid spending to the public every three months."
+  },
+  {
+   "group": "People and communities hit by disasters",
+   "how": "They would be able to look up how much federal disaster aid was provided and what projects it paid for."
+  },
+  {
+   "group": "Taxpayers and the general public",
+   "how": "They would gain access to regular public reports tracking how federal disaster money is spent."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

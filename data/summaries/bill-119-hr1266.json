@@ -1,0 +1,36 @@
+{
+ "headline": "Bill would make xylazine, an animal sedative often mixed with fentanyl, a federally controlled drug while keeping it available for veterinary use.",
+ "what_it_does": "The bill would add xylazine, an animal sedative also called \"tranq,\" to Schedule III of the Controlled Substances Act, the same category as ketamine and anabolic steroids. Making, distributing, or possessing xylazine with intent to sell it for illegal use would bring federal criminal penalties. Sales of xylazine would have to be tracked in the DEA's drug reporting system. The DEA, working with the FDA, would have to report on how widespread illegal xylazine use and trafficking are in the US.",
+ "who_it_affects": [
+  {
+   "group": "People who make or sell xylazine for illegal use",
+   "how": "They would face federal criminal penalties under the Controlled Substances Act."
+  },
+  {
+   "group": "Veterinarians and pharmacies",
+   "how": "Xylazine they handle would become a Schedule III controlled drug, and transactions would be tracked in the DEA reporting system."
+  },
+  {
+   "group": "Pet owners, farmers, and other animal owners",
+   "how": "They would not need to register with the DEA to possess xylazine that a veterinarian or pharmacy lawfully gave them for an animal."
+  },
+  {
+   "group": "Animal-control and wildlife programs",
+   "how": "They would be exempt from DEA registration when using xylazine in certain approved programs."
+  },
+  {
+   "group": "Companies that manufacture xylazine",
+   "how": "Their sales would be tracked, but they would be exempt from the law's physical security requirements for controlled substances."
+  },
+  {
+   "group": "Drug Enforcement Administration and Food and Drug Administration",
+   "how": "They would have to prepare reports on illegal xylazine use and trafficking in the US."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would create a 10-year advisory committee to advise the Office of Space Commerce on private space activities.",
+ "what_it_does": "The bill would require the Office of Space Commerce to set up a Commercial Space Activity Advisory Committee. The committee would give information and recommendations on private space activities and on supporting the U.S. commercial space industry. Among other tasks, it would identify challenges facing that industry and review best practices for companies to avoid contaminating the Moon and other bodies in space, and to avoid harming Earth's environment with material brought back from space. The committee would end ten years after it is created.",
+ "who_it_affects": [
+  {
+   "group": "Commercial space companies",
+   "how": "They would have a new federal advisory body studying the challenges they face and reviewing best practices for their space activities."
+  },
+  {
+   "group": "People with significant experience in the commercial space industry",
+   "how": "Representatives from various fields in the industry would serve as members of the committee."
+  },
+  {
+   "group": "Office of Space Commerce (within the federal government)",
+   "how": "It would be required to establish the committee and would receive its information and recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the committee would end ten years after it is established.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

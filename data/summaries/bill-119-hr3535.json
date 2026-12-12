@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would ban foreign nationals from giving money in state and local ballot measure and recall elections.",
+ "what_it_does": "This bill would prohibit foreign nationals from making contributions or donations connected to state or local ballot initiatives, referendums, or recall elections. Current federal law already bars foreign nationals from giving in candidate elections; this would extend a ban to these other types of state and local votes. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Foreign nationals (people and entities that are not US citizens or permanent residents)",
+   "how": "They would be barred from giving money to support or oppose state or local ballot measures and recall elections."
+  },
+  {
+   "group": "Groups running state and local ballot measure or recall campaigns",
+   "how": "They could not accept contributions or donations from foreign nationals for these campaigns."
+  },
+  {
+   "group": "Voters in states and localities that hold ballot initiatives, referendums, or recall elections",
+   "how": "Campaigns about the measures they vote on could not be funded by foreign nationals."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

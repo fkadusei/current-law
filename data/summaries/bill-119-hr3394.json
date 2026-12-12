@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let more people qualify as \"accredited investors\" based on professional knowledge, not just income or wealth.",
+ "what_it_does": "Some private investments that are not registered with the Securities and Exchange Commission (SEC) can only be sold to \"accredited investors.\" This bill would let people qualify if the SEC decides they have enough professional knowledge from their education or work experience. It would also write into law some existing ways to qualify, such as being a licensed broker or investment adviser in good standing, or meeting set income or net worth levels. The SEC would have to update its Regulation D rules to match.",
+ "who_it_affects": [
+  {
+   "group": "Individuals with financial education or work experience",
+   "how": "They could qualify to invest in certain private, unregistered offerings even if they do not meet the income or wealth thresholds."
+  },
+  {
+   "group": "Licensed brokers and investment advisers",
+   "how": "Their ability to qualify as accredited investors through their license would be written into federal law instead of resting only on SEC rules."
+  },
+  {
+   "group": "People who qualify based on high income or net worth",
+   "how": "The income and net worth paths to qualifying would be set in law rather than only in SEC regulations."
+  },
+  {
+   "group": "Companies raising money through private offerings",
+   "how": "They could sell securities to a larger pool of qualified investors without registering the offering with the SEC."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "It would have to set standards for qualifying professional knowledge and revise the accredited investor definition in Regulation D."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

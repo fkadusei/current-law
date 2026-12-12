@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would limit when credit agencies can share a homebuyer's credit report with outside companies during a mortgage.",
+ "what_it_does": "The bill would stop credit reporting agencies from giving a person's credit report to outside companies in connection with a home mortgage, except in certain cases. Sharing would be allowed only for a firm offer of credit or insurance, and only if the company has the person's documented consent or already has a relationship with them. That relationship could mean the company made the person's mortgage, currently services their mortgage, or has a current banking relationship with them as defined in the bill. The bill passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "People applying for a home mortgage",
+   "how": "Their credit reports would be shared with fewer outside companies unless they give consent or already do business with those companies."
+  },
+  {
+   "group": "Credit reporting agencies",
+   "how": "They would face new limits on selling or providing credit reports tied to mortgage applications."
+  },
+  {
+   "group": "Lenders, insurers, and other companies that buy mortgage-related credit information",
+   "how": "They would need the person's documented consent or an existing mortgage or banking relationship to get these reports for firm offers."
+  },
+  {
+   "group": "Mortgage lenders, mortgage servicers, and banks with current customers",
+   "how": "They could still get these reports for firm offers to people they already serve."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the rules would then apply 180 days after it is signed.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

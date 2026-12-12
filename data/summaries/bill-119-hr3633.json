@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would set federal rules for trading cryptocurrencies and similar digital assets, splitting oversight between the CFTC and the SEC.",
+ "what_it_does": "The bill would create a set of rules for \"digital commodities,\" meaning digital assets whose value depends on a blockchain. The Commodity Futures Trading Commission (CFTC) would oversee most trading of these assets, including exchanges, brokers, and dealers, while the Securities and Exchange Commission (SEC) would oversee some trading on securities exchanges and alternative trading systems. A digital asset could be traded on an exchange only if its blockchain is considered mature or decentralized, or if its issuer files certain reports. Some sales of these assets would be exempt from SEC registration if yearly sales stay under a set limit and other conditions are met.",
+ "who_it_affects": [
+  {
+   "group": "Crypto exchanges, brokers, and dealers",
+   "how": "They would have to register with regulators, monitor trading, keep records, follow rules on holding customer assets, and meet anti-money laundering rules under the Bank Secrecy Act."
+  },
+  {
+   "group": "People who buy, sell, or hold cryptocurrency",
+   "how": "The platforms they use would face rules on keeping customer assets separate and on which digital assets can be listed for trading."
+  },
+  {
+   "group": "Companies and projects that create digital assets",
+   "how": "They would need to show their blockchain is mature or decentralized, or file reports, for their assets to trade on exchanges, and some could avoid SEC registration if sales stay under a set limit."
+  },
+  {
+   "group": "The CFTC and the SEC",
+   "how": "The CFTC would gain primary authority over most digital commodity trading, while the SEC would keep authority over certain trading by securities brokers, dealers, and exchanges."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

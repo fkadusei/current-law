@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would exempt securities issued by the World Bank's International Development Association from US securities registration rules.",
+ "what_it_does": "This bill would exempt securities, such as bonds, issued by the International Development Association (IDA) from US securities regulations. IDA is the part of the World Bank that gives loans and grants to developing countries. The Securities and Exchange Commission (SEC) could suspend this exemption at any time. The exemption would not apply if, before the bill becomes law, the Treasury Department reports that IDA is giving financial support to a country the State Department says has repeatedly supported international terrorism.",
+ "who_it_affects": [
+  {
+   "group": "The World Bank's International Development Association",
+   "how": "It would be able to sell its securities in the US without following the usual SEC registration rules."
+  },
+  {
+   "group": "Investors who buy IDA bonds or other IDA securities",
+   "how": "They would buy securities that are not subject to the usual SEC registration and disclosure requirements."
+  },
+  {
+   "group": "Securities and Exchange Commission",
+   "how": "It would have the power to suspend the exemption at any time."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "A Treasury report finding that IDA supports a country tied to terrorism would stop the exemption from applying."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

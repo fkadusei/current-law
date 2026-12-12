@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require federal regulators to simplify the process for starting new banks and credit unions.",
+ "what_it_does": "The bill would require federal financial regulators to review and streamline how they handle applications to start new banks and credit unions. Regulators would try to get needed information from other agencies instead of asking applicants for it again, and would study how new institutions raise money while still protecting investors. If an applicant asks, regulators would assign a caseworker to help and provide a list of similar institutions willing to act as mentors. Each regulator would also create a plan to help states and other interested parties understand the rules.",
+ "who_it_affects": [
+  {
+   "group": "People and groups trying to start a new bank or credit union",
+   "how": "They could get a caseworker, mentor contacts, and possibly fewer repeat information requests during the application process."
+  },
+  {
+   "group": "Federal financial regulators",
+   "how": "They would have to review their application process, coordinate with other agencies, study capital-raising rules, and write outreach plans."
+  },
+  {
+   "group": "Investors in new banks and credit unions",
+   "how": "Regulators would review how new institutions raise money, including how investor protections and limits on raising money work."
+  },
+  {
+   "group": "State officials and other stakeholders",
+   "how": "Regulators would develop engagement plans to help them understand the rules for forming new institutions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

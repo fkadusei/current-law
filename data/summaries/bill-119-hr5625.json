@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the Justice Department to publish a yearly list of places that release people charged with certain crimes without cash bail.",
+ "what_it_does": "If it became law, the Department of Justice would have to publish a list each year of state and local governments that let people charged with certain crimes be released before trial without paying cash bail. This covers release on a promise to return to court (personal recognizance) or on a bond that does not require money up front (unsecured appearance bond). The covered crimes would include violent or sexual offenses such as burglary, murder, or rape, and public disorder offenses such as looting or vandalism. The bill builds on an August 2025 executive order that asked the Justice Department for a similar list.",
+ "who_it_affects": [
+  {
+   "group": "State and local governments",
+   "how": "Those that allow release without cash bail for the covered crimes would be named on a public federal list each year."
+  },
+  {
+   "group": "Department of Justice",
+   "how": "It would have to gather information and publish the list every year."
+  },
+  {
+   "group": "People charged with violent, sexual, or public disorder crimes",
+   "how": "The release rules where they are charged could be publicly reported, though the bill itself would not change those rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

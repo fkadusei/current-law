@@ -1,0 +1,28 @@
+{
+ "headline": "Would cancel a federal rule setting 2027 rules for Affordable Care Act health insurance marketplaces and the Basic Health Program.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn a rule from the Centers for Medicare & Medicaid Services called the 'Notice of Benefit and Payment Parameters for 2027.' This yearly rule sets details for how Affordable Care Act marketplace plans and the Basic Health Program work in 2027. If the resolution became law, the rule would have no effect, and the agency could not issue a substantially similar rule without new approval from Congress. No official summary is available, so the specific changes in the rule that would be undone are not described here.",
+ "who_it_affects": [
+  {
+   "group": "People who buy health insurance through the Affordable Care Act marketplaces",
+   "how": "The 2027 rules governing their marketplace plans and enrollment would be canceled."
+  },
+  {
+   "group": "Health insurance companies that sell marketplace plans",
+   "how": "They would no longer be bound by the 2027 standards and payment rules set in this rule."
+  },
+  {
+   "group": "States that run a Basic Health Program and the people enrolled in them",
+   "how": "The parts of the rule covering the Basic Health Program would be canceled."
+  },
+  {
+   "group": "Centers for Medicare & Medicaid Services",
+   "how": "The agency could not put this rule, or one substantially like it, into effect without new action by Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would give the U.S. Tax Court more power over subpoenas and filing deadlines and change some court procedures.",
+ "what_it_does": "The bill would let the Tax Court order people to hand over documents and other items as evidence, even when no hearing is scheduled. It would let the court extend the deadline to challenge an IRS notice saying a taxpayer owes more tax, when fairness calls for it. If a late challenge is thrown out, the taxpayer could in some cases take the claim to a federal district court instead. It would also widen what special trial judges can handle, let them punish contempt of court, and require judges to step aside from cases in certain situations.",
+ "who_it_affects": [
+  {
+   "group": "Taxpayers who get an IRS notice saying they owe more tax",
+   "how": "They could get more time to challenge the notice in Tax Court if fairness calls for it, and could sometimes go to federal district court if a late challenge is dismissed."
+  },
+  {
+   "group": "People and businesses in Tax Court cases, and their witnesses",
+   "how": "The court could order them to hand over documents and other items for evidence or fact-finding, even outside a scheduled hearing."
+  },
+  {
+   "group": "People who disobey Tax Court orders",
+   "how": "Special trial judges could fine them up to $5,000 and jail them up to 30 days for contempt of court."
+  },
+  {
+   "group": "Tax Court judges and special trial judges",
+   "how": "Special trial judges could handle more kinds of cases, and all judges would have to step aside from cases in certain situations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

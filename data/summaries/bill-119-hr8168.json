@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require Homeland Security to report to Congress on terrorist groups operating in countries that are major non-NATO allies of the US.",
+ "what_it_does": "The Department of Homeland Security would have to give Congress an assessment of terrorism threats to the United States from designated foreign terrorist organizations and Specially Designated Global Terrorists present in major non-NATO ally countries. The report would identify each such group in each ally country, describe what those groups do there, and describe what each ally's government is doing to disrupt or weaken them. There are currently 19 major non-NATO allies, including Israel, Japan, Pakistan, Qatar, Egypt, and Brazil, and Taiwan is treated as one for certain purposes.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would have to research and write a threat assessment covering terrorist groups in each major non-NATO ally country."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive information on terrorist groups in ally countries and on how those countries' governments respond to them."
+  },
+  {
+   "group": "Governments of major non-NATO allies",
+   "how": "Their efforts against terrorist groups inside their borders would be described in a report to the US Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

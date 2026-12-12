@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would require more reports and oversight of the Small Business Administration's disaster loan program and its funding.",
+ "what_it_does": "The bill would require the Small Business Administration (SBA) to report every month on its disaster loan program, including estimates of when loan money will run low and run out. If a report is late, the SBA head could not use funds for official travel until it is submitted. The President's yearly budget would have to show disaster loan requests separately and explain gaps from past average costs. The SBA would also have to alert Congress when disaster loan funds drop below a set level, and the Government Accountability Office would review how the program pays out loans.",
+ "who_it_affects": [
+  {
+   "group": "Small businesses, homeowners, and renters who apply for SBA disaster loans",
+   "how": "Congress would get earlier warnings when disaster loan money is running low, which could affect how quickly more funding is requested."
+  },
+  {
+   "group": "Small Business Administration leaders and staff",
+   "how": "They would have to file monthly reports, notify Congress about low funds, and report on improving cost forecasts, and the SBA head's travel funds would be blocked if reports are late."
+  },
+  {
+   "group": "Businesses that received COVID-19 Economic Injury Disaster Loans",
+   "how": "The President's budget would have to list funding requests for these loans separately and explain them."
+  },
+  {
+   "group": "Members of Congress and the Government Accountability Office",
+   "how": "Congress would receive more frequent information about the program, and the GAO would have to study loan payouts and the cost of certain SBA rule changes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

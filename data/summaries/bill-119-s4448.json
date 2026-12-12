@@ -1,0 +1,20 @@
+{
+ "headline": "Senate-passed bill that would aim to speed up government permits for building broadband internet networks.",
+ "what_it_does": "Based on its title, this bill would try to make permits for building broadband internet networks faster to get. No official summary is available yet, so the specific rules, agencies, and deadlines it would change are not known. It passed the Senate and is waiting in the House.",
+ "who_it_affects": [
+  {
+   "group": "Companies that build broadband internet networks",
+   "how": "They would likely face a faster or simpler process to get permits needed to build."
+  },
+  {
+   "group": "Federal agencies that review broadband permits",
+   "how": "They would likely have to change how they handle these permit requests."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

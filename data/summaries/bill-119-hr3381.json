@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let all companies selling securities test investor interest and file confidential draft paperwork with the SEC before going public.",
+ "what_it_does": "This bill would put into federal law offering steps that are now set out in law only for smaller, newer \"emerging growth companies.\" Any company issuing securities could talk with possible investors to gauge interest in a planned stock or bond sale, either before or after filing its registration statement. Companies could also send the Securities and Exchange Commission (SEC) a confidential draft registration statement to review before filing it publicly. This would apply to initial public offerings, initial registrations, and later (follow-on) offerings.",
+ "who_it_affects": [
+  {
+   "group": "Companies planning to sell stock or other securities to the public",
+   "how": "They would have a legal right to gauge investor interest early and to have the SEC privately review draft filings before making them public."
+  },
+  {
+   "group": "Investors, including large institutional investors",
+   "how": "They could be contacted by companies about planned offerings before or after a registration statement is filed."
+  },
+  {
+   "group": "The Securities and Exchange Commission",
+   "how": "It would review confidential draft registration statements from a wider range of companies before they are filed publicly."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

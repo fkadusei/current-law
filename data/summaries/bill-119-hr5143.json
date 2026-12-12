@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would end DC's limits on police car chases and generally require officers to pursue suspects fleeing in vehicles.",
+ "what_it_does": "The bill would repeal a 2022 DC law that lets police chase fleeing drivers only in limited cases, such as violent crimes or serious threats, when the chase is unlikely to cause death or serious injury and other options are used up. Instead, DC officers would generally be required to chase suspects fleeing in vehicles. Officers could skip a chase if they or a higher-ranking officer reasonably believe it would be futile, would put others at unacceptable risk, or the suspect could be caught better another way. The Justice Department would also have to report to Congress on the costs and benefits of technology that warns people when a police chase is happening near them.",
+ "who_it_affects": [
+  {
+   "group": "DC police officers",
+   "how": "They would generally be required to chase suspects fleeing in vehicles, with only a few listed exceptions."
+  },
+  {
+   "group": "People who flee from police in vehicles in DC",
+   "how": "They would be more likely to be chased by police than under current DC rules."
+  },
+  {
+   "group": "DC residents, drivers, and pedestrians",
+   "how": "Police chases could happen in more situations, and a federal report would study alerting the public to nearby chases."
+  },
+  {
+   "group": "DC government",
+   "how": "Part of a law passed by the DC Council in 2022 would be overridden by Congress."
+  },
+  {
+   "group": "US Department of Justice",
+   "how": "It would have to write a report to Congress on police chase alert technology for DC's Metropolitan Police Department."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

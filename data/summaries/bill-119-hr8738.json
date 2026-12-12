@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require more FEC reports to be filed online and let political committees pay bills without writing checks.",
+ "what_it_does": "The bill would add reports on electioneering communications to the list of filings that must be submitted to the Federal Election Commission (FEC) electronically, for filers above the FEC's dollar threshold (currently $50,000 a year). It would also remove the rule that political committees must make most payments by check from their campaign bank account. Committees could instead pay in other ways, such as with credit or debit cards. The bill has passed the House but is pending in the Senate and is not law.",
+ "who_it_affects": [
+  {
+   "group": "Groups and people who pay for electioneering communications (certain election-related ads)",
+   "how": "If their spending is above the FEC threshold, they would have to file their reports with the FEC electronically instead of on paper."
+  },
+  {
+   "group": "Political committees, such as candidate campaigns and PACs",
+   "how": "They would no longer have to make payments by check from their campaign bank account and could use other methods like credit or debit cards."
+  },
+  {
+   "group": "Federal Election Commission",
+   "how": "The agency would receive more reports electronically and apply the updated filing and payment rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

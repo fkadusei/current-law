@@ -1,0 +1,36 @@
+{
+ "headline": "Bill would bar members of Congress, the President, federal judges, top officials, and their families from buying stocks and crypto.",
+ "what_it_does": "This bill would generally ban members of Congress, the President and Vice President, Supreme Court justices and federal judges, Cabinet and other senior officials, and their spouses and dependent children from buying stocks, cryptocurrencies, commodities, and similar investments. It would also bar them from making bets or contracts tied to specific events. They could sell these investments only after getting a waiver for a qualifying life event and posting a public notice 7 to 14 days before the sale. Violators would pay a fine of 10% of the investment's value and give any profits to the government; widely held investment funds would be exempt.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress",
+   "how": "They would be barred from buying covered investments and would face fines and loss of profits for violations, which could not be paid with campaign money or official allowances."
+  },
+  {
+   "group": "The President and Vice President",
+   "how": "They would be barred from buying stocks, crypto, and similar investments."
+  },
+  {
+   "group": "Supreme Court justices and federal judges",
+   "how": "They would be barred from buying covered investments and could sell only with a waiver and public notice."
+  },
+  {
+   "group": "Cabinet members and other senior federal officials",
+   "how": "They would be under the same ban on buying covered investments and the same rules for selling."
+  },
+  {
+   "group": "Spouses and dependent children of these officials",
+   "how": "They would also be barred from buying covered investments."
+  },
+  {
+   "group": "Federal ethics offices",
+   "how": "They would have to post notices of planned sales and information about fines online."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

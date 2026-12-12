@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would let the Labor Department stop paying medical providers convicted of fraud under the federal workers' compensation program.",
+ "what_it_does": "The bill would clearly give the Department of Labor the power to suspend payments to medical providers convicted of fraud tied to the federal workers' compensation program (FECA), a similar state program, or a federal health care program such as Medicare. Labor could stop paying these providers for services, appliances, or supplies, and could also suspend certain early payments made by a federal agency to them. Current rules already let Labor exclude providers for some fraud convictions; this bill would put that power into law. Labor would have to write regulations to carry it out.",
+ "who_it_affects": [
+  {
+   "group": "Doctors and other medical providers who treat injured federal workers",
+   "how": "Providers convicted of fraud related to workers' compensation or federal health programs could have their payments under the program suspended."
+  },
+  {
+   "group": "Federal employees who receive workers' compensation for job injuries",
+   "how": "Their medical care could not be paid for through providers whose payments have been suspended for fraud."
+  },
+  {
+   "group": "Federal agencies that employ injured workers",
+   "how": "Certain early expenses agencies pay to a suspended provider could also be stopped."
+  },
+  {
+   "group": "Department of Labor",
+   "how": "It would gain clear legal authority to suspend payments and would have to issue regulations to do so."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

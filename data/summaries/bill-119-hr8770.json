@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would steer more airline passenger security fees to TSA for baggage screening and checkpoint equipment.",
+ "what_it_does": "Airline passengers leaving from US airports pay a security fee, and most of that money now goes to the Treasury to pay down debt. This bill would require the first $500 million collected each year to go into a fund for airport baggage screening systems and other security upgrades, up from $250 million now. It would also send the next $250 million each year into a new fund to buy, install, and maintain security checkpoint technology. The bill passed the House and is now in the Senate; it is not law.",
+ "who_it_affects": [
+  {
+   "group": "Transportation Security Administration (TSA)",
+   "how": "TSA would have more fee money set aside each year for checked bag explosives detection and checkpoint technology."
+  },
+  {
+   "group": "Airports",
+   "how": "Airports could see more federal money for in-line baggage screening systems and other security improvements."
+  },
+  {
+   "group": "Airline passengers",
+   "how": "The security fees passengers already pay would be directed more toward screening equipment, though the summary does not say the fee amount would change."
+  },
+  {
+   "group": "Federal budget and debt reduction",
+   "how": "Up to $500 million more per year in fee money would go to TSA funds instead of the Treasury general fund used for debt reduction."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

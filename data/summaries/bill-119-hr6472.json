@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would cap public college tuition at in-state rates for U.S. nationals living in Guam, the Northern Marianas, American Samoa, and the Virgin Islands.",
+ "what_it_does": "This bill passed the House and is now in the Senate; it is not law. If it became law, public colleges and universities that take part in federal student aid programs would have to charge certain students no more than in-state tuition and fees. This would apply to students who live in Guam, the Northern Mariana Islands, American Samoa, or the U.S. Virgin Islands and who are U.S. nationals.",
+ "who_it_affects": [
+  {
+   "group": "Students from Guam, the Northern Mariana Islands, American Samoa, and the U.S. Virgin Islands who are U.S. nationals",
+   "how": "They would pay no more than in-state tuition and fees at public colleges that take part in federal student aid programs."
+  },
+  {
+   "group": "Public colleges and universities that take part in federal student aid programs",
+   "how": "They would have to limit tuition and fees for these territorial students to in-state rates."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would set new rules for court-appointed monitors who oversee reforms at state and local government agencies.",
+ "what_it_does": "The bill would require the Administrative Office of the U.S. Courts to set conditions on appointing monitors, who are independent officials that oversee reforms agreed to in court settlements or consent decrees, such as those addressing unconstitutional policing. The public would get notice and a chance to comment before a monitor is appointed. A person could serve as a monitor in only one case at a time and for no more than five years. Monitors' fees would be capped and publicly reported along with the services they provide, and the bill would explicitly allow monitors to work for free (pro bono).",
+ "who_it_affects": [
+  {
+   "group": "State and local governments under court settlements or consent decrees, such as police departments",
+   "how": "They would face capped monitor fees, five-year monitor term limits, and public reporting of what monitors charge and do."
+  },
+  {
+   "group": "People who serve or want to serve as court-appointed monitors",
+   "how": "They would be limited to one monitor appointment at a time, a five-year term, capped fees, and public accounting of their work and pay."
+  },
+  {
+   "group": "Residents of communities with government agencies under federal oversight agreements",
+   "how": "They would get notice and a chance to comment before a monitor is appointed and could see public reports on monitor fees and services."
+  },
+  {
+   "group": "Federal courts",
+   "how": "The Administrative Office of the U.S. Courts would have to create and apply the new conditions for monitor appointments."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

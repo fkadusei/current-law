@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would tighten rules requiring the Justice Department to release Epstein-related files and let certain people sue to enforce them.",
+ "what_it_does": "This bill would strengthen a 2025 law that requires the Justice Department (DOJ) to publicly release its unclassified records about Jeffrey Epstein. DOJ could no longer hold back or black out files based on legal privileges like attorney-client privilege, and it would have to give a written reason for each redaction. Victims, state prosecutors, and members of Congress could sue DOJ in federal court if it does not comply. DOJ, FBI, and U.S. attorney staff could face federal criminal penalties for hiding, destroying, faking, or lying about these records.",
+ "who_it_affects": [
+  {
+   "group": "Victims of Jeffrey Epstein",
+   "how": "They would be able to see full, unredacted records about themselves or the harm they suffered, including FBI agents' handwritten interview notes, and could sue DOJ to enforce the law."
+  },
+  {
+   "group": "State prosecutors and authorized state officials",
+   "how": "They could review full, unredacted records, including classified ones, use them in investigations and court cases, and sue DOJ for not complying."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They could see unredacted versions of the Epstein records released to the public and could sue DOJ for not complying."
+  },
+  {
+   "group": "Employees of the Justice Department, FBI, and U.S. attorneys' offices",
+   "how": "They could face federal criminal penalties for concealing, destroying, altering, withholding, or making false statements about Epstein-related records."
+  },
+  {
+   "group": "The general public",
+   "how": "More Epstein-related records could be released with fewer redactions, and each redaction would need a written explanation."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

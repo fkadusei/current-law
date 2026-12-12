@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would change who appoints and removes the Librarian of Congress, the Government Publishing Office head, and the copyright chief.",
+ "what_it_does": "The Librarian of Congress and the Director of the Government Publishing Office (GPO) would be picked by a bipartisan congressional commission instead of the President with Senate approval, and could be removed only by a majority vote of the top party leaders in the House and Senate. The Copyright Office would no longer be overseen by the Library of Congress, and its head, the Register of Copyrights, would be chosen by the President with Senate approval for a 10-year term that could be renewed, after key congressional committee leaders recommend three candidates. The bill would also create an Inspector General office inside the Copyright Office to run audits and investigations. GPO would have to set up a system for managing its workforce.",
+ "who_it_affects": [
+  {
+   "group": "The President and the Senate",
+   "how": "They would lose the power to appoint the Librarian of Congress and GPO Director but would gain the power to appoint the Register of Copyrights."
+  },
+  {
+   "group": "Congressional leaders in both parties",
+   "how": "A bipartisan commission would choose the Librarian and GPO Director, and the House and Senate majority and minority leaders would decide on removing them."
+  },
+  {
+   "group": "Copyright Office staff and leadership",
+   "how": "The Register would gain direct control of the office, appoint its employees and the three Copyright Royalty Board judges, and would have to be a U.S. citizen with copyright law experience."
+  },
+  {
+   "group": "People and businesses that use copyright services or royalty rulings",
+   "how": "The office handling copyright registrations and the judges who set certain royalty rates would be run and appointed independently of the Library of Congress."
+  },
+  {
+   "group": "Government Publishing Office employees",
+   "how": "GPO would have to create and maintain a formal system for managing its workforce."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

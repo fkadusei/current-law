@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require jail before trial in DC for people charged with violent or dangerous crimes, and cash bail for certain other crimes.",
+ "what_it_does": "In Washington, DC, people charged with a crime of violence or a dangerous crime would have to stay in jail until trial, instead of a judge deciding case by case. People charged with certain public safety or order crimes, such as fleeing police, rioting, or stalking, could only be released if they post money or property as bail. People convicted of a violent or dangerous crime would also have to stay in jail while waiting for sentencing or an appeal.",
+ "who_it_affects": [
+  {
+   "group": "People arrested in DC for violent or dangerous crimes",
+   "how": "They would be held in jail until trial, with no chance for a judge to release them."
+  },
+  {
+   "group": "People arrested in DC for crimes like fleeing police, rioting, or stalking",
+   "how": "They would have to put up money or property as bail to be released before trial."
+  },
+  {
+   "group": "People convicted of violent or dangerous crimes in DC",
+   "how": "They would be kept in jail while waiting to be sentenced or while appealing, even if a judge finds they are unlikely to flee or be dangerous."
+  },
+  {
+   "group": "DC judges and courts",
+   "how": "They would lose much of their current power to decide who is released before trial or after conviction in these cases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would make it a federal crime to flee Border Patrol in a vehicle within 100 miles of the US border.",
+ "what_it_does": "This bill would create new federal crimes for driving a vehicle to flee from a Border Patrol agent, or from another police officer helping or working under Border Patrol, within 100 miles of the US border. It would set criminal penalties, including a mandatory minimum prison sentence when the chase leads to death or serious injury. Non-citizens convicted of, or who admit to, this crime would be barred from entering the US, could be deported, and could not get immigration relief such as asylum.",
+ "who_it_affects": [
+  {
+   "group": "Drivers within 100 miles of the US border",
+   "how": "They would face new federal criminal charges and possible prison time if they flee from Border Patrol or officers assisting it."
+  },
+  {
+   "group": "Non-citizens, including asylum seekers",
+   "how": "Being convicted of or admitting to this crime would make them deportable, unable to enter the US, and ineligible for asylum and other immigration relief."
+  },
+  {
+   "group": "Border Patrol agents and state and local officers working with Border Patrol",
+   "how": "Fleeing from them in a vehicle near the border would become a specific federal crime."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

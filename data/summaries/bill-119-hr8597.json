@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would have the FAA install radar-style tracking tools at privately staffed contract air traffic control towers that lack them.",
+ "what_it_does": "The bill would require the Federal Aviation Administration (FAA) to buy and install tools that help controllers see aircraft positions, called Airborne Position Reference Tools, at contract towers that do not already have such tools. It would also require the FAA to buy, install, and maintain its Standard Terminal Automation Replacement System (STARS) at contract towers lacking these tools when the bill becomes law. The Department of Transportation would repay airports or towers that already bought approved systems on their own before the FAA installed them. Money would come from the Airport and Airway Trust Fund.",
+ "who_it_affects": [
+  {
+   "group": "Contract air traffic control towers",
+   "how": "Towers staffed by private company workers under the FAA Contract Tower Program would get new surveillance equipment installed and maintained by the FAA if they lack it."
+  },
+  {
+   "group": "Airport sponsors (local governments or authorities that run airports)",
+   "how": "Those that paid for approved situational awareness systems on their own before FAA installation would be eligible for reimbursement or retroactive grant money."
+  },
+  {
+   "group": "Air traffic controllers at contract towers",
+   "how": "They would gain tools that show aircraft positions to help them track nearby flights."
+  },
+  {
+   "group": "Pilots and passengers using airports with contract towers",
+   "how": "Flights at these airports would be monitored by towers equipped with added surveillance tools."
+  },
+  {
+   "group": "Federal Aviation Administration",
+   "how": "The agency would have to acquire, install, and maintain the equipment, paid for from the Airport and Airway Trust Fund."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

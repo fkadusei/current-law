@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed resolution would end the national emergency the President used to put extra tariffs on most goods imported from Canada.",
+ "what_it_does": "On February 1, 2025, President Trump declared a national emergency and used it to add a 25% tariff on most imports from Canada, and a 10% tariff on Canadian energy. This resolution would end that national emergency. Ending the emergency would remove the legal basis the President used for those extra tariffs. It passed the Senate but has not passed the House or been signed, so it is not law.",
+ "who_it_affects": [
+  {
+   "group": "US businesses that import goods from Canada",
+   "how": "They would no longer pay the extra 25% tariff tied to this emergency on most Canadian goods, or the extra 10% on Canadian energy."
+  },
+  {
+   "group": "US consumers who buy products made in Canada or made with Canadian parts or energy",
+   "how": "Prices on these goods could be affected if the extra tariffs are removed."
+  },
+  {
+   "group": "Canadian companies that sell goods to the United States",
+   "how": "Their products would no longer face the extra tariffs imposed under this emergency when entering the US."
+  },
+  {
+   "group": "The President",
+   "how": "The emergency declaration used to impose these Canada tariffs would be ended by Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

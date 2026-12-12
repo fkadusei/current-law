@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let the VA buy or build a cloud-based system to track supplies in veterans' hospitals, tested first at one site.",
+ "what_it_does": "This bill would allow the Department of Veterans Affairs (VA) to buy or develop a cloud-based computer system to manage inventory, such as supplies, for the Veterans Health Administration. If the VA gets such a system, it would first have to test it in a pilot program at one VA health facility. The pilot would check whether the system works well enough before the VA uses it everywhere.",
+ "who_it_affects": [
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would be allowed to buy or build a new cloud-based inventory system and would have to test it at one facility before using it across the department."
+  },
+  {
+   "group": "Staff at VA hospitals and health facilities",
+   "how": "Workers who handle supplies could use a new system to track inventory, starting at one pilot facility."
+  },
+  {
+   "group": "Veterans who get care at VA facilities",
+   "how": "Veterans would be served by facilities whose supplies could be tracked with the new system."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

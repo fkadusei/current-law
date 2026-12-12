@@ -1,0 +1,24 @@
+{
+ "headline": "Would cancel a consumer finance agency's decision to withdraw a rule about examining lenders for risks to active-duty military members and their families.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn a Consumer Financial Protection Bureau (CFPB) action that withdrew an earlier rule titled \"Examinations for Risks to Active-Duty Servicemembers and Their Covered Dependents.\" If it became law, the withdrawal would have no legal effect. Based on the title, the earlier rule dealt with the CFPB examining financial companies for risks to service members and their families. No official summary is available, so the exact effects are not fully described.",
+ "who_it_affects": [
+  {
+   "group": "Active-duty service members and their covered family members",
+   "how": "The rule about examining lenders for risks to them would not be withdrawn, which could affect how closely the CFPB checks companies that lend to them."
+  },
+  {
+   "group": "Lenders and other financial companies that serve military families",
+   "how": "They could stay subject to CFPB examinations focused on risks to service members under the rule that was withdrawn."
+  },
+  {
+   "group": "Consumer Financial Protection Bureau",
+   "how": "The agency's withdrawal of the rule would be voided, and under the Congressional Review Act it generally could not issue a substantially similar withdrawal without new approval from Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

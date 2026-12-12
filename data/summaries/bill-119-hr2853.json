@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would expand federal power to prosecute organized retail theft and supply chain theft, including adding money laundering charges and property seizure.",
+ "what_it_does": "The bill would let federal prosecutors add up the value of stolen goods over 12 months when charging people for moving or selling stolen property across state lines. It would let these thefts, and theft from interstate or foreign shipments, be the basis for federal money laundering charges, and would allow the government to seize property bought with the proceeds. It would also cover money laundering that uses prepaid cards and store gift cards. It would set up a temporary center in the Department of Homeland Security to coordinate federal work against organized retail and supply chain crime.",
+ "who_it_affects": [
+  {
+   "group": "People charged with organized retail or cargo theft",
+   "how": "They would face possible federal money laundering charges and loss of property tied to the crime, and smaller thefts could be added together to reach federal charge thresholds."
+  },
+  {
+   "group": "Retailers and shipping companies",
+   "how": "Thefts from their stores and shipments by organized groups would get more federal enforcement attention."
+  },
+  {
+   "group": "People who buy or resell stolen goods",
+   "how": "Selling or receiving stolen goods as part of an organized group could lead to money laundering charges and property seizure."
+  },
+  {
+   "group": "Users and sellers of gift cards and prepaid cards",
+   "how": "Using these cards to hide or move money from crimes would be covered by federal money laundering law."
+  },
+  {
+   "group": "Federal law enforcement agencies",
+   "how": "A new temporary center in the Department of Homeland Security would coordinate their work on these crimes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

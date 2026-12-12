@@ -1,0 +1,20 @@
+{
+ "headline": "House-passed bill would extend whistleblower protections to workers on older HUD contracts and grants signed before 2013.",
+ "what_it_does": "Current law protects workers at federal contractors and grant recipients from being fired, demoted, or treated unfairly for reporting certain misconduct involving federal contracts, grants, or funds to Congress or other proper officials. Right now, that protection covers only contracts and grants signed or changed after the law took effect in 2013. This bill would apply those protections to all contracts and grants funded by the Department of Housing and Urban Development (HUD), no matter when they were signed. It passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Employees of companies and organizations working under older HUD contracts or grants",
+   "how": "They would gain legal protection from being fired, demoted, or treated unfairly for reporting misconduct, even if their employer's HUD contract or grant was signed before 2013."
+  },
+  {
+   "group": "HUD contractors and grant recipients with pre-2013 agreements",
+   "how": "They would be barred from punishing workers who report misconduct involving HUD contracts, grants, or funds."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,20 @@
+{
+ "headline": "Pending resolution would cancel a Department of Veterans Affairs rule on reproductive health services; the Senate voted 48-50 against taking it up.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn a Department of Veterans Affairs (VA) rule titled \"Reproductive Health Services.\" If it became law, the rule would have no legal effect. The VA also could not issue a substantially similar rule later unless Congress passed a new law allowing it. The source material does not describe what the VA rule itself says.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who get health care through the VA",
+   "how": "The reproductive health services available to them would follow whatever rules applied before this VA rule, since the rule would be canceled."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would lose this rule and could not issue a substantially similar one without new action by Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

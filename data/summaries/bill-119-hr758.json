@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the Postal Service to track and publicly report deaths and injuries from crashes involving mail vehicles.",
+ "what_it_does": "The U.S. Postal Service would have to write rules for collecting, tracking, and publicly reporting deaths and injuries from traffic crashes involving vehicles that carry mail. Postal employees and contractors would have to report any such crash that causes injury or death within three days. The Postal Service would keep an internal database of these crashes and publish a yearly public report summarizing the injuries and deaths.",
+ "who_it_affects": [
+  {
+   "group": "Postal Service employees who drive or ride in mail vehicles",
+   "how": "They would have to report any crash involving a mail vehicle that results in injury or death within three days."
+  },
+  {
+   "group": "Private contractors that transport mail for the Postal Service",
+   "how": "They would face the same three-day reporting requirement for crashes causing injury or death."
+  },
+  {
+   "group": "U.S. Postal Service",
+   "how": "It would have to issue new rules, keep a crash database, and publish an annual public report on related deaths and injuries."
+  },
+  {
+   "group": "Drivers, pedestrians, and others involved in crashes with mail vehicles",
+   "how": "Injuries and deaths from these crashes would be tracked and included in public summaries."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

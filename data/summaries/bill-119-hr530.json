@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would have the VA fund an independent study of cancer rates and cancer deaths among veterans who flew as military aircrew.",
+ "what_it_does": "The bill would require the Department of Veterans Affairs (VA) to make an agreement with the National Academies of Sciences, Engineering, and Medicine. The National Academies would study how common cancer is, and how often it causes death, among veterans who served on active duty as aircrew members. The study would focus on those who regularly flew in fixed-wing aircraft, such as airplanes rather than helicopters. The findings would be shared in a report. The bill has passed the House but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who served as military aircrew on fixed-wing aircraft",
+   "how": "Their cancer rates and cancer deaths would be studied and reported on."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would have to arrange and pay for the study through an agreement with the National Academies."
+  },
+  {
+   "group": "National Academies of Sciences, Engineering, and Medicine",
+   "how": "The organization would carry out the study and write the report."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

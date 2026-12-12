@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would let Congress cancel several late-term federal rules at once with a single vote.",
+ "what_it_does": "This bill would let Congress reject multiple federal regulations in one joint resolution, if those rules were sent to Congress for review during part of a President's final year in office. Under current law, the Congressional Review Act lets Congress overturn rules issued near the end of a Congress, but each resolution can cancel only one rule. This bill would remove that one-rule limit for these late-term rules.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress",
+   "how": "They would be able to vote to overturn a group of late-term regulations together instead of one at a time."
+  },
+  {
+   "group": "Federal agencies",
+   "how": "Rules they finalize near the end of a President's term would be easier for Congress to cancel as a group."
+  },
+  {
+   "group": "Businesses, workers, and other people covered by new federal regulations",
+   "how": "Rules issued late in a President's term that affect them could be overturned in bulk, changing which rules they must follow."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

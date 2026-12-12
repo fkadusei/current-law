@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would shield certain states and areas from Clean Air Act penalties when air pollution comes from sources outside their control.",
+ "what_it_does": "The bill would change the Clean Air Act so that areas with the worst ozone or particle pollution would not face sanctions or fees if the state shows it would have met air quality standards except for pollution it cannot control, such as wildfire smoke. States would have to renew this showing at least every five years to keep the exemption. Areas also could not be labeled as failing a new or updated air quality standard if the state shows the problem comes from pollution originating in another country. Pollution from other countries could count even if it is caused by human activity, not just natural sources.",
+ "who_it_affects": [
+  {
+   "group": "State and local air quality agencies",
+   "how": "They could avoid federal sanctions and fees by showing that outside pollution, such as wildfire smoke or pollution from other countries, kept them from meeting standards."
+  },
+  {
+   "group": "Businesses in areas with severe ozone or serious particle pollution",
+   "how": "Pollution-related fees and sanctions tied to their area's failure to meet standards could be lifted if the state qualifies for the exemption."
+  },
+  {
+   "group": "Residents of areas near national borders or affected by wildfire smoke",
+   "how": "Their areas would be less likely to be officially labeled as failing air quality standards when the pollution comes from outside sources."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "It would review state claims about outside pollution and could not label certain areas as failing new standards when those claims are shown."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

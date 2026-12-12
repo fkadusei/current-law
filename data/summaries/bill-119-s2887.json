@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would make the roughly 2,400-mile Route 66 from Chicago to Santa Monica a National Historic Trail run by the Interior Department.",
+ "what_it_does": "This bill would officially name the old Route 66, about 2,400 miles from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The Department of the Interior would manage the trail in a way that keeps its unique, quirky character. Interior would have to consult with affected Indian tribes before doing anything that would have major direct effects on them. Interior could not use eminent domain to take private land for the trail.",
+ "who_it_affects": [
+  {
+   "group": "Communities and businesses along Route 66 in states from Illinois to California",
+   "how": "The road through their area would become part of a federally recognized National Historic Trail managed by the Interior Department."
+  },
+  {
+   "group": "Indian tribes along the route",
+   "how": "Interior would have to consult with them before taking actions that would have substantial direct impacts on them."
+  },
+  {
+   "group": "Private landowners near the route",
+   "how": "The government could not use eminent domain or condemnation to take their property for the trail."
+  },
+  {
+   "group": "Department of the Interior",
+   "how": "It would take on the job of managing the trail while preserving its distinctive character."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

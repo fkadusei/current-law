@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the Tennessee Valley Authority's board to hold at least four public meetings a year with advance notice.",
+ "what_it_does": "This bill would add a new duty for the Tennessee Valley Authority (TVA) Board of Directors: holding public meetings at least four times each year. The board would have to give public notice at least six days before each meeting, unless the meeting is labeled an emergency. TVA is a federally owned power company that sells electricity and manages flood control, river navigation, and land along the Tennessee River system. The bill has passed the House but is still waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "TVA Board of Directors",
+   "how": "The board would have to hold at least four public meetings each year and give at least six days' notice for non-emergency meetings."
+  },
+  {
+   "group": "People and businesses that get electricity from TVA in Alabama, Georgia, Kentucky, Mississippi, North Carolina, Tennessee, and Virginia",
+   "how": "They would have regular, announced chances to attend or follow board meetings of the utility that supplies their power."
+  },
+  {
+   "group": "Communities along the Tennessee River system",
+   "how": "They would get advance notice of board meetings where decisions about flood control, navigation, and land management may be discussed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

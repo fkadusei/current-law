@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require a federal study on whether low-orbit satellite internet could be used in Appalachian broadband projects.",
+ "what_it_does": "The bill would require the Government Accountability Office (GAO), a congressional watchdog agency, to study whether the Appalachian Regional Commission can include low-orbit satellites in its broadband projects. The study would look at how much capacity satellite internet offers and whether it is cost-effective for businesses and economic development. GAO would then report its findings to Congress. The bill would not itself fund or start any new internet projects.",
+ "who_it_affects": [
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to carry out the study and report the results to Congress."
+  },
+  {
+   "group": "Appalachian Regional Commission",
+   "how": "Its ability to use low-orbit satellites in broadband projects would be reviewed, which could shape future project choices."
+  },
+  {
+   "group": "Businesses and communities in the Appalachian region",
+   "how": "They would not see direct changes, but the study could inform future decisions about how internet service is brought to the area."
+  },
+  {
+   "group": "Satellite internet providers",
+   "how": "Their service's capacity and cost would be examined as an option for Appalachian broadband projects."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

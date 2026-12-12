@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would put NOAA's wildfire weather services into law and create new fire forecasting programs and an on-site meteorologist service.",
+ "what_it_does": "The bill would give legal backing to NOAA's existing wildfire weather services and require a coordinated program covering wildfires, smoke, and flooding and debris after fires. NOAA would set up a testing site for new tools, including drones for data collection, review its data gaps each year, and update its main surface weather network and wildfire risk rating system as needed. It would create an Incident Meteorologist Service in the National Weather Service to send forecasters on-site before, during, and after major weather events. It would also exempt certain federal wildland fire workers and meteorologists from some limits on extra pay.",
+ "who_it_affects": [
+  {
+   "group": "Federal wildland firefighters and fire management officials",
+   "how": "They would be exempt from certain caps on premium pay, such as overtime-related pay limits."
+  },
+  {
+   "group": "Incident meteorologists and incident management teams",
+   "how": "They would also be exempt from some premium pay limits and would be part of a new on-site weather service."
+  },
+  {
+   "group": "People living in wildfire-prone areas",
+   "how": "They could get more fire, smoke, and post-fire flood forecasts and information through a new online presence run by NOAA."
+  },
+  {
+   "group": "NOAA and the National Weather Service",
+   "how": "They would have to run new programs, do yearly reviews after fire season, and update weather and fire risk systems."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to study and report on how the fire weather program is carried out."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

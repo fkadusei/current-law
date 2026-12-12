@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would bar people convicted of certain fraud felonies involving federal money from getting federal contracts or grants for three years.",
+ "what_it_does": "If it became law, people convicted of certain fraud-related felonies tied to federal contracts, grants, loans, or other aid would be added to the government's exclusion list in the System for Award Management. Federal agencies, including the Army, Navy, and Air Force, could not give them contracts, grants, or other financial help for three years. Covered crimes would include things like aggravated identity theft, mail or computer fraud, and embezzlement. Agencies could grant exemptions but would have to tell Congress, and the Justice Department would have to notify the General Services Administration of convictions and issue guidance.",
+ "who_it_affects": [
+  {
+   "group": "People convicted of fraud-related felonies involving federal contracts, grants, or loans",
+   "how": "They would be blocked from receiving federal contracts, grants, cooperative agreements, or other financial assistance for three years."
+  },
+  {
+   "group": "Federal agencies, including the military departments",
+   "how": "They would be barred from awarding money to listed individuals unless they grant an exemption and report it to Congress."
+  },
+  {
+   "group": "Department of Justice",
+   "how": "It would have to promptly tell the General Services Administration about qualifying convictions and issue guidance on carrying out the law."
+  },
+  {
+   "group": "General Services Administration",
+   "how": "It would have to add convicted individuals to the exclusion list in the System for Award Management."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would make a federal council try other options before putting a large nonbank financial company under Federal Reserve supervision.",
+ "what_it_does": "The Financial Stability Oversight Council can decide that a large U.S. nonbank financial company, such as an insurer or investment firm, should be supervised by the Federal Reserve and follow stricter safety rules. This bill would require the council to first find that certain other actions would not reduce the risk the company may pose to U.S. financial stability. Only after that finding could it move the company under Federal Reserve supervision.",
+ "who_it_affects": [
+  {
+   "group": "Large nonbank financial companies, such as insurers, asset managers, and other non-bank firms",
+   "how": "They would face an added step before they could be placed under Federal Reserve supervision and stricter safety standards."
+  },
+  {
+   "group": "Financial Stability Oversight Council",
+   "how": "It would have to show that other actions would not reduce a company's risk before deciding the company should be supervised by the Federal Reserve."
+  },
+  {
+   "group": "Federal Reserve Board",
+   "how": "It would take on supervision of a nonbank company only after the council made this extra finding."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

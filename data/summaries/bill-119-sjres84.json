@@ -1,0 +1,24 @@
+{
+ "headline": "Senate resolution would cancel a federal rule on Affordable Care Act health insurance marketplaces; a vote to take it up failed 47-52.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn a rule from the Centers for Medicare & Medicaid Services called \"Marketplace Integrity and Affordability.\" That rule covers the Affordable Care Act marketplaces, where people shop for health insurance. If the resolution became law, the rule would have no legal effect, and the agency could not issue a substantially similar rule without new approval from Congress. No official summary is available, so the specific changes the rule makes are not described here.",
+ "who_it_affects": [
+  {
+   "group": "People who buy health insurance through Affordable Care Act marketplaces",
+   "how": "The marketplace rules they follow would go back to how they were before this rule, if the resolution became law."
+  },
+  {
+   "group": "Insurance companies that sell plans on the marketplaces",
+   "how": "They would no longer have to follow the requirements in this rule."
+  },
+  {
+   "group": "Centers for Medicare & Medicaid Services",
+   "how": "The agency would lose this rule and could not issue a substantially similar one without Congress's approval."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

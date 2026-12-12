@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the Postal Service to give 74 specific US communities their own unique ZIP Codes.",
+ "what_it_does": "If it became law, this bill would require the US Postal Service to assign a single, unique ZIP Code to each of 74 listed communities. Many of these places now share a ZIP Code with nearby towns. The list includes communities in states such as California, Colorado, Florida, Indiana, New York, Texas, and Wisconsin, plus Louisiana State University in Baton Rouge. This summary is based on the version first introduced in the House, and the version that passed the House may differ.",
+ "who_it_affects": [
+  {
+   "group": "Residents of the 74 listed communities",
+   "how": "Their mailing addresses would use a ZIP Code that belongs only to their own community instead of one shared with neighboring areas."
+  },
+  {
+   "group": "Businesses located in the listed communities",
+   "how": "They would likely need to update their mailing addresses, records, and materials to use the new ZIP Code."
+  },
+  {
+   "group": "US Postal Service",
+   "how": "It would be required to create and assign the new ZIP Codes for each listed community."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

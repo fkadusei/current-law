@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have the FAA study how drones flying near wildfires on public lands interfere with firefighting and report to Congress.",
+ "what_it_does": "The Federal Aviation Administration (FAA) would study drone flights into airspace closed by temporary flight restrictions because of wildfires on land managed by the Departments of Agriculture or the Interior. The study would count how many times over the last five years drones got in the way of firefighting and estimate the effects of each case. It would also look at whether counter-drone systems and educational materials could help prevent these incursions. The FAA would then report its findings and any recommendations to Congress.",
+ "who_it_affects": [
+  {
+   "group": "Wildfire firefighters and aerial firefighting crews",
+   "how": "Their experiences with drones interfering in firefighting on public lands would be studied and counted."
+  },
+  {
+   "group": "Drone operators, including hobbyists",
+   "how": "The study could lead to recommendations on counter-drone systems or education aimed at keeping drones out of wildfire airspace, though the bill itself would not set new rules."
+  },
+  {
+   "group": "Federal Aviation Administration",
+   "how": "The agency would have to carry out the study and send a report to Congress."
+  },
+  {
+   "group": "Departments of Agriculture and the Interior",
+   "how": "Wildfires on the public lands they manage would be the focus of the study."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

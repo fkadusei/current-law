@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would bar the National Science Foundation from removing ocean monitoring instruments until it completes a full review.",
+ "what_it_does": "The bill would stop the National Science Foundation (NSF) from using federal money to shut down or scale back Ocean Observatories Initiative (OOI) instruments until it finishes a thorough review of the program. These underwater instruments collect physical, chemical, geological, and biological data about the ocean. The review would have to include input from scientists and coastal communities. Until the review is done, NSF would have to keep OOI running fully, including monitoring in states where instruments have already been removed, after NSF announced in May 2026 that it would pull equipment from four of its five active arrays.",
+ "who_it_affects": [
+  {
+   "group": "National Science Foundation",
+   "how": "It would have to keep the ocean observatory program fully running and complete a review with public input before removing or cutting back instruments."
+  },
+  {
+   "group": "Ocean and climate scientists",
+   "how": "They would keep access to ongoing ocean data from OOI instruments and would be consulted in the review."
+  },
+  {
+   "group": "Coastal communities in Oregon, Washington, Alaska, and North Carolina",
+   "how": "Ocean monitoring off their coasts would continue, and they would have a chance to weigh in before any instruments are removed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would add a field to the national missing persons database showing whether a person was last seen on federal land or U.S. waters.",
+ "what_it_does": "The bill would require the National Institute of Justice to add a new data field to the National Missing and Unidentified Persons System (NamUs). The field would record whether a missing person's last known location was on federal land or in U.S. territorial waters. NamUs is a national database and resource center for missing persons cases and unidentified or unclaimed remains.",
+ "who_it_affects": [
+  {
+   "group": "Families of missing people",
+   "how": "Records of their loved ones' cases in NamUs would include whether the person was last known to be on federal land or in U.S. waters."
+  },
+  {
+   "group": "Law enforcement agencies and investigators who use NamUs",
+   "how": "They would have a new piece of location information to enter and search when handling missing persons cases."
+  },
+  {
+   "group": "National Institute of Justice",
+   "how": "It would be required to add and maintain the new data field in the NamUs system."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

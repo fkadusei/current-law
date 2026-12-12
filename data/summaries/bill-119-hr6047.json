@@ -1,0 +1,32 @@
+{
+ "headline": "Pending House-passed bill would add a monthly payment for severely disabled veterans, raise survivor benefits, and widen VA home loan access for Guard and reserve members.",
+ "what_it_does": "The bill would create an extra $833.33 monthly allowance for veterans who already get aid and attendance payments because of service-connected disabilities or traumatic brain injury. It would raise dependency and indemnity compensation (DIC) for survivors by an extra 1% at the next cost-of-living adjustment and an extra 0.5% at the one after. It would let more National Guard and reserve members qualify for VA home loans, including after 14 days of active duty (with an added fee), and would raise some VA loan fees. It would also extend certain loan fee rates and a limit on pensions for some hospitalized or institutionalized veterans through September 30, 2036.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who receive aid and attendance payments for service-connected disabilities or traumatic brain injury",
+   "how": "They would get an extra $833.33 each month."
+  },
+  {
+   "group": "Surviving family members who receive dependency and indemnity compensation (DIC)",
+   "how": "Their monthly payments would rise by an extra 1% and then an extra 0.5% over the next two cost-of-living adjustments."
+  },
+  {
+   "group": "National Guard and reserve members",
+   "how": "More of them would qualify for VA home loans, with annual training counting as active duty and eligibility possible after 14 days of active duty for an added fee."
+  },
+  {
+   "group": "Veterans who refinance or take over (assume) a VA home loan",
+   "how": "They would pay higher fees for certain refinancing loans and loan assumptions."
+  },
+  {
+   "group": "Veterans receiving a VA pension while hospitalized or in an institution",
+   "how": "The existing limit on their pension amounts would continue through September 30, 2036."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the loan fee rates and pension limit would be extended through September 30, 2036, and the DIC increases would apply at the next two cost-of-living adjustments.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

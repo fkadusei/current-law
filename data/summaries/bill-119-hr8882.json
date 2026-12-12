@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the Justice Department and FTC to report every two years on how antitrust enforcement protects small businesses.",
+ "what_it_does": "The Department of Justice and the Federal Trade Commission would each report every two years to the Small Business Administration on how their antitrust enforcement has promoted competition and discouraged business practices that harm small businesses. The reports would include the number of antitrust inquiries, investigations, and enforcement actions. The Small Business Administration would then summarize these reports for Congress and could recommend actions. The bill would also replace an existing requirement that the President report each year to Congress on the role of small businesses in each industry.",
+ "who_it_affects": [
+  {
+   "group": "Department of Justice and Federal Trade Commission",
+   "how": "They would have to prepare reports every two years on how their antitrust work affects small businesses, including counts of inquiries, investigations, and enforcement actions."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "It would have to summarize the two agencies' reports for Congress and include recommendations where appropriate."
+  },
+  {
+   "group": "Small businesses",
+   "how": "Government reporting on how antitrust enforcement affects them would replace the current yearly presidential report on small businesses by industry."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive the Small Business Administration's summary of antitrust enforcement instead of the President's annual industry-by-industry small business report."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

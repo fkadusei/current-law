@@ -1,0 +1,28 @@
+{
+ "headline": "Resolution would cancel EPA's approval of California's expanded pollution rules for ocean-going ships docked at its ports.",
+ "what_it_does": "This resolution would use the Congressional Review Act to cancel an EPA decision that let California update its rule on pollution from ocean-going ships while they are docked (\"at berth\"). California's update expanded requirements to cut emissions from ships' auxiliary engines to more types of vessels. If this becomes law, the EPA approval would have no effect, so California could not enforce those expanded requirements under that approval. The bill has passed both chambers but is not yet law.",
+ "who_it_affects": [
+  {
+   "group": "Owners and operators of ocean-going ships that dock at California ports",
+   "how": "Additional categories of vessels would no longer have to meet California's expanded at-berth emissions-reduction requirements under the canceled approval."
+  },
+  {
+   "group": "California Air Resources Board (CARB)",
+   "how": "CARB would lose the EPA authorization it needs to enforce its amended at-berth ship pollution rule."
+  },
+  {
+   "group": "California ports and terminal operators",
+   "how": "They could see changes in what emissions-control steps are required for ships docking at their facilities."
+  },
+  {
+   "group": "People living near California ports",
+   "how": "The expanded limits on ship engine pollution near their communities would not take effect under this approval."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

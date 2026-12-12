@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require federal workers who handle grants and program money to take anti-fraud training every two years.",
+ "what_it_does": "The bill would have the Office of Management and Budget and the Treasury Department set up a required training program on preventing fraud and improper payments. Federal employees who oversee federal programs or financial assistance would have to complete it every two years, and the Office of Personnel Management would track completion. Treasury would also offer the training and related help to state, local, and tribal governments, and agencies could require completion as a condition of getting a federal grant or award. Treasury and OMB would report to Congress on how the program is working within two years.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees who manage grants, payments, audits, or federal programs",
+   "how": "They would have to complete anti-fraud and improper payment training every two years."
+  },
+  {
+   "group": "State, local, and tribal government employees who run federally funded programs",
+   "how": "They could receive the training and technical help from Treasury, and might need to complete it if an agency makes it a grant condition."
+  },
+  {
+   "group": "Organizations and governments that receive federal grants or awards",
+   "how": "Federal agencies could require completion of the training as a condition of receiving the money."
+  },
+  {
+   "group": "Federal agencies, OMB, Treasury, and the Office of Personnel Management",
+   "how": "They would have to create, run, track, and report on the training program."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, Treasury and OMB would have to report to Congress within two years.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would let the President sanction foreign adversary companies that steal US trade secrets or break US export rules.",
+ "what_it_does": "The bill would let the President block visas and freeze US-based property of companies or groups tied to foreign adversaries, such as China, Russia, Iran, North Korea, Cuba, and Venezuela's Maduro government. Sanctions could target those that knowingly steal trade secrets owned by US persons, help an adversary's national security agencies, or break US export control laws. It would also narrow some exceptions to the President's emergency economic powers under the International Emergency Economic Powers Act (IEEPA). For example, those exceptions would no longer protect bulk sensitive personal data or source code used in connected software apps.",
+ "who_it_affects": [
+  {
+   "group": "Companies and groups linked to China, Russia, Iran, North Korea, Cuba, or Venezuela's Maduro government",
+   "how": "They could face visa bans and have their property in the US frozen if found to engage in trade secret theft, support for adversary security agencies, or export control violations."
+  },
+  {
+   "group": "US businesses and other US owners of trade secrets",
+   "how": "The government would gain a new tool to punish foreign adversary entities that steal their trade secrets or private business information."
+  },
+  {
+   "group": "Software and app companies that handle personal data or source code",
+   "how": "Transfers of bulk sensitive personal data or source code used in connected apps could be restricted under emergency economic powers that previously exempted information and communications."
+  },
+  {
+   "group": "People and businesses that trade information materials or travel internationally",
+   "how": "Imports and exports of information materials and some travel-related transactions could be restricted during a declared national emergency if the President decides they would seriously harm the emergency response."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

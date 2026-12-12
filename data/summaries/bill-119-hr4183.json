@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would fund the Federal Maritime Commission through 2029 and expand its oversight of ocean carriers tied to certain foreign countries.",
+ "what_it_does": "This bill would keep the Federal Maritime Commission, which oversees international ocean shipping, authorized through fiscal year 2029. It would widen which shipping companies count as \"controlled carriers\" facing extra oversight to include those linked to companies based in nonmarket economy countries or countries watched by the U.S. Trade Representative. It would require the commission to investigate complaints about unfair competition by online shipping exchanges and report yearly on unfair trade practices. It would also create two new advisory committees and limit when the commission can release information from enforcement investigations.",
+ "who_it_affects": [
+  {
+   "group": "Ocean shipping companies tied to certain foreign countries",
+   "how": "Carriers legally or financially linked to companies in nonmarket economy countries or countries monitored by the U.S. Trade Representative would face extra regulatory oversight as controlled carriers."
+  },
+  {
+   "group": "Online shipping exchanges",
+   "how": "These platforms that connect businesses with carriers could face commission investigations if someone complains about anticompetitive practices."
+  },
+  {
+   "group": "Businesses that ship goods overseas",
+   "how": "They could file complaints about shipping exchanges, and shipper representatives would keep advising the commission alongside new port and carrier committees."
+  },
+  {
+   "group": "Port and marine terminal operators",
+   "how": "They would gain a new National Port Advisory Committee, and terminal operators' unfair trade practices would be covered in yearly commission reports."
+  },
+  {
+   "group": "Companies under commission enforcement investigation",
+   "how": "Information from investigations could only be released if the commission found it relevant to a legal or administrative case and approved release by majority vote."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if enacted, the commission's funding authorization would run through fiscal year 2029.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

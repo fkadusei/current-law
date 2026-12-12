@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the SBA to review the risk of its 504 small business loans every year and report the results.",
+ "what_it_does": "This bill would require the Small Business Administration (SBA) to study the risks of all loans it guarantees under the 504 loan program once a year. The 504 program helps small businesses get long-term, fixed-rate loans to buy land, buildings, equipment, and machinery. The SBA would have to report the results each year for the prior fiscal year, including what steps it took to reduce the risks it found. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small Business Administration",
+   "how": "The agency would have to do a yearly risk review of all 504 loans and report its findings and the steps it took to lower the risks."
+  },
+  {
+   "group": "Small businesses using or seeking 504 loans",
+   "how": "The loans they rely on to buy property and equipment would be reviewed for risk each year, though the summary does not describe any direct change to loan terms."
+  },
+  {
+   "group": "Lenders and development companies in the 504 program",
+   "how": "The 504 loans they help make would be part of the SBA's yearly risk review."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

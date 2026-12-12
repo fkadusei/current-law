@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would expand tax breaks for people who lose money to theft, scams, or non-disaster casualties, including from retirement accounts.",
+ "what_it_does": "The bill would let people deduct personal casualty and theft losses on their federal taxes even when the loss did not come from a declared disaster. People who lose money to fraud or scams could choose to claim the deduction in the year the loss happened instead of the year they found out, and would get at least one year after discovering the loss to claim a refund. If someone took money early out of a retirement plan because of a fraud-related theft, the 10% early withdrawal penalty would be waived. They would also have one year to put the money back. The bill passed the House and is now with the Senate Finance Committee.",
+ "who_it_affects": [
+  {
+   "group": "Victims of scams and fraud",
+   "how": "They could deduct their losses in the year the theft happened and would have more time to claim a tax refund for those losses."
+  },
+  {
+   "group": "People with personal property losses not tied to a declared disaster",
+   "how": "They could deduct losses from events like fires or accidents even if no federal or state disaster was declared."
+  },
+  {
+   "group": "People who withdrew retirement savings because of a fraud-related theft",
+   "how": "They would not owe the 10% early withdrawal penalty and would have one year after discovering the theft to repay the money."
+  },
+  {
+   "group": "Taxpayers seeking refunds for fraud losses",
+   "how": "Deadlines for refund claims would be extended and certain limits on refund amounts would be removed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

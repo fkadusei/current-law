@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would bar colleges that get federal student aid from boycotting Israel and add yearly certifications for certain federal grants.",
+ "what_it_does": "Colleges and universities that take part in federal student aid programs would not be allowed to boycott Israel. This means they could not take business actions meant to limit trade with Israel or with companies licensed, regulated, or organized under Israeli law, unless there is a valid business reason. Schools that receive or apply for Title VI funds, which pay for foreign language and international education programs, would have to certify each year that their students and faculty can join academic programs in Israel on the same terms as programs in other countries. They would also have to certify that students and faculty from Israeli colleges can join their programs on the same terms as people from other countries.",
+ "who_it_affects": [
+  {
+   "group": "Colleges and universities that take part in federal student aid programs",
+   "how": "They would be barred from business actions meant to limit trade with Israel or Israeli-regulated companies unless there is a valid business reason."
+  },
+  {
+   "group": "Colleges and universities that receive or apply for Title VI international education funds",
+   "how": "They would have to certify every year that Israel-related academic programs and exchanges are treated the same as those involving other countries."
+  },
+  {
+   "group": "Students and faculty at US colleges",
+   "how": "Schools getting Title VI funds would have to let them join academic programs in Israel on the same terms as programs elsewhere."
+  },
+  {
+   "group": "Students and faculty at colleges in Israel",
+   "how": "They would have to be allowed to join academic programs at US schools getting Title VI funds on the same terms as people from other countries."
+  },
+  {
+   "group": "Israeli businesses and companies regulated or organized under Israeli law",
+   "how": "US colleges in federal student aid programs could not cut business ties with them as part of a boycott without a valid business reason."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

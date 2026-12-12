@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would make it easier for small commercial airports to use state highway standards for runway and taxiway paving projects.",
+ "what_it_does": "Under current law, certain small commercial airports can use state highway standards instead of federal FAA standards for paving projects only if the FAA finds this won't hurt safety or shorten the pavement's life. This bill would drop the pavement-life requirement, so the FAA would only need to find that safety is not harmed after a state gives notice. The FAA would have six months to decide, and could extend that by six months at a time only if it notifies the state and explains why.",
+ "who_it_affects": [
+  {
+   "group": "Small commercial airports (2,500 to 10,000 passenger boardings a year) serving aircraft up to 60,000 pounds",
+   "how": "They would have an easier path to use state highway standards for federally funded airfield pavement projects."
+  },
+  {
+   "group": "State governments and transportation agencies",
+   "how": "They would be able to give notice to the FAA that these airports plan to use state standards and would get a decision within a set time frame."
+  },
+  {
+   "group": "Federal Aviation Administration",
+   "how": "It would have to approve state standards based only on safety and meet a six-month deadline, with explained extensions."
+  },
+  {
+   "group": "Contractors who build airport pavement",
+   "how": "They may work under state highway rules instead of federal rules on projects at these airports."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let gasoline with up to 15% ethanol (E15) be sold year-round nationwide, including during summer.",
+ "what_it_does": "This bill would change the Clean Air Act so that the summer fuel-volatility waiver that now covers gasoline with 10% ethanol would also cover gasoline with up to 15% ethanol. That would allow E15 to be sold all year, including during the summer ozone season. It would cancel existing state opt-outs from the waiver, though states could apply again after the law passes if they show it would increase air pollution. It would also direct the EPA to return Renewable Fuel Standard compliance credits to small refineries in certain cases.",
+ "who_it_affects": [
+  {
+   "group": "Drivers who buy gasoline",
+   "how": "They would be able to buy E15 gasoline during summer months, not just the rest of the year."
+  },
+  {
+   "group": "Gas station owners and fuel retailers",
+   "how": "They would be allowed to sell E15 year-round without the current summer limits."
+  },
+  {
+   "group": "Ethanol producers and corn farmers",
+   "how": "They could see more demand if E15 sales are allowed in summer."
+  },
+  {
+   "group": "State governments",
+   "how": "Existing state exclusions from the waiver would be canceled, but states could ask EPA to be excluded again by showing it would raise air pollution."
+  },
+  {
+   "group": "Small oil refineries",
+   "how": "The EPA would be directed to return renewable fuel compliance credits to them under certain circumstances."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

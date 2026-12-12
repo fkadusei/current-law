@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would treat all FDA-licensed biosimilar drugs as interchangeable with the brand-name biologics they copy.",
+ "what_it_does": "Biosimilars are biological products, such as drugs or vaccines, that are very similar to a brand-name biological product. This bill would remove the extra requirements biosimilars must now meet to be called \"interchangeable,\" so every licensed biosimilar would count as interchangeable with its brand-name product. That label lets pharmacists swap in the biosimilar when filling a prescription for the brand-name product, depending on state law. Existing exclusivity periods for the first interchangeable biosimilars licensed before the bill's enactment would be kept, so newer biosimilars of the same product would have to wait until those periods end.",
+ "who_it_affects": [
+  {
+   "group": "Makers of biosimilar drugs",
+   "how": "Their licensed products would be treated as interchangeable without extra studies, such as studies on the safety of switching between the biosimilar and the brand-name product."
+  },
+  {
+   "group": "Makers of brand-name biological drugs",
+   "how": "Pharmacists could more often substitute biosimilars for their products, where state law allows."
+  },
+  {
+   "group": "Companies holding first-interchangeable exclusivity",
+   "how": "Their exclusivity periods for products licensed before the bill's enactment would be kept, delaying interchangeable status for competing biosimilars of the same product."
+  },
+  {
+   "group": "Pharmacists",
+   "how": "They could substitute any licensed biosimilar for the brand-name product when filling prescriptions, depending on state law."
+  },
+  {
+   "group": "Patients who use biological drugs",
+   "how": "They could receive a biosimilar instead of the brand-name product at the pharmacy, depending on state law."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law: the change would take effect 60 days after enactment, and biosimilars already licensed would be deemed interchangeable on that date.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

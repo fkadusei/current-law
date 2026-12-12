@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require the SBA to move regional, district, or local offices out of places that limit cooperation with federal immigration authorities.",
+ "what_it_does": "If it became law, this bill would require the Small Business Administration (SBA) to move any regional, district, or local office within 60 days if the SBA publicly determines the office is in a \"sanctuary jurisdiction.\" The bill defines that as a state or local government that bars or limits officials from sharing a person's citizenship or immigration status with other government agencies, or from complying with certain Department of Homeland Security requests. The SBA also would not be allowed to open new offices in such places. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small Business Administration employees",
+   "how": "Staff at offices in places labeled sanctuary jurisdictions could see their office moved to a different location within 60 days."
+  },
+  {
+   "group": "Small business owners and entrepreneurs in sanctuary jurisdictions",
+   "how": "Their nearby SBA office could be relocated outside their city or state, which could change where they go for in-person help."
+  },
+  {
+   "group": "State and local governments with policies limiting immigration cooperation",
+   "how": "SBA offices in their areas would have to move out, and the SBA could not open new offices there."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if enacted, the SBA would have 60 days after determining an office is in a sanctuary jurisdiction to relocate it.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would let the U.S. Marshals help tribes find fugitives and missing children and let tribal police join regional fugitive task forces.",
+ "what_it_does": "If it became law, the U.S. Marshals Service would be allowed, when a tribe asks, to investigate people wanted under tribal warrants, both inside and outside the United States as directed by the Justice Department. The Marshals could also help tribal law enforcement agencies find and recover missing children when those agencies ask. Tribal law enforcement agencies would be allowed to join regional fugitive task forces, which now combine federal, state, and local police. The Justice Department would have to consult with tribes when setting up new task forces.",
+ "who_it_affects": [
+  {
+   "group": "Indian tribes and tribal law enforcement agencies",
+   "how": "They could ask the U.S. Marshals for help catching fugitives and finding missing children, and could join regional fugitive task forces."
+  },
+  {
+   "group": "People wanted on tribal warrants",
+   "how": "The U.S. Marshals could search for them, including outside tribal lands and outside the United States."
+  },
+  {
+   "group": "Missing children and their families in tribal communities",
+   "how": "The U.S. Marshals could help tribal police locate and recover missing children."
+  },
+  {
+   "group": "U.S. Marshals Service and the Justice Department",
+   "how": "They would gain authority to work on tribal fugitive cases, and the Justice Department would have to consult tribes when creating new task forces."
+  },
+  {
+   "group": "State and local police on regional fugitive task forces",
+   "how": "They would work alongside tribal law enforcement agencies that join these task forces."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

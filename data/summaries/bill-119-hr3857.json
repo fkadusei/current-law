@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would extend a federal snowpack forecasting program through 2031 and push for better snow measurement technology in western water planning.",
+ "what_it_does": "This bill would renew the Bureau of Reclamation's Snow Water Supply Forecasting Program through fiscal year 2031. The program works to improve snowpack measurements used to predict water supplies in certain western states. The bill would direct Reclamation to use, as much as practical, newer technologies that combine accurate, timely snowpack measurements with computer models when forecasting water supplies or setting water deliveries to federal water contractors. It would also shift the program's focus toward real-time forecasts that respond to changing weather, work in river basins where the data can guide water decisions, and helping program partners adopt the new tools.",
+ "who_it_affects": [
+  {
+   "group": "Federal water contractors in western states, such as farms, irrigation districts, and cities that buy water from Reclamation projects",
+   "how": "Their water allocations would be based on forecasts that draw more heavily on integrated snowpack measurement and modeling technology."
+  },
+  {
+   "group": "Bureau of Reclamation",
+   "how": "The agency would keep running the program through fiscal year 2031 and would have to emphasize newer snow measurement and modeling technologies."
+  },
+  {
+   "group": "Program partners that measure snowpack and forecast water supply",
+   "how": "They would get support to build their capacity to use and adapt to new measurement and forecasting tools."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the program would then be authorized through fiscal year 2031.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

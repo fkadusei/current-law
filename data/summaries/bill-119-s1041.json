@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would limit how many patents makers of biologic drugs can use to sue companies trying to sell cheaper biosimilar versions.",
+ "what_it_does": "This bill would cap the number of certain patents a maker of a biologic drug could raise in a lawsuit against a company seeking to sell a biosimilar version. The cap would apply only if the biosimilar maker follows steps in the existing FDA fast-track approval process, such as sharing information about its product. Limited patents would include those filed more than four years after the original drug was approved. Patents on certain ways of using the drug would not count toward the limit, and a court could raise the limit for good cause or if justice requires.",
+ "who_it_affects": [
+  {
+   "group": "Makers of brand-name biologic drugs",
+   "how": "They would face a limit on how many of certain patents they could assert when suing a biosimilar competitor."
+  },
+  {
+   "group": "Companies developing biosimilar drugs",
+   "how": "They could face fewer patent claims in lawsuits if they follow the required steps in the FDA approval process."
+  },
+  {
+   "group": "Patients who use biologic drugs",
+   "how": "Biosimilar versions, which are often sold as lower-cost alternatives, could face fewer patent lawsuits on the way to market."
+  },
+  {
+   "group": "Federal courts",
+   "how": "Judges in these patent cases would be able to raise the patent limit if there is good cause or justice requires it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

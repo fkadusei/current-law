@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let the FDA fine companies that break safety rules for donated human cells and tissue, and expand FDA education and reporting.",
+ "what_it_does": "The bill would allow civil fines for breaking FDA rules on who can donate human cells and tissue and how those products are made and shipped. It would require the FDA to hold public workshops, take written public comments, and report to Congress with recommendations on regulating these products. The FDA would also have to support education for health care workers about organ, tissue, and eye donation. For three years, it would post yearly information online about questions sent to its Tissue Reference Group and about registrations and inspections of makers of these products.",
+ "who_it_affects": [
+  {
+   "group": "Companies and tissue banks that collect, process, or distribute human cells and tissue",
+   "how": "They could face civil fines for breaking FDA rules on donor eligibility and good tissue practices."
+  },
+  {
+   "group": "Patients who receive donated human cell or tissue products",
+   "how": "The products they receive would be covered by rules that could be enforced with fines."
+  },
+  {
+   "group": "Doctors, nurses, and other health care professionals",
+   "how": "They would have access to new FDA-supported educational materials about organ, tissue, and eye donation."
+  },
+  {
+   "group": "Organ, tissue, and eye donors and their families",
+   "how": "Rules on donor eligibility could be enforced with fines, and health workers would get more donation education."
+  },
+  {
+   "group": "Food and Drug Administration",
+   "how": "It would have to run workshops, open a public comment docket, report to Congress, and post yearly data and guidance on its website."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

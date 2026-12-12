@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would create or adjust national historical parks and national historic landmarks; details are not yet summarized.",
+ "what_it_does": "Based on its title, this bill would set up new national historical parks or historic landmarks and change the boundaries of existing ones. No official summary is available yet, so the specific sites, land changes, and rules involved are not known from the source material. It passed the Senate and is waiting in the House.",
+ "who_it_affects": [
+  {
+   "group": "National Park Service",
+   "how": "The agency would likely manage any new or expanded park areas the bill creates."
+  },
+  {
+   "group": "Landowners and communities near affected sites",
+   "how": "Boundary changes could affect land next to or inside the named park areas, though specific places are not listed in the source."
+  },
+  {
+   "group": "Visitors to national parks and historic sites",
+   "how": "New or expanded sites could change which historic places are open to the public under federal management."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

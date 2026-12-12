@@ -1,0 +1,36 @@
+{
+ "headline": "Senate-passed bill would set Defense Department policies and spending limits for 2026, including troop levels, weapons purchases, and base construction.",
+ "what_it_does": "This bill would set policies and spending limits for the Defense Department, military construction, and Department of Energy nuclear security programs for fiscal year 2026. It would allow, but not actually provide, money for things like aircraft, ships, and missiles, and set how many active duty and reserve troops the military may have. It would also extend the Pacific Deterrence Initiative, require a strategy on new biotechnologies, and require the Navy to improve how private shipyards repair its ships. It would repeal several laws on diversity, equity, and inclusion within the Defense Department, including the Chief Diversity Officer position.",
+ "who_it_affects": [
+  {
+   "group": "Active duty and reserve service members",
+   "how": "The bill would set the number of troops each branch is allowed to have in fiscal year 2026."
+  },
+  {
+   "group": "Defense contractors and shipbuilders",
+   "how": "The bill would authorize purchases of aircraft, ships, and missiles and require new processes for Navy ship repairs done at private shipyards."
+  },
+  {
+   "group": "Communities near military bases",
+   "how": "The bill would approve specific military construction projects and extend approval for some projects from past years."
+  },
+  {
+   "group": "Defense Department diversity staff",
+   "how": "The bill would repeal laws on diversity, equity, and inclusion programs, including the job of Chief Diversity Officer."
+  },
+  {
+   "group": "US allies and partners in the Indo-Pacific region",
+   "how": "The bill would extend through fiscal year 2026 a program meant to strengthen US defense posture and readiness in that region."
+  },
+  {
+   "group": "Department of Energy nuclear security programs",
+   "how": "The bill would set policies and spending limits for these programs and for the Defense Nuclear Facilities Safety Board."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; its authorizations would cover fiscal year 2026 (October 1, 2025 through September 30, 2026).",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would cancel federal Energy Department energy-efficiency rules for manufactured homes and end its power to write similar rules.",
+ "what_it_does": "The bill would cancel a 2022 Department of Energy (DOE) rule that set energy-saving standards for manufactured homes. It would also take away DOE's power to issue similar rules in the future. Instead, DOE could only send recommendations to the Department of Housing and Urban Development (HUD) on changing energy standards for these homes. Those recommendations would have to meet criteria in the bill, including being based on whether the changes are cost-effective.",
+ "who_it_affects": [
+  {
+   "group": "Companies that build manufactured homes",
+   "how": "They would no longer have to meet the 2022 DOE energy-efficiency standards for the homes they build."
+  },
+  {
+   "group": "People who buy or live in manufactured homes",
+   "how": "The energy-efficiency requirements for new manufactured homes they buy would no longer come from DOE's 2022 rule, which could affect home prices and energy costs."
+  },
+  {
+   "group": "Department of Energy",
+   "how": "It would lose its authority to set energy standards for manufactured homes and could only make cost-based recommendations to HUD."
+  },
+  {
+   "group": "Department of Housing and Urban Development",
+   "how": "It would receive DOE's recommendations on revising energy standards for manufactured homes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

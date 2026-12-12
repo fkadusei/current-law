@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would have a federal agency help small network providers learn about and use open, mix-and-match wireless network technology.",
+ "what_it_does": "The bill would require the National Telecommunications and Information Administration (NTIA) to reach out to small communications network providers and give them technical help with Open RAN. Open RAN is a standard way of building wireless networks so equipment from different makers can work together. The NTIA would explain the benefits, uses, and challenges of Open RAN and similar open network designs. It would also help small providers take part in the Public Wireless Supply Chain Innovation Fund, a competitive grant program that pays for Open RAN development and use.",
+ "who_it_affects": [
+  {
+   "group": "Small communications network providers",
+   "how": "They would get outreach and technical help from NTIA about Open RAN and about applying to a related federal grant program."
+  },
+  {
+   "group": "National Telecommunications and Information Administration (NTIA)",
+   "how": "The agency would be required to carry out this outreach and technical assistance work."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would create a federal working group to study how terrorists and criminals use digital assets like cryptocurrency.",
+ "what_it_does": "The bill would set up the Independent Financial Technology Working Group to Combat Terrorism and Illicit Financing. The group would study and report on how terrorists and criminals use digital assets and other new technologies, and suggest ways to improve efforts against money laundering and terrorist financing. The Treasury Department would also have to report on how countries, groups, and terrorists might use digital assets to dodge sanctions and threaten U.S. national security, and lay out a plan to prevent it. The working group would end four years after the bill becomes law, or once it finishes ongoing work, whichever is later.",
+ "who_it_affects": [
+  {
+   "group": "Department of the Treasury",
+   "how": "It would have to write a report on sanctions evasion using digital assets and describe a strategy to stop it."
+  },
+  {
+   "group": "Federal agencies that fight terrorism and financial crime",
+   "how": "They would take part in or receive findings from a new working group focused on digital assets and illegal financing."
+  },
+  {
+   "group": "Cryptocurrency and financial technology companies",
+   "how": "Their products and services would be studied, and the working group's proposals could shape future anti-money laundering rules."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the working group would end four years after enactment or when its ongoing work is done, whichever is later.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

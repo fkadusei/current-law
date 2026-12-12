@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would place the Smithsonian American Women's History Museum on the National Mall and set rules for its focus and exhibits.",
+ "what_it_does": "The bill would put the planned Smithsonian American Women's History Museum on the South Monument site, the empty land across the National Mall from the African American history museum, unless the President picks another Mall site within 180 days. Control of the land would go to the Smithsonian, which would need approval from certain federal agencies, like the Commission of Fine Arts, to design and build it. The museum would focus on the history and experiences of biological women in the US and could not present any biological male as a female. Its advisory council would have to seek input from sources reflecting a range of political views.",
+ "who_it_affects": [
+  {
+   "group": "Smithsonian Institution and its Board of Regents",
+   "how": "They would get control of the museum site and would need federal approvals to design and build it, plus pay the costs of that approval process."
+  },
+  {
+   "group": "Federal design and planning agencies, such as the Commission of Fine Arts",
+   "how": "They would review and approve the museum's site and building plans, with the Smithsonian paying their review costs."
+  },
+  {
+   "group": "The President",
+   "how": "The President could choose a different site on the National Mall within 180 days after the bill became law."
+  },
+  {
+   "group": "Museum visitors",
+   "how": "Exhibits and programs would be limited to the history and experiences of biological women and shaped by advisers with a range of political views."
+  },
+  {
+   "group": "Transgender women",
+   "how": "The museum could not identify, describe, or depict them as female in its exhibits and programs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, the President would have 180 days after enactment to choose a different site.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

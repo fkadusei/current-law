@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would push utilities to use the highest-capacity power line wires to recover their costs through customers' electric bills.",
+ "what_it_does": "The bill would set rules for how federal regulators (the Federal Energy Regulatory Commission) review the cost of wires, called conductors, on certain interstate power lines. Regulators would presume that using a \"best-available\" conductor is a sound choice whose costs can be passed on to customers, and that using any other conductor is not. A best-available conductor would be one that carries the most power, wastes the least electricity, and limits sagging of the lines when running at full capacity. These rules would apply to new power line projects and to upgrades or replacements of existing lines.",
+ "who_it_affects": [
+  {
+   "group": "Public electric utilities that own interstate transmission lines",
+   "how": "They would face a presumption against recovering costs through rates unless they use the best-available conductor on new or upgraded lines."
+  },
+  {
+   "group": "People and businesses who pay electric bills",
+   "how": "Which power line costs can be included in their electric rates would depend partly on the type of conductor the utility chose."
+  },
+  {
+   "group": "Makers of power line conductors",
+   "how": "Utilities would have a stronger reason to buy the highest-capacity, most efficient conductors available on the market."
+  },
+  {
+   "group": "Federal Energy Regulatory Commission",
+   "how": "It would have to apply these presumptions when reviewing utility requests to recover transmission conductor costs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

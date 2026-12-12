@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would set care rules and criminal penalties for health workers when a baby is born alive after an attempted abortion.",
+ "what_it_does": "If it became law, health care practitioners present when a child is born alive after an abortion or attempted abortion would have to give the same care they would give any other baby born at the same stage of development, and make sure the baby is immediately admitted to a hospital. Health workers and other employees who know of a failure to provide that care would have to report it to law enforcement right away. Failing to provide the care or failing to report could bring a fine, up to five years in prison, or both, and intentionally killing or trying to kill such a child could be prosecuted as murder. The mother could not be criminally prosecuted under the bill and could sue health workers for violations.",
+ "who_it_affects": [
+  {
+   "group": "Doctors, nurses, and other health care practitioners involved in abortions",
+   "how": "They would be required to provide specific care and hospital admission for a baby born alive, and could face fines or up to five years in prison if they did not."
+  },
+  {
+   "group": "Employees at clinics and hospitals where abortions are performed",
+   "how": "They would have to report known failures to provide the required care to law enforcement, or face criminal penalties."
+  },
+  {
+   "group": "Women who have an abortion or attempted abortion that results in a live birth",
+   "how": "They could not be criminally prosecuted under the bill and could file a civil lawsuit against health workers who violate it."
+  },
+  {
+   "group": "Infants born alive after an abortion or attempted abortion",
+   "how": "They would be legally entitled to the same level of care as other newborns of the same gestational age, plus immediate hospital admission."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

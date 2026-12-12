@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let mutual funds leave out business development company costs when reporting certain fund fees.",
+ "what_it_does": "Investment funds such as mutual funds must list \"acquired fund fees and expenses\" in their fee table. This line shows the costs a fund pays indirectly when it invests in other funds. This bill would let these funds leave out the costs that come from investing in business development companies, which are firms that invest in small and mid-sized businesses. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Registered investment companies, such as mutual funds",
+   "how": "They would be allowed to exclude business development company costs from one line of their required fee table."
+  },
+  {
+   "group": "Business development companies",
+   "how": "Funds that invest in them would no longer have to count their expenses in that fee line, which could change how these investments look to funds."
+  },
+  {
+   "group": "People who invest in mutual funds and similar funds",
+   "how": "The fee table they see for funds holding business development companies could show a lower acquired-fund-fees number."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would renew several EPA water cleanup programs through 2031 and bar some funds from groups tied to foreign countries of concern.",
+ "what_it_does": "This bill would extend funding through fiscal year 2031 for several EPA water programs, including the Great Lakes Restoration Initiative, the Long Island Sound, Columbia River Basin, National Estuary, and BEACH Act programs. It would add the Mississippi Sound as a nationally important estuary, let beach grant money be used to track down pollution sources, and let federal agencies get San Francisco Estuary grants. It would block certain Clean Water Act funds from going to non-federal groups based in, or with agreements with, foreign countries of concern. It would also have the Government Accountability Office review EPA's regional water programs.",
+ "who_it_affects": [
+  {
+   "group": "States and local governments with public beaches",
+   "how": "They could use BEACH Act grants to find the specific sources of pollution in coastal waters near public beaches."
+  },
+  {
+   "group": "Communities and groups around the Mississippi Sound",
+   "how": "The area would become eligible for support under the National Estuary Program."
+  },
+  {
+   "group": "Communities and organizations in the Great Lakes, Long Island Sound, and Columbia River Basin regions",
+   "how": "Restoration programs serving these areas would be authorized to continue through fiscal year 2031."
+  },
+  {
+   "group": "Federal agencies in the San Francisco Bay area",
+   "how": "They would become eligible for grants under the San Francisco Estuary Partnership."
+  },
+  {
+   "group": "Non-federal organizations linked to foreign countries of concern",
+   "how": "They could not receive certain Clean Water Act program funds for fiscal years 2026 through 2031 if based in, organized under, or in agreements with those countries."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, the programs would be reauthorized through fiscal year 2031 and the foreign-entity funding ban would apply to fiscal years 2026 through 2031.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

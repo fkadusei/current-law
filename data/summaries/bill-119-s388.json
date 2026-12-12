@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would let state and local governments use either of the two newest building code editions when using FEMA predisaster mitigation funds.",
+ "what_it_does": "Right now, FEMA can give predisaster hazard mitigation money to state and local governments to put in place and enforce the latest published building codes. FEMA also generally considers whether a government has adopted those codes when deciding who gets this money. This bill would change the rule so that either the current edition or the one just before it would count.",
+ "who_it_affects": [
+  {
+   "group": "State and local governments",
+   "how": "They would be able to use FEMA predisaster mitigation money for building code work based on the previous edition of a code, not only the newest one."
+  },
+  {
+   "group": "State and local governments applying for FEMA predisaster mitigation grants",
+   "how": "FEMA would count adoption of either of the two most recent code editions when weighing their applications."
+  },
+  {
+   "group": "Federal Emergency Management Agency (FEMA)",
+   "how": "It would have to accept the two most recent editions of building codes, instead of only the latest, when awarding and reviewing this aid."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

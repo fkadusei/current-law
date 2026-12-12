@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let the NRC's reactor safety advisory committee skip reviewing some routine nuclear license applications and narrow its focus.",
+ "what_it_does": "If it became law, this bill would let the Nuclear Regulatory Commission's Advisory Committee on Reactor Safeguards decline to review certain license applications, such as for commercial nuclear power plants, medical uses, or research, when they raise no new or noteworthy issues. It would direct the committee to focus on issues tied to reactor design that are safety significant, new, and not already handled by the committee. The NRC would have to keep or change its policies so the committee acts efficiently and on time. Committee members would need to have a range of technical expertise related to the NRC's mission.",
+ "who_it_affects": [
+  {
+   "group": "Companies applying for NRC licenses, such as nuclear power plant operators and developers",
+   "how": "Applications without new or noteworthy issues could skip review by the advisory committee."
+  },
+  {
+   "group": "Hospitals and medical providers using nuclear materials for treatments like radiation therapy",
+   "how": "Their license applications could be passed over by the committee if they raise no new issues."
+  },
+  {
+   "group": "Researchers and industrial facilities that need NRC licenses",
+   "how": "Their routine applications could move forward without a committee review."
+  },
+  {
+   "group": "Members of the Advisory Committee on Reactor Safeguards",
+   "how": "The committee would focus on new, safety-significant reactor design issues, and its membership would need to reflect varied technical expertise."
+  },
+  {
+   "group": "Nuclear Regulatory Commission",
+   "how": "The agency would have to keep or update policies so the committee acts efficiently and on time."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

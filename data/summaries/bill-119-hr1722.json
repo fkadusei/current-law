@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require yearly public reports on federal projects running over five years late or $1 billion over budget.",
+ "what_it_does": "The White House Office of Management and Budget (OMB) would have to tell federal agencies to report each year on federally funded projects that are more than five years behind schedule or at least $1 billion over their original cost estimate. Agencies would describe each project, any changes to its scope, original and current completion dates and costs (adjusted for inflation), reasons for delays or cost increases, and any bonuses or incentive fees paid. OMB would send a yearly report to Congress and post it on its website, with a possible classified section for sensitive information.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies",
+   "how": "They would have to gather and submit detailed yearly information to OMB about major projects that are far behind schedule or over budget."
+  },
+  {
+   "group": "Office of Management and Budget",
+   "how": "It would have to issue guidance to agencies, collect their information, and send a yearly report to Congress that is also posted online."
+  },
+  {
+   "group": "Contractors on large federal projects",
+   "how": "Any bonuses, incentive fees, or awards they receive on delayed or over-budget projects, and the reasons for them, would be reported to Congress and the public."
+  },
+  {
+   "group": "Members of Congress and the public",
+   "how": "They would get a yearly public list of federal projects with major delays or cost overruns, along with explanations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

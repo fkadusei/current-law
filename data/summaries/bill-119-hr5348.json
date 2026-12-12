@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let children under 14 get a new Social Security number if their card was lost or stolen in the mail.",
+ "what_it_does": "If it became law, this bill would require the Social Security Administration to issue a new Social Security number to a child under age 14 when the child's Social Security card was lost or stolen while being mailed to the child. The bill has passed the House and is now waiting in the Senate Finance Committee.",
+ "who_it_affects": [
+  {
+   "group": "Children under 14 whose Social Security cards were lost or stolen in the mail",
+   "how": "They would be given a brand-new Social Security number instead of keeping the one on the missing card."
+  },
+  {
+   "group": "Parents and guardians of young children",
+   "how": "They could get a new number for their child if the child's card never arrived because it was lost or stolen in the mail."
+  },
+  {
+   "group": "Social Security Administration",
+   "how": "The agency would be required to issue new numbers to children in these cases."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

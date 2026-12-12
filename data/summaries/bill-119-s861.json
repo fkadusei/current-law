@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have FEMA build one shared application system so disaster survivors can apply for aid from multiple federal agencies at once.",
+ "what_it_does": "The bill would direct FEMA to create a single intake process and system for people applying for disaster aid from federal disaster assistance agencies. Where it fits, survivors could use one combined application instead of separate ones, check the status of their applications, and update their information as they recover. The system would also share information about other local recovery resources, let agencies contact survivors directly, and help detect waste, fraud, abuse, or discrimination. FEMA would have to update application questions within 30 days when another agency asks, and FEMA and the Government Accountability Office would report to Congress on progress.",
+ "who_it_affects": [
+  {
+   "group": "Disaster survivors seeking federal aid",
+   "how": "They could apply for several types of disaster assistance through one application and track and update it in one place."
+  },
+  {
+   "group": "FEMA",
+   "how": "It would have to build and run the shared system, make requested question updates within 30 days, and report and brief Congress on its progress."
+  },
+  {
+   "group": "Other federal agencies that provide disaster assistance",
+   "how": "They would use the shared system to receive applications and communicate directly with survivors, and could ask FEMA to change application questions."
+  },
+  {
+   "group": "State, local, and tribal governments",
+   "how": "They would coordinate with federal agencies so information about local recovery resources can be shared with survivors through the system."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

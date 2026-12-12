@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would create a NOAA pilot program to help buy invasive blue catfish caught in the Chesapeake Bay area for use in pet and animal feed.",
+ "what_it_does": "The bill would require the National Oceanic and Atmospheric Administration (NOAA) to set up a pilot program to help pay for blue catfish caught in the Chesapeake Bay Watershed, where they are considered invasive. NOAA would sign agreements with makers of pet food, animal feed, or fish-farm feed to buy blue catfish from watermen and seafood processors, and would set a minimum price per pound, with different prices for fillets and leftover parts. Before the program starts, NOAA would work with non-federal partners to estimate how many blue catfish live in the watershed and make the first estimate public.",
+ "who_it_affects": [
+  {
+   "group": "Chesapeake Bay watermen",
+   "how": "They would have a new buyer for the blue catfish they catch, at a minimum price per pound set by NOAA."
+  },
+  {
+   "group": "Seafood processors in the Chesapeake Bay region",
+   "how": "They could sell blue catfish fillets and byproducts through the program and give NOAA feedback on pricing."
+  },
+  {
+   "group": "Pet food, animal feed, and aquaculture feed manufacturers",
+   "how": "They could enter cooperative agreements with NOAA to buy blue catfish for their products."
+  },
+  {
+   "group": "Non-federal partners such as state agencies or research groups",
+   "how": "They could sign an agreement with NOAA to help count blue catfish in the watershed."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the pilot program could not begin until NOAA publishes its first blue catfish population estimate.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would bar members of Congress and their spouses and dependent children from buying stocks and require public notice before selling.",
+ "what_it_does": "Members of Congress, their spouses, and their dependent children would not be allowed to buy stocks or similar investments in publicly traded companies. Before selling such investments, the member would have to file a public notice 7 to 14 days ahead, which the House Clerk or Senate Secretary would post online. Some investments would be exempt, such as widely held investment funds and certain trusts. Breaking the rules would bring a fee of at least $2,000 or 10% of the trade's value, whichever is greater, plus any net gain from the trade, and a forced sale if the violation was a purchase.",
+ "who_it_affects": [
+  {
+   "group": "Members of Congress",
+   "how": "They would be barred from buying individual stocks and would have to publicly announce planned sales 7 to 14 days ahead, or pay fees for violations."
+  },
+  {
+   "group": "Spouses and dependent children of members of Congress",
+   "how": "They would face the same ban on buying stocks and the same advance-notice rule for sales, with some exceptions such as stock received as pay from their own employer or trades made for someone else."
+  },
+  {
+   "group": "Members of Congress who break the rules",
+   "how": "They would owe a fee of at least $2,000 or 10% of the trade value plus any net gain, and could not pay it with campaign donations or official office funds."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Would cancel an EPA rule that raised the summer limit on nitrogen oxide pollution from Indiana power plants.",
+ "what_it_does": "This resolution would use the Congressional Review Act to cancel an EPA rule issued on May 20, 2025. That rule increased the amount of nitrogen oxides (NOx), a type of air pollution, that power plants in Indiana are allowed to release from May through September, starting with 2024. If the rule is canceled, the higher limit set by that rule would no longer apply. The bill is pending; a Senate vote to begin debate on it failed 47-51 on September 16, 2025.",
+ "who_it_affects": [
+  {
+   "group": "Electric power plants in Indiana",
+   "how": "They would lose the higher summer NOx emission limits granted by the EPA rule."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "The agency's rule would be voided, and under the Congressional Review Act it generally could not issue a substantially similar rule without new approval from Congress."
+  },
+  {
+   "group": "People living in Indiana and in downwind states",
+   "how": "The amount of nitrogen oxide pollution allowed from Indiana power plants during summer months would be lower than under the EPA rule."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

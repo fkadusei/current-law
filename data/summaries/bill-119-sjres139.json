@@ -1,0 +1,24 @@
+{
+ "headline": "This resolution would cancel an EPA rule that rejected Colorado's plan for reducing regional haze, using the Congressional Review Act.",
+ "what_it_does": "This resolution would use the Congressional Review Act to overturn an Environmental Protection Agency (EPA) rule titled \"Air Plan Disapproval; Colorado; Regional Haze Plan for the Second Implementation Period.\" In that rule, the EPA disapproved Colorado's plan for reducing haze that affects visibility in places like national parks. If this resolution became law, the EPA rule would have no legal effect. The EPA also could not issue a substantially similar rule unless Congress later allowed it.",
+ "who_it_affects": [
+  {
+   "group": "Colorado state air quality regulators",
+   "how": "The EPA's disapproval of their regional haze plan would be canceled."
+  },
+  {
+   "group": "The Environmental Protection Agency",
+   "how": "The agency's rule would be voided, and it could not issue a substantially similar rule without new approval from Congress."
+  },
+  {
+   "group": "Facilities in Colorado covered by the state's haze plan",
+   "how": "The rules they must follow to reduce haze-causing air pollution could change depending on whether the EPA's disapproval stands."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

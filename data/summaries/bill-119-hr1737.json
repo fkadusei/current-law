@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require a federal study of an undersea internet cable linking the US mainland, US Virgin Islands, Ghana, and Nigeria.",
+ "what_it_does": "This bill would require the National Telecommunications and Information Administration, part of the Commerce Department, to send Congress a report on a possible undersea fiber optic cable. The cable would connect the mainland United States, the U.S. Virgin Islands, Ghana, and Nigeria. The report would look at the cable's value, cost, whether it could be built, and security concerns. It would also look at possibly building a data center and high-security cloud services facility in the U.S. Virgin Islands for certain national security communications. The bill would only require a study, not the building of a cable.",
+ "who_it_affects": [
+  {
+   "group": "National Telecommunications and Information Administration",
+   "how": "The agency would have to study the proposed cable and report its findings to Congress."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive a report to help them decide whether to pursue the cable project."
+  },
+  {
+   "group": "Residents of the U.S. Virgin Islands",
+   "how": "Their territory would be studied as a possible cable landing point and site for a secure data center."
+  },
+  {
+   "group": "National security agencies",
+   "how": "The report would weigh whether a Virgin Islands data center could serve certain national security communications."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

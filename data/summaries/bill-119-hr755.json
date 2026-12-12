@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require the U.S. Geological Survey's critical minerals list to include everything on the Energy Department's critical materials list.",
+ "what_it_does": "The bill would change the Energy Act of 2020 so that \"critical minerals\" also covers the critical materials named by the Department of Energy (DOE). Right now, DOE's list must include the U.S. Geological Survey (USGS) minerals list, but the USGS list does not have to include DOE's materials. Under this bill, the USGS would have to add any item DOE puts on its list within 45 days. Both agencies run efforts to keep supplies of these materials secure and reliable.",
+ "who_it_affects": [
+  {
+   "group": "U.S. Geological Survey",
+   "how": "It would have to add DOE's critical materials to its critical minerals list and update the list within 45 days of any DOE addition."
+  },
+  {
+   "group": "Department of Energy",
+   "how": "Its decisions about which materials are critical would automatically shape the USGS critical minerals list."
+  },
+  {
+   "group": "Mining and mineral processing companies",
+   "how": "Materials newly added to the USGS list could become part of federal efforts tied to critical minerals that affect their industry."
+  },
+  {
+   "group": "Energy-related manufacturers",
+   "how": "Materials they rely on that are on DOE's list would also be treated as critical minerals under federal law."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, USGS would have 45 days to update its list after each DOE addition.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

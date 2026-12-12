@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would write an industry definition of \"showerhead\" into federal water efficiency law and require the Energy Department to update its rules.",
+ "what_it_does": "The bill would set into law a definition of \"showerhead\" for federal water efficiency rules, using the definition from the American Society of Mechanical Engineers (ASME), an engineering standards group. The Department of Energy (DOE) would have to revise its existing regulations to match this definition. An April 2025 executive order told DOE to remove its own regulatory definition of showerhead, and this bill would put a replacement definition in law. The summary does not explain how the new definition would change water-flow limits in practice.",
+ "who_it_affects": [
+  {
+   "group": "Companies that make or sell showerheads",
+   "how": "They would follow federal water efficiency rules based on the ASME definition of a showerhead written into law."
+  },
+  {
+   "group": "People who buy showerheads for their homes",
+   "how": "The showerheads available to them would be covered by federal water rules under the new legal definition."
+  },
+  {
+   "group": "Department of Energy",
+   "how": "It would be required to revise its regulations to reflect the ASME definition."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

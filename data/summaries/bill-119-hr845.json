@@ -1,0 +1,36 @@
+{
+ "headline": "Pending bill would remove federal endangered species protections for gray wolves in the lower 48 states and block court challenges to that change.",
+ "what_it_does": "The bill would require the Department of the Interior to reissue a 2020 rule that took the gray wolf off the federal endangered and threatened species list in the lower 48 states. A federal court threw out that rule in 2022, which put the wolf's protections back in place. The Mexican wolf would stay protected. Courts would not be allowed to review the reissued rule.",
+ "who_it_affects": [
+  {
+   "group": "Ranchers and livestock owners",
+   "how": "Federal endangered species limits on how they respond to gray wolves near their animals would no longer apply, leaving wolf management mainly to states and tribes."
+  },
+  {
+   "group": "Pet owners in areas with wolves",
+   "how": "Federal protections that limit actions against gray wolves would be removed."
+  },
+  {
+   "group": "State and tribal wildlife agencies",
+   "how": "They would take over primary management of gray wolves, including decisions on hunting and population control."
+  },
+  {
+   "group": "Hunters and trappers",
+   "how": "Gray wolves could become open to hunting or trapping where state or tribal rules allow it."
+  },
+  {
+   "group": "Conservation and animal protection groups",
+   "how": "They would not be able to challenge the reissued rule in court."
+  },
+  {
+   "group": "People in areas with Mexican wolves",
+   "how": "Nothing would change for them, because the Mexican wolf subspecies would keep its endangered species protections."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would clarify which foreign talent recruitment programs are banned for researchers who get federal research money.",
+ "what_it_does": "Current law, from the 2022 CHIPS and Science Act, bars researchers who receive federal funds from joining \"malign foreign talent recruitment programs.\" These are programs where a foreign country pays or rewards researchers for things that create a conflict of interest or are not allowed, like sharing private information without permission. This bill would clarify that the ban covers programs sponsored by a \"foreign country of concern,\" such as China, Iran, North Korea, and Russia. It would also clarify that the pay or rewards can be direct or indirect.",
+ "who_it_affects": [
+  {
+   "group": "Researchers and scientists who receive federal research funding",
+   "how": "They would face clearer rules on which foreign-sponsored programs they cannot join, including programs that pay them indirectly."
+  },
+  {
+   "group": "Universities and research institutions that receive federal grants",
+   "how": "They would need to apply the clarified definition when checking whether their researchers follow the rules."
+  },
+  {
+   "group": "Federal agencies that fund research",
+   "how": "They would use the updated definition when enforcing the ban on these foreign recruitment programs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

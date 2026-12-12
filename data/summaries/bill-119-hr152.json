@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require FEMA to make disaster aid paperwork easier and study ways to speed up damage assessments after disasters.",
+ "what_it_does": "FEMA would have to study and plan ways to make information it collects from disaster aid applicants and grant recipients less burdensome, repetitive, and time-consuming. It would also have to plan for regularly collecting and reporting data on federal disaster aid given out. Within two years, FEMA would set up a regular working group to look for overlap in damage assessments, consider having one agency do them for all, and explore tools like drones to speed them up. FEMA would report its plans and findings to Congress and post the report publicly on its website.",
+ "who_it_affects": [
+  {
+   "group": "People and communities applying for federal disaster aid",
+   "how": "They could eventually face simpler and less repetitive paperwork if FEMA's plans are carried out."
+  },
+  {
+   "group": "State, local, and tribal governments and other disaster grant recipients",
+   "how": "FEMA would look for ways to cut duplicate information requests and speed up damage assessments that affect their aid."
+  },
+  {
+   "group": "Federal Emergency Management Agency (FEMA)",
+   "how": "It would have to conduct studies, write plans, run a working group, and deliver a public report and briefing to Congress."
+  },
+  {
+   "group": "Other federal agencies that assess disaster damage",
+   "how": "They could be studied for overlap, and the working group would consider whether one agency should handle assessments for all."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if it does, FEMA would have to convene the working group within two years of enactment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

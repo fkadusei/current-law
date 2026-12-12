@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would make permanent a VA program that lets states and private groups donate buildings and property to the VA.",
+ "what_it_does": "The bill would turn a Department of Veterans Affairs (VA) pilot program into a permanent one. Under this program, the VA may accept donated property or facilities from certain non-federal groups, such as state authorities or private entities. The bill would also remove the current limit on how many donations the VA may accept through the program. It has passed the House but is not law; it is now with the Senate Committee on Veterans' Affairs.",
+ "who_it_affects": [
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would be able to keep accepting donated property and facilities with no limit on the number of donations."
+  },
+  {
+   "group": "State and local authorities and private entities",
+   "how": "These groups would have an ongoing way to donate property or facilities to the VA."
+  },
+  {
+   "group": "Veterans who use VA facilities",
+   "how": "Veterans could be served in facilities that were donated through this program, though the bill does not list specific projects."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the program would become permanent starting December 16, 2026.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

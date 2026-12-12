@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would extend the federal Terrorism Risk Insurance Program through 2034 and raise the loss level needed for an attack to qualify starting in 2029.",
+ "what_it_does": "The bill would renew the Terrorism Risk Insurance Program through 2034. Under this program, the federal government covers part of the losses private insurers pay out on property and casualty insurance after a terrorist attack. Starting in 2029, the bill would raise the amount of insurance losses an event must cause before it can be certified under the program. It would also write into law the Treasury Department's duty to tell the public about how it decides whether an event counts as an act of terrorism under the program.",
+ "who_it_affects": [
+  {
+   "group": "Property and casualty insurance companies",
+   "how": "They would keep getting federal help covering part of their terrorism-related losses through 2034, though a higher loss level would be needed for an event to qualify starting in 2029."
+  },
+  {
+   "group": "Businesses and property owners that buy terrorism insurance coverage",
+   "how": "The insurance they buy against terrorism risk would continue to be backed in part by the federal program."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "It would keep running the program and would be required by law to publicly share information about how it decides whether an event is an act of terrorism."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the program would be extended through 2034, and the higher loss level for certification would begin in 2029.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

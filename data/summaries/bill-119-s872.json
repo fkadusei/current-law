@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would require federal agencies to post spending on \"other transaction agreements\" on the public USAspending.gov website.",
+ "what_it_does": "The bill would add other transaction agreements (OTAs), special contracts that skip many normal federal buying rules, to the spending that agencies must report on USAspending.gov. The Treasury Department would have to make sure OTA data flows to the website automatically and is shown in one central place. Treasury would also post a yearly report on how much federal award spending was not posted on the site and why. For 10 years, inspectors general at certain agencies would report to Congress and the public on the quality of their agency's spending data.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies that use other transaction agreements",
+   "how": "They would have to report OTA spending to USAspending.gov like they already do for grants, loans, and contracts."
+  },
+  {
+   "group": "Companies and organizations that receive OTA funding",
+   "how": "Details of their OTA awards would become publicly visible on USAspending.gov."
+  },
+  {
+   "group": "Department of the Treasury",
+   "how": "It would have to set up automatic OTA data reporting, a central view of that data, and a yearly report on unposted spending."
+  },
+  {
+   "group": "Agency inspectors general",
+   "how": "Certain offices would have to regularly review and publicly report on their agency's spending data for 10 years."
+  },
+  {
+   "group": "Members of the public, reporters, and researchers",
+   "how": "They would be able to see more federal spending data online, including OTA spending and amounts left unreported."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the inspector general reporting would run for 10 years after enactment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

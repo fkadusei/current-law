@@ -1,0 +1,36 @@
+{
+ "headline": "Pending bill would require federal agencies and intelligence agencies to review their software and make plans to manage it at lower cost.",
+ "what_it_does": "Federal agencies and intelligence agencies would have to do a full review of the software they pay for and use, including contracts, extra fees, and limits on how the software can be used. Each would then write a plan to combine software licenses, buy software more cost-effectively, and require approval before smaller offices within the agency use software licenses. These plans would go to the Office of Management and Budget (OMB) and Congress. OMB would recommend changes to government software buying within two years, and the Government Accountability Office (GAO) would report on how agencies manage software.",
+ "who_it_affects": [
+  {
+   "group": "Federal agencies",
+   "how": "They would have to review their software, write management plans, and send those plans to OMB and Congress."
+  },
+  {
+   "group": "Intelligence agencies",
+   "how": "They would face the same software review and planning requirements as other federal agencies."
+  },
+  {
+   "group": "Offices within federal agencies",
+   "how": "They would need approval before using software licenses held by their agency."
+  },
+  {
+   "group": "Office of Management and Budget",
+   "how": "It would have to give Congress recommendations on government software buying within two years of the bill becoming law."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to report on trends in how agencies manage software and compare practices across agencies."
+  },
+  {
+   "group": "Companies that sell software to the federal government",
+   "how": "Their contracts, fees, and usage limits would be reviewed, and agencies could combine or change how they buy licenses."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; OMB's recommendations would be due within two years after it becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

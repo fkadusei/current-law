@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would have NIST develop safety standards and best practices for screening custom-made DNA and RNA to prevent misuse.",
+ "what_it_does": "If it became law, this bill would require the National Institute of Standards and Technology (NIST) to do research supporting best practices and technical standards for making custom DNA and RNA, including how orders are screened, operational security, and how to check that providers meet the standards. NIST would have to bring together outside groups to set and update shared priorities and best practices for screening, and send Congress a summary of what the group finds. NIST would also work on risk management practices for engineering biology and biomanufacturing, including risks tied to artificial intelligence. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Companies that make and sell custom DNA and RNA",
+   "how": "They would be the main users of the screening and security best practices and standards NIST would develop, and could be invited to help shape them."
+  },
+  {
+   "group": "Biotech, drug, and agriculture researchers who order custom DNA or RNA",
+   "how": "Their orders could be screened under the practices NIST would help develop."
+  },
+  {
+   "group": "National Institute of Standards and Technology",
+   "how": "It would be required to carry out this research, convene outside groups, and report findings to Congress."
+  },
+  {
+   "group": "Developers of AI tools used in biology",
+   "how": "NIST would study risks from using artificial intelligence in engineering biology and biomanufacturing."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

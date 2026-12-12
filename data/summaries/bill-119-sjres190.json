@@ -1,0 +1,24 @@
+{
+ "headline": "Senate resolution would cancel a Justice Department immigration court rule on appeals procedures at the Board of Immigration Appeals.",
+ "what_it_does": "This joint resolution would use the Congressional Review Act to overturn a rule from the Executive Office for Immigration Review titled \"Appellate Procedures for the Board of Immigration Appeals.\" If passed and signed, the rule would have no legal effect, and the agency could not issue a substantially similar rule without new approval from Congress. No official summary is available, so the specific changes the rule made to the appeals process are not described here. On June 16, 2026, the Senate voted 46-48 against a motion to begin debating the resolution.",
+ "who_it_affects": [
+  {
+   "group": "People appealing immigration judge decisions to the Board of Immigration Appeals",
+   "how": "The appeals procedures set by the rule would no longer apply to their cases."
+  },
+  {
+   "group": "Immigration attorneys and accredited representatives",
+   "how": "They would no longer follow the rule's procedures when filing or handling appeals before the Board."
+  },
+  {
+   "group": "The Executive Office for Immigration Review",
+   "how": "The agency would lose the rule and could not reissue a substantially similar one without Congress's approval."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

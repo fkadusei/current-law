@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would drop the required final NRC hearing for nuclear plant permits and licenses when no one asks for one.",
+ "what_it_does": "This bill would remove a rule that the Nuclear Regulatory Commission (NRC) must hold a public hearing at the end of reviewing certain nuclear power plant permits and licenses, such as construction permits and operating licenses, when no affected person has requested a hearing. If a hearing is held, the NRC would use informal procedures. For uranium enrichment facilities, the NRC would hold a hearing on construction and operation only if an affected person asks for one. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Companies seeking to build or run nuclear power plants",
+   "how": "Their permit and license reviews could move faster when no one requests a hearing."
+  },
+  {
+   "group": "Companies seeking to build or run uranium enrichment facilities",
+   "how": "They would face a hearing only if an affected person requests one."
+  },
+  {
+   "group": "People and groups whose interests may be affected by a nuclear facility, such as nearby residents",
+   "how": "A hearing would happen only if they request one, and hearings that do happen would use informal procedures."
+  },
+  {
+   "group": "The Nuclear Regulatory Commission",
+   "how": "It would no longer have to hold a final hearing on uncontested power plant permits and licenses and would use informal procedures when hearings are held."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

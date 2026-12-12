@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would ban cars and car connectivity parts and software tied to China, Russia, Iran, or North Korea from the US market.",
+ "what_it_does": "The bill would ban importing, making, selling, or reselling in the US motor vehicles, vehicle software, and vehicle connectivity hardware linked to China, Russia, Iran, or North Korea. It would expand current Commerce Department rules, which now cover only China and Russia, and require the Commerce Department's Bureau of Industry and Security to update its rules and issue civil penalties for violations. Some hardware bans would be delayed until 2032, and electric vehicle battery hardware could be delayed until 2034 if officials certify the delay is needed. The law would end after 15 years unless extended.",
+ "who_it_affects": [
+  {
+   "group": "Car makers and importers",
+   "how": "They would be barred from bringing in, building, or selling vehicles, software, or connectivity parts tied to the four named countries, and could face civil penalties for violations."
+  },
+  {
+   "group": "Car dealers and used car sellers",
+   "how": "They would be barred from selling or reselling covered vehicles unless the items appear on an approved list."
+  },
+  {
+   "group": "Auto parts and software suppliers",
+   "how": "Suppliers owned by, controlled by, or under the direction of China, Russia, Iran, or North Korea would be shut out of the US vehicle market for covered products."
+  },
+  {
+   "group": "Electric vehicle and battery makers",
+   "how": "Battery hardware covered by the ban could get extra time, until 2034, if officials certify the delay is necessary and does not create an unacceptable security risk."
+  },
+  {
+   "group": "People shopping for cars",
+   "how": "Vehicles linked to the four named countries would not be available for sale in the US."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the Commerce Department would have to publish a list of allowed items by January 1, 2027; bans on some hardware would start in 2032; EV battery hardware could be delayed until 2034; and the law would end 15 years after enactment unless extended.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

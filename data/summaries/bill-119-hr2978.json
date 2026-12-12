@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would let police use certain federal grants to fight financial scams, including elder fraud and cryptocurrency 'pig butchering' schemes.",
+ "what_it_does": "The bill would let state, local, and tribal police and other grant recipients use money from certain federal law enforcement grant programs to investigate financial fraud, fraud against older people, and 'pig butchering.' Pig butchering is a scam where a victim is slowly tricked into sending more and more money, often cryptocurrency, into a fake investment. Federal law enforcement could help local agencies and fusion centers use tools that trace blockchain transactions. The Financial Crimes Enforcement Network (FinCEN) would have to report to Congress on efforts against these scams, trends in these crimes, and possible law changes.",
+ "who_it_affects": [
+  {
+   "group": "State, local, and tribal law enforcement agencies",
+   "how": "They would be allowed to spend certain federal grant money on investigating financial fraud and scams, and could get federal help with blockchain tracing tools."
+  },
+  {
+   "group": "Older adults and retirees",
+   "how": "Fraud aimed at them would be an approved focus for police investigations paid for with these federal grants."
+  },
+  {
+   "group": "People targeted by cryptocurrency investment scams",
+   "how": "Police would have more grant funding options and federal tracing help to investigate schemes that move victims' money into fake crypto investments."
+  },
+  {
+   "group": "Fusion centers",
+   "how": "They could receive help from federal agencies in using blockchain tracing tools."
+  },
+  {
+   "group": "Financial Crimes Enforcement Network (FinCEN)",
+   "how": "It would be required to write reports on fraud and scam trends in the U.S. and on efforts to fight them, including any recommended law changes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

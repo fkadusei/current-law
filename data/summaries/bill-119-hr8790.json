@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would direct the Energy Department to research and fund next-generation geothermal energy systems and expand public geothermal drilling data.",
+ "what_it_does": "The bill would require the Department of Energy (DOE) to run a research, testing, and commercialization program for next-generation geothermal systems, such as closed-loop systems that use extremely hot, high-pressure underground conditions. DOE would give grants to expand work at its FORGE geothermal field research sites, set up a next-generation geothermal center of excellence, and help move new geothermal technologies toward commercial use. DOE would also expand and regularly update its public database of geothermal drilling information to include underground data from oil, gas, and mining operations. The Department of the Interior would be allowed to commission deep exploration wells to help map underground heat.",
+ "who_it_affects": [
+  {
+   "group": "Geothermal energy companies and technology developers",
+   "how": "They could compete for DOE grants to develop, test, and bring new geothermal technologies to market."
+  },
+  {
+   "group": "Universities and research institutions",
+   "how": "They could receive grants for research at FORGE field sites or to establish a next-generation geothermal center of excellence."
+  },
+  {
+   "group": "Oil, gas, and mining operations",
+   "how": "Publicly available underground data reported from their operations would be added to DOE's geothermal data repository."
+  },
+  {
+   "group": "Department of Energy and Department of the Interior",
+   "how": "DOE would have to run new geothermal programs and grants, and Interior would gain authority to commission deep exploration drilling."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

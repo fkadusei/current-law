@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would require the FCC to review its satellite rules and recommend changes to support high-tech farming.",
+ "what_it_does": "The bill would require the Federal Communications Commission (FCC) to review its rules on satellite communications and recommend changes that would help precision agriculture. Precision agriculture means farming methods that use technology like GPS equipment and drones to manage crops. In its review, the FCC would have to consult a task force that advises it on bringing broadband internet to farmland that lacks it. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Farmers and ranchers who use or may use GPS, drones, or other connected farm technology",
+   "how": "FCC satellite rules that affect connectivity for their equipment could be reviewed and changes recommended."
+  },
+  {
+   "group": "Satellite communications companies",
+   "how": "The FCC rules they operate under would be reviewed for possible changes related to farming uses."
+  },
+  {
+   "group": "The Federal Communications Commission",
+   "how": "It would have to carry out the review, consult the precision agriculture task force, and recommend rule changes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

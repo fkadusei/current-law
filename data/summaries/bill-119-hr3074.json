@@ -1,0 +1,36 @@
+{
+ "headline": "Bill would stop most penny production and require cash payments to be rounded to the nearest five cents.",
+ "what_it_does": "The Treasury would stop making pennies, except for coins made for collectors. Pennies would still count as legal money. People and businesses making cash sales, other cash transfers, or cash wage payments would have to round the total up or down to the nearest amount divisible by five cents. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Shoppers who pay with cash",
+   "how": "Their cash totals would be rounded up or down to the nearest five cents."
+  },
+  {
+   "group": "Stores and other businesses that accept cash",
+   "how": "They would have to round cash transaction totals following the bill's rounding rules."
+  },
+  {
+   "group": "Employers who pay wages in cash",
+   "how": "They would have to round cash wage payments to the nearest amount divisible by five cents."
+  },
+  {
+   "group": "Workers paid in cash",
+   "how": "Their cash pay would be rounded to the nearest five cents."
+  },
+  {
+   "group": "Coin collectors",
+   "how": "Pennies would still be made to meet collector demand, even though regular production would stop."
+  },
+  {
+   "group": "Department of the Treasury and the U.S. Mint",
+   "how": "They would have to stop producing pennies for general use."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the changes would then take effect one year after the date it is signed into law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

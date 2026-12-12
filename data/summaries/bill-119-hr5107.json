@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would cancel a 2022 Washington, DC police reform law and bring back the rules that existed before it.",
+ "what_it_does": "This bill would repeal a 2022 policing law passed by the DC Council. Any DC laws that the 2022 act changed or removed would go back to how they were before. The 2022 act covers things like banning certain neck restraints by police, adding rules for body-worn cameras, and making police discipline records easier to access. The bill passed the House and is now waiting in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "DC police officers",
+   "how": "They would no longer be covered by the 2022 act's rules on neck restraints, body-worn cameras, and disciplinary records, and earlier rules would apply instead."
+  },
+  {
+   "group": "DC residents and visitors",
+   "how": "The policing rules that apply when they deal with DC police would return to those in place before the 2022 act."
+  },
+  {
+   "group": "People seeking DC police disciplinary records",
+   "how": "The expanded access to these records created by the 2022 act would be undone."
+  },
+  {
+   "group": "The DC Council and DC government",
+   "how": "A law the Council passed in 2022 would be overturned by Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

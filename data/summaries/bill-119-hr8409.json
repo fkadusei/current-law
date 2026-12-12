@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would give people and groups 90 days instead of 60 to appeal FEMA disaster aid decisions.",
+ "what_it_does": "This bill would extend the deadline to appeal a federal disaster assistance decision from 60 days to 90 days. Appeals could cover things like whether an applicant qualifies or how much money they get. The clock would start on the day the applicant receives notice of the decision. It passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Individuals and households applying for FEMA disaster aid",
+   "how": "They would have 30 more days to appeal a decision about their eligibility or aid amount after a major disaster or emergency."
+  },
+  {
+   "group": "State and local governments and other public entities",
+   "how": "They would get 90 days instead of 60 to appeal FEMA decisions on disaster assistance they applied for."
+  },
+  {
+   "group": "Certain eligible nonprofit organizations",
+   "how": "Nonprofits that qualify for FEMA aid would also get the longer 90-day appeal window."
+  },
+  {
+   "group": "Federal Emergency Management Agency (FEMA)",
+   "how": "The agency would have to accept appeals filed up to 90 days after an applicant gets notice of a decision."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

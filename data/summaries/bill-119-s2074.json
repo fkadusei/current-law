@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would give all members of the Armed Forces free electronic credit monitoring, not just those on active duty.",
+ "what_it_does": "Right now, free electronic credit monitoring is available only to service members on active duty. This bill would make that free service available to all members of the Armed Forces, no matter their duty status. It passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Members of the National Guard and Reserves not on active duty",
+   "how": "They would become eligible for free electronic credit monitoring, which they cannot get now."
+  },
+  {
+   "group": "Active-duty service members",
+   "how": "They would keep the free electronic credit monitoring they already have."
+  },
+  {
+   "group": "Credit reporting agencies",
+   "how": "They would have to offer free electronic credit monitoring to a larger group of service members."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

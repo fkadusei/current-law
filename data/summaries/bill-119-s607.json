@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would require the VA to form a team to improve how veterans schedule health care appointments.",
+ "what_it_does": "The bill would require the Department of Veterans Affairs (VA) to set up a project team to improve scheduling for VA health care appointments. The team would work on a scheduling system that lets VA staff and patients see open appointments, and a way for patients to talk by phone with a scheduler who can help book care. The team would have to coordinate with the VA's electronic health record update program. The VA would have to report to Congress on progress and explain any goals it cannot meet, along with a plan without them.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who get health care through the VA",
+   "how": "They would be able to see available appointments and reach a phone scheduler to help book care."
+  },
+  {
+   "group": "VA health care staff and schedulers",
+   "how": "They would use a new or updated scheduling system that shows available appointments."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would have to create the project team, coordinate with its electronic health record program, and report to Congress on progress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

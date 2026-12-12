@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would set tougher prison sentences for people who enter the U.S. illegally and then commit felonies or reenter after removal.",
+ "what_it_does": "The bill would raise federal prison terms for non-citizens who cross the border illegally and later commit a felony, or who come back after being deported or turned away. Several of the new penalties would be mandatory minimums of 5 or 10 years, with life in prison possible in some cases. Maximum sentences for repeat illegal entry and illegal reentry would also go up. This summary is based on the version first introduced in the House, so the House-passed version may differ in some details.",
+ "who_it_affects": [
+  {
+   "group": "Non-citizens who enter the U.S. illegally and are later convicted of a felony",
+   "how": "They would face at least 5 years in prison and up to life."
+  },
+  {
+   "group": "Non-citizens caught entering the U.S. illegally more than once",
+   "how": "The maximum prison term for a repeat illegal entry would rise from 2 years to 5 years."
+  },
+  {
+   "group": "Non-citizens who were deported or denied entry and then try to come back without permission",
+   "how": "The maximum prison term would rise from 2 years to 10 years, and to 15 years for those with three or more certain misdemeanor convictions before removal."
+  },
+  {
+   "group": "Non-citizens who were deported or denied entry three or more times",
+   "how": "If they enter or try to enter again, they could be fined, sent to prison for up to 10 years, or both."
+  },
+  {
+   "group": "Non-citizens convicted of a felony, or of illegal reentry at least twice, before being removed",
+   "how": "If they enter or try to enter again, they would face at least 10 years in prison and up to life."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

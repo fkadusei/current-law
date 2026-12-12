@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require the VA to have at least one VetSuccess on Campus counselor in every state.",
+ "what_it_does": "This bill would require the Department of Veterans Affairs (VA) to make sure its VetSuccess on Campus program is available in every state. The program helps veterans, service members, and some of their family members as they move from military life to college. The VA would have to place at least one program counselor in each state. The bill has passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Veterans attending or planning to attend college",
+   "how": "They would have access to at least one VetSuccess on Campus counselor in their state."
+  },
+  {
+   "group": "Service members moving into college",
+   "how": "They would be able to get support from the program no matter which state they study in."
+  },
+  {
+   "group": "Qualified dependents of veterans and service members",
+   "how": "Eligible family members in college would have a program counselor available in every state."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would have to place and staff at least one program counselor in each state."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

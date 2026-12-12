@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would let holders of existing water rights-of-way on federal land move water for aquifer recharge for states, tribes, and public agencies.",
+ "what_it_does": "Current law lets people who already hold permits or rights-of-way to move water across Bureau of Land Management (BLM) land use them to refill underground aquifers without new federal approval, as long as operations don't expand. This bill would let them also do this on behalf of states, Indian Tribes, or other public entities, and would say this use does not count as an expansion, modification, or major federal action. Holders would not owe the BLM extra rent for this use, except for for-profit uses or for-profit entities. Holders would have to notify the BLM before using their authorization this way.",
+ "who_it_affects": [
+  {
+   "group": "Holders of existing water rights-of-way, easements, or permits on BLM land",
+   "how": "They would be able to move water for aquifer recharge for themselves or for public partners without new approval or extra rent, but would need to notify the BLM."
+  },
+  {
+   "group": "States, Indian Tribes, and public water agencies",
+   "how": "They could have water moved across BLM land for aquifer recharge through existing authorizations held by others."
+  },
+  {
+   "group": "For-profit companies doing aquifer recharge",
+   "how": "They would not get the exemption from paying additional rent to the BLM."
+  },
+  {
+   "group": "Bureau of Land Management (Department of the Interior)",
+   "how": "It would receive notices of these uses but could not require new authorization or additional rent for qualifying non-profit uses."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

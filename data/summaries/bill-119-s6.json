@@ -1,0 +1,28 @@
+{
+ "headline": "Pending Senate bill would set required care for infants born alive after an abortion attempt, with criminal penalties for violations.",
+ "what_it_does": "The bill would require any health care practitioner present when a child is born alive after an abortion or attempted abortion to give the same care as for any other newborn at the same stage of development, and to make sure the child is immediately admitted to a hospital. Practitioners and other employees who know of a failure to provide this care would have to report it to law enforcement right away. Failing to provide the care or to report a failure could bring a fine, up to five years in prison, or both, and intentionally killing or trying to kill such a child could be prosecuted as murder. The mother could not be prosecuted under the bill and could sue practitioners or employees for violations.",
+ "who_it_affects": [
+  {
+   "group": "Doctors, nurses, and other health care practitioners who perform or are present at abortions",
+   "how": "They would have to provide specific care and hospital admission to a child born alive after an abortion attempt, or face fines and up to five years in prison."
+  },
+  {
+   "group": "Employees of clinics and hospitals where abortions take place",
+   "how": "They would have to report to law enforcement any failure to provide the required care, or face criminal penalties."
+  },
+  {
+   "group": "Women who have abortions",
+   "how": "They could not be prosecuted under the bill and could file civil lawsuits against practitioners or employees who violate it."
+  },
+  {
+   "group": "Infants born alive after an abortion or attempted abortion",
+   "how": "They would be legally entitled to the same level of medical care as other newborns of the same gestational age."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

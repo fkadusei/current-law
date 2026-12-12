@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would have the FCC create a 6G Task Force to study and report on next-generation wireless technology.",
+ "what_it_does": "The bill would require the Federal Communications Commission (FCC) to set up a 6G Task Force. The task force would write a report on industry efforts to set standards for sixth-generation (6G) wireless technology, plus its possible uses and limits. It would have to publish a draft report, ask the public for comments, and consider those comments in the final report. The FCC chair would pick members, and groups tied to foreign adversaries or seen as national security threats generally could not take part.",
+ "who_it_affects": [
+  {
+   "group": "Communications and wireless companies",
+   "how": "Their representatives would, where practical, serve on the task force, and their standard-setting work would be studied in the report."
+  },
+  {
+   "group": "Federal, state, tribal, and local governments",
+   "how": "Each level of government would have at least one representative on the task force."
+  },
+  {
+   "group": "Public interest groups and universities",
+   "how": "Their representatives would, where practical, be included as task force members."
+  },
+  {
+   "group": "Members of the public",
+   "how": "They would be able to comment on the draft report before it is finalized."
+  },
+  {
+   "group": "Entities tied to foreign adversaries",
+   "how": "Their representatives generally could not serve on the task force."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

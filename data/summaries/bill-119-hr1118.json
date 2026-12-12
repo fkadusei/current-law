@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let GSA judge certain federal purchasing contracts on overall value, not just lowest cost.",
+ "what_it_does": "The General Services Administration (GSA) runs a program called the multiple award schedules, which lets federal agencies buy commercial goods and services more simply at bulk prices. This bill would allow contracts and orders under that program to be judged on \"best value\" instead of lowest overall cost, if GSA decides that is in the government's best interest. Best value means factors other than price, such as quality, could be weighed when choosing a seller. The bill has passed the House but is not law; it is now with a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Businesses that sell to the federal government through GSA schedules",
+   "how": "Their offers could be judged on quality and other non-price factors, not only on having the lowest cost."
+  },
+  {
+   "group": "Federal agencies that buy supplies and services through GSA",
+   "how": "They could choose sellers based on overall benefit rather than being limited to the lowest-cost option, when GSA allows it."
+  },
+  {
+   "group": "The General Services Administration",
+   "how": "It would gain the authority to decide when best-value evaluation is in the government's best interest for these contracts."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

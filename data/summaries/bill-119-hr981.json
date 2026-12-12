@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would let schools give veterans estimated cost and aid information when a required personalized form isn't ready before enrollment.",
+ "what_it_does": "Under current law, schools must give students using VA education benefits a personalized form with details like cost, financial aid, and graduation and job placement rates before they enroll, or face possible action from the VA or state approving agencies. This bill would let a school that cannot provide that form in time instead give a notice saying which information may be inaccurate or incomplete, along with its best estimate. It would also require the VA to create and regularly update a website that serves as a central place for training information for school certifying officials.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and others using VA education benefits",
+   "how": "They would sometimes get a notice with estimated cost, aid, and outcome information instead of a complete personalized form before enrolling."
+  },
+  {
+   "group": "Colleges and training schools approved for VA benefits",
+   "how": "They would have a way to meet the disclosure rule with a notice and best estimates when they cannot provide the full form before enrollment."
+  },
+  {
+   "group": "School certifying officials",
+   "how": "They would have a VA website gathering training information about VA education benefits in one place."
+  },
+  {
+   "group": "Department of Veterans Affairs and state approving agencies",
+   "how": "The VA would have to build and keep updating the training website, and disclosure rules they enforce would change."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

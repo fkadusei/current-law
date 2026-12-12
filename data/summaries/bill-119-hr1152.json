@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would count electronic tax filings and payments as on time based on the date they are sent, not received.",
+ "what_it_does": "This bill would treat a federal tax document or payment sent to the IRS electronically as delivered on the day it is sent. Today, this \"mailbox rule\" applies to paper documents and payments mailed with a postmark. The bill would also require the IRS to issue guidance on electronically sent tax documents and payments by December 31, 2025. It passed the House and is waiting in the Senate Finance Committee.",
+ "who_it_affects": [
+  {
+   "group": "People and businesses who file tax returns or pay taxes online",
+   "how": "Their electronic filings and payments would count as on time if sent by the due date, even if the IRS receives them later."
+  },
+  {
+   "group": "Internal Revenue Service (IRS)",
+   "how": "The IRS would have to issue guidance on electronically submitted tax documents and payments by December 31, 2025."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the IRS would have to issue its guidance by December 31, 2025.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

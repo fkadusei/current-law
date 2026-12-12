@@ -1,0 +1,28 @@
+{
+ "headline": "The ROUTERS Act would require a federal study of national security risks from home routers and modems linked to China, Iran, North Korea, or Russia.",
+ "what_it_does": "The bill would require the National Telecommunications and Information Administration (NTIA) to study the national security risks of consumer routers and modems, including devices that combine both. The study would have to look at devices made, developed, or supplied by people or companies owned by, controlled by, or influenced by China, Iran, North Korea, or Russia. NTIA would have to send the results to Congress. The summary does not describe any ban, recall, or new rules for buyers or sellers.",
+ "who_it_affects": [
+  {
+   "group": "National Telecommunications and Information Administration (NTIA)",
+   "how": "The agency would have to carry out the study and report its findings to Congress."
+  },
+  {
+   "group": "Companies tied to China, Iran, North Korea, or Russia that make or supply routers and modems",
+   "how": "Their consumer devices would be a focus of the federal security study."
+  },
+  {
+   "group": "People who use home routers and modems",
+   "how": "The devices they use to connect to the internet would be reviewed for possible security risks, though the bill would not directly change what they can buy or use."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive the study's results."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

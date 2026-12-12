@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would permanently list all fentanyl-related substances as Schedule I drugs and change rules for researchers who study them.",
+ "what_it_does": "The bill would permanently place fentanyl-related substances, as a whole group, in Schedule I, the strictest drug category under federal law. Crimes involving these substances would carry the same quantity triggers and penalties as crimes involving fentanyl analogues, such as a 10-year mandatory minimum prison sentence for 100 grams or more. It would also create a new, alternative way for researchers to register to study certain Schedule I drugs and would ease some other research registration rules. It would also state that Congress agrees with a 2018 federal court ruling that one controlled fentanyl-type drug can still count as a fentanyl analogue.",
+ "who_it_affects": [
+  {
+   "group": "People charged with federal drug crimes involving fentanyl-related substances",
+   "how": "They would face the same mandatory minimum prison terms and penalties that apply to fentanyl analogue offenses."
+  },
+  {
+   "group": "Scientists and research institutions studying Schedule I drugs",
+   "how": "They would get a new registration option and could use one registration for related sites in some cases, sometimes skip a new inspection, and make small amounts of a substance without a separate manufacturing registration."
+  },
+  {
+   "group": "Federal prosecutors and law enforcement",
+   "how": "They would be able to treat fentanyl-related substances as permanently controlled without relying on temporary scheduling orders."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

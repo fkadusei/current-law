@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would have HHS review lung cancer research and prevention for women and underserved groups and recommend a national screening plan.",
+ "what_it_does": "This bill, which passed the House but is not law, would require the Department of Health and Human Services to lead a review across federal agencies on lung cancer research, prevention, and awareness for women and underserved populations. The review would report on current research and gaps in knowledge. It would also look for new ways agencies could work together to study causes of lung cancer and improve prevention, screening, diagnosis, and treatment. Finally, it would recommend a national lung cancer screening strategy and a public education campaign.",
+ "who_it_affects": [
+  {
+   "group": "Women",
+   "how": "The review would focus on lung cancer research, screening, and awareness for women."
+  },
+  {
+   "group": "Underserved populations",
+   "how": "The review would study gaps in lung cancer research and prevention for underserved groups."
+  },
+  {
+   "group": "Department of Health and Human Services and other federal agencies",
+   "how": "HHS would have to lead an interagency review and produce a report with recommendations."
+  },
+  {
+   "group": "Lung cancer researchers",
+   "how": "The review would identify knowledge gaps and new chances for joint research that could shape future research priorities."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

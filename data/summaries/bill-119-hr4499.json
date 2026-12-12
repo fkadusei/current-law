@@ -1,0 +1,20 @@
+{
+ "headline": "House-passed bill would update outdated cross-references in federal law to crime and law enforcement provisions that were moved to Title 34.",
+ "what_it_does": "This bill would make technical fixes to the U.S. Code, the official collection of federal laws. Some crime and law enforcement laws were moved into a newer section called Title 34, but other laws still point to their old locations. The bill would update those references and correct related technical errors. Based on the official summary, it would not create new rules, programs, or funding.",
+ "who_it_affects": [
+  {
+   "group": "Lawyers, judges, and court staff",
+   "how": "They would find accurate references to crime and law enforcement laws when reading or citing federal statutes."
+  },
+  {
+   "group": "Federal, state, and local law enforcement agencies",
+   "how": "The laws they follow would cite the correct sections of Title 34, though their duties would not change based on the summary."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

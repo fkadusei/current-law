@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would extend a foreign surveillance law to 2029, add limits on FBI searches, and bar the Federal Reserve from issuing a digital currency.",
+ "what_it_does": "Although titled for fallen servicemembers' religious heritage, the House-passed version would extend Title VII of the Foreign Intelligence Surveillance Act (FISA), including Section 702, until April 30, 2029. It would add new review steps and criminal penalties for misuse of FBI searches of collected data about Americans, and only certain FBI attorneys, not supervisors, could approve those searches. It would also bar Federal Reserve banks from offering accounts or services directly to individuals and bar the Federal Reserve from creating, testing, or issuing a central bank digital currency (CBDC), with some exceptions.",
+ "who_it_affects": [
+  {
+   "group": "People in the U.S. whose communications are picked up by foreign intelligence surveillance",
+   "how": "FBI searches of collected data for information about them would face monthly reviews by the Office of the Director of National Intelligence and would need approval from certain FBI attorneys."
+  },
+  {
+   "group": "FBI employees",
+   "how": "They could face criminal penalties for knowingly breaking the rules on searching data about U.S. persons or for falsifying compliance with those rules."
+  },
+  {
+   "group": "U.S. intelligence agencies",
+   "how": "They would keep their Section 702 authority to collect communications of non-U.S. persons outside the country through April 30, 2029."
+  },
+  {
+   "group": "The Federal Reserve",
+   "how": "It would be barred from issuing or studying a central bank digital currency, using one for monetary policy, or holding accounts for individuals, with certain exceptions."
+  },
+  {
+   "group": "Consumers and bank customers",
+   "how": "They could not open accounts directly with a Federal Reserve bank or use a Federal Reserve-issued digital currency."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the surveillance authority would then run until April 30, 2029.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

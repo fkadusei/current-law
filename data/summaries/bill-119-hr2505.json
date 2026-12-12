@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require three federal agencies to make plans to stop Iran from getting technology used to build and run drones.",
+ "what_it_does": "The bill would require the Commerce Department to write a strategy to stop illegal exports to Iran of drone-related parts, such as microcontrollers, voltage regulators, and microprocessors. The State Department would have to write a strategy to keep these technologies from reaching Iran from the US and from allied and partner countries. The Defense Department would have to develop options the US military could use to block Iran from getting these and other drone-related tools, such as computer design software and computer-controlled machining equipment. The bill passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Departments of Commerce, State, and Defense",
+   "how": "Each would have to create a strategy or set of options aimed at keeping drone technology out of Iran."
+  },
+  {
+   "group": "US companies that make or sell electronic parts, design software, or machining equipment",
+   "how": "Their products are the kinds of technology the government's export-blocking strategies would focus on."
+  },
+  {
+   "group": "US allies and partner countries",
+   "how": "The State Department's strategy would address stopping these technologies from reaching Iran through their exports."
+  },
+  {
+   "group": "US Armed Forces",
+   "how": "The Defense Department would lay out options the military could use to counter Iran's access to drone technology."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require the VA to study how common bile duct cancer is among veterans who served in the Vietnam War.",
+ "what_it_does": "The Department of Veterans Affairs (VA) would have to study how often Vietnam-era veterans who served in the Vietnam theater get cholangiocarcinoma, a bile duct cancer. The study would compare their cancer rate to the rate among U.S. residents in general. The VA would also have to track cases of this cancer using its central cancer registry. The VA would send reports to Congress, including follow-up reports over time.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who served in the Vietnam theater during the Vietnam era",
+   "how": "Their rates of bile duct cancer would be studied and tracked by the VA."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would have to carry out the study, track cases in its cancer registry, and report findings to Congress."
+  },
+  {
+   "group": "Congress",
+   "how": "It would receive the VA's study results and periodic follow-up reports on bile duct cancer among these veterans."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

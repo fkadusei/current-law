@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would extend Medicare's hospital-care-at-home program through 2030 and require a new study of how it works.",
+ "what_it_does": "Medicare's Acute Hospital Care at Home Program lets hospitals treat certain patients at home instead of in a hospital bed. This bill would extend that program through fiscal year 2030. It would also require the Centers for Medicare & Medicaid Services to study the program, comparing it to regular hospital stays on quality of care, costs, types of services, and patient demographics.",
+ "who_it_affects": [
+  {
+   "group": "People on Medicare who need hospital-level care",
+   "how": "They could keep having the option, in certain cases, to receive hospital-level treatment at home through fiscal year 2030."
+  },
+  {
+   "group": "Hospitals that take part in the program",
+   "how": "They could keep treating certain Medicare patients from emergency rooms or inpatient beds at home through fiscal year 2030."
+  },
+  {
+   "group": "Centers for Medicare & Medicaid Services",
+   "how": "The agency would have to study the program's quality, costs, services, and patient demographics compared with regular inpatient care."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the program extension would run through fiscal year 2030 if enacted.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

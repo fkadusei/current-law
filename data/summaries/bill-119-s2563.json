@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would require Commerce and GAO to study how well the U.S. attracts foreign investment from companies in trusted countries.",
+ "what_it_does": "The bill would require the Department of Commerce and the Government Accountability Office to review how competitive the United States is in attracting foreign direct investment from responsible private companies based in trusted countries. The review would look at the economic impact of that investment, federal policies that support it, trade barriers faced by advanced technology firms, and risks from investments or buyouts by companies backed by foreign governments, such as China. Commerce would report its findings to Congress, along with recommendations for attracting more foreign investment.",
+ "who_it_affects": [
+  {
+   "group": "Department of Commerce",
+   "how": "It would have to carry out the review and send Congress a report with findings and recommendations."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to take part in reviewing and reporting on U.S. competitiveness for foreign investment."
+  },
+  {
+   "group": "Foreign companies based in trusted countries that invest in the U.S.",
+   "how": "Their investment patterns and the federal policies affecting them would be studied, which could shape future recommendations."
+  },
+  {
+   "group": "Advanced technology firms",
+   "how": "The review would have to address the foreign trade barriers these companies face."
+  },
+  {
+   "group": "Companies owned or backed by foreign governments, including China",
+   "how": "The review would assess the challenges their investments and acquisitions in the U.S. pose."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

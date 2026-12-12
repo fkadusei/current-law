@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would let TSA test faster airport security lines for active-duty military members and family traveling with them.",
+ "what_it_does": "This bill would allow the Transportation Security Administration (TSA) to set up a pilot program to speed up airport security screening for active-duty military members who are traveling. Family members traveling with them could also use the faster screening. When choosing which airports take part, TSA would have to give priority to airports near certain military bases. The bill passed the House but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Active-duty military members who fly",
+   "how": "They could get quicker access to security screening at airports in the pilot program."
+  },
+  {
+   "group": "Family members traveling with active-duty service members",
+   "how": "They could go through the faster screening along with the service member."
+  },
+  {
+   "group": "Airports near military bases",
+   "how": "They would get priority to be chosen for the pilot program."
+  },
+  {
+   "group": "Transportation Security Administration",
+   "how": "It would be allowed, but not required, to create and run the pilot program."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

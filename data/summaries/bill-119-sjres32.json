@@ -1,0 +1,24 @@
+{
+ "headline": "This resolution would block a proposed U.S. government sale of certain weapons and military services to Israel.",
+ "what_it_does": "This joint resolution would use Congress's power to reject a specific foreign military sale that the President proposed to Israel. If passed, it would stop that sale of certain defense items and services from going forward. The summary does not list which weapons or services are included. The Senate voted 40 to 59 against a motion to pull it out of committee, so it remains in committee.",
+ "who_it_affects": [
+  {
+   "group": "Government of Israel",
+   "how": "Israel would not receive the specific defense items and services covered by the proposed sale."
+  },
+  {
+   "group": "U.S. defense companies involved in the sale",
+   "how": "Companies that would make or supply the items in this sale would lose that particular order."
+  },
+  {
+   "group": "U.S. executive branch agencies that handle arms sales",
+   "how": "The State Department and Defense Department would be barred from completing this proposed sale."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

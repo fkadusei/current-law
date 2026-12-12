@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would bar the President from pausing fracking nationwide without approval from Congress.",
+ "what_it_does": "If it became law, this bill would stop the President from declaring a moratorium (a pause or ban) on hydraulic fracturing, or fracking, unless Congress approves it. Fracking is a way to get oil and natural gas out of underground rock by pumping water, sand, and chemicals into a well at high pressure. The bill would also state Congress's view that states should keep the main authority to regulate fracking on state and private land. That statement would be an opinion of Congress, not a binding rule.",
+ "who_it_affects": [
+  {
+   "group": "The President and federal executive agencies",
+   "how": "They would not be able to pause or ban fracking on their own without Congress first authorizing it."
+  },
+  {
+   "group": "Oil and natural gas companies that use fracking",
+   "how": "They would be protected from a presidential fracking moratorium unless Congress approved one."
+  },
+  {
+   "group": "State governments",
+   "how": "Congress would formally state that states should remain the main regulators of fracking on state and private lands."
+  },
+  {
+   "group": "Owners of private land with oil or gas underneath",
+   "how": "Fracking on their land would remain mainly under state rules, according to the bill's stated view of Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

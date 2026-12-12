@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would require HHS to study fentanyl testing in hospital emergency rooms for overdose patients and then issue guidance.",
+ "what_it_does": "The Department of Health and Human Services (HHS) would have to study how often hospital emergency departments that take part in Medicare test overdose patients for fentanyl, what that testing costs, and how it may affect patients. Within six months after finishing the study, HHS would issue guidance on whether emergency departments should routinely test overdose patients for fentanyl. The guidance would also cover how to make sure doctors know which drugs standard drug tests check for, and how fentanyl testing may affect future overdose risk and other health outcomes.",
+ "who_it_affects": [
+  {
+   "group": "Hospital emergency departments that take part in Medicare",
+   "how": "They would be studied and would receive federal guidance on whether to routinely test overdose patients for fentanyl."
+  },
+  {
+   "group": "Patients treated in emergency rooms for a drug overdose",
+   "how": "Their care could be shaped by the guidance on fentanyl testing, though the bill itself does not require hospitals to test."
+  },
+  {
+   "group": "Emergency room doctors and other clinicians",
+   "how": "They would get guidance on which substances routine drug tests detect and on the role of fentanyl testing."
+  },
+  {
+   "group": "Department of Health and Human Services",
+   "how": "It would have to complete the study within one year and issue guidance within six months after that."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, HHS would have one year after enactment to finish the study and six months after the study is done to issue guidance.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

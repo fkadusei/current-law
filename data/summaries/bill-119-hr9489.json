@@ -1,0 +1,20 @@
+{
+ "headline": "Bill would give military survivors three years instead of one to put death benefit payments into Roth IRAs or education savings accounts.",
+ "what_it_does": "Under current law, survivors who receive a military death gratuity or Servicemembers' Group Life Insurance (SGLI) payment can put that money into a Roth IRA or Coverdell education savings account without it counting toward normal yearly contribution limits, but only within one year of getting the payment. This bill would extend that window to three years. It would also include transition rules for payments received on or after October 7, 2001, and before the bill becomes law.",
+ "who_it_affects": [
+  {
+   "group": "Survivors of service members who died, such as spouses and children receiving death gratuity or SGLI payments",
+   "how": "They would have up to three years, instead of one, to move those payments into a Roth IRA or Coverdell education savings account without the money counting against yearly contribution limits."
+  },
+  {
+   "group": "Survivors who received these payments between October 7, 2001, and the bill's enactment",
+   "how": "Transition rules would apply to them, which may affect their ability to roll over past payments, though the summary does not give details."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. Transition rules would cover payments received on or after October 7, 2001, if it becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

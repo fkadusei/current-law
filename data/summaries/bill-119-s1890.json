@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would create Justice Department grants to help state and local police use genetic genealogy DNA testing on stalled cases.",
+ "what_it_does": "The bill would let the Department of Justice give competitive grants for pilot programs that use forensic genetic genealogy, a type of DNA analysis that builds a family-tree style profile to find possible relatives of an unknown person. Grants could pay for whole genome sequencing of DNA samples that found no match in the national DNA database (CODIS) using standard testing. Grants could also pay for equipment for this kind of analysis or for genealogy searches that produce leads in criminal cases or help identify human remains. The bill passed the Senate and is not law.",
+ "who_it_affects": [
+  {
+   "group": "State and local law enforcement agencies and crime labs",
+   "how": "They could apply for federal grants to pay for genetic genealogy DNA testing, equipment, and searches."
+  },
+  {
+   "group": "Victims of unsolved crimes and their families",
+   "how": "Stalled investigations could get new leads from DNA samples that did not match anyone in the national database."
+  },
+  {
+   "group": "Families of missing people",
+   "how": "Grant funds could be used to help identify unidentified human remains."
+  },
+  {
+   "group": "Department of Justice",
+   "how": "It would be authorized to run and award these competitive pilot grant programs."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

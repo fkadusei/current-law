@@ -1,0 +1,20 @@
+{
+ "headline": "Pending bill would let VA health providers prescribe controlled substances by telemedicine without first seeing veterans in person, permanently.",
+ "what_it_does": "This bill would permanently allow certain Department of Veterans Affairs (VA) health care professionals to prescribe and provide controlled substances to patients through telemedicine, even if they have never examined the patient in person. The provider would need a full, active, unrestricted license or certification to prescribe that type of drug. They would also need to be acting in the normal course of their practice and prescribing for a legitimate medical purpose. The bill has passed the House but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and others eligible for VA health care",
+   "how": "They could get prescriptions for controlled substances through video or other remote visits without needing an in-person exam first."
+  },
+  {
+   "group": "VA doctors and other licensed VA prescribers",
+   "how": "They would be permanently allowed to prescribe controlled substances by telemedicine if they meet the license and medical-purpose requirements."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

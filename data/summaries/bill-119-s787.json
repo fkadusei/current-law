@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would create an advisory commission to review Veterans Health Administration operations and recommend changes to Congress.",
+ "what_it_does": "This bill would set up a new Veterans Health Administration Policy Advisory Commission. The commission would review how the Veterans Health Administration, which runs VA hospitals and health care for veterans, operates. It would then write reports with recommendations for Congress based on that review. The summary does not say the commission could change rules or services on its own.",
+ "who_it_affects": [
+  {
+   "group": "Veterans who get health care through the VA",
+   "how": "Their health care system would be reviewed by the commission, and its recommendations could shape future decisions by Congress."
+  },
+  {
+   "group": "Veterans Health Administration",
+   "how": "Its operations would be studied by the new commission."
+  },
+  {
+   "group": "Members of Congress",
+   "how": "They would receive reports with recommendations about Veterans Health Administration policy."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

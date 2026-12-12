@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would count only certified women-owned small businesses toward federal agencies' contracting goals for those businesses.",
+ "what_it_does": "Federal agencies have yearly goals for how much contracting work goes to women-owned small businesses. This bill would count only women-owned small businesses certified by a federal agency, a state government, or a national certifying group approved by the Small Business Administration (SBA) toward those goals. Self-certified businesses that have applied for certification would count as certified until a decision is made on their application. The SBA would have to give a briefing every quarter on the certification process and how the bill is being carried out.",
+ "who_it_affects": [
+  {
+   "group": "Women-owned small businesses that self-certify",
+   "how": "They would no longer count toward agencies' contracting goals unless they get certified or have a pending application for certification."
+  },
+  {
+   "group": "Women-owned small businesses that are already certified",
+   "how": "They would be the main businesses counted when agencies measure progress on their women-owned business contracting goals."
+  },
+  {
+   "group": "Federal agencies that award contracts",
+   "how": "They would only be able to count contracts with certified women-owned small businesses when reporting whether they met their yearly goals."
+  },
+  {
+   "group": "Small Business Administration",
+   "how": "It would have to give quarterly briefings on the certification process and on putting the bill's rules in place."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

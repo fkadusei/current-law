@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would require US sanctions on people and groups tied to forced organ harvesting and let the State Department pull certain passports.",
+ "what_it_does": "The President would have to give Congress a list of people and organizations that help carry out forced organ harvesting or traffic people for their organs. Everyone on the list would face sanctions that freeze their property in the US and block their visas. The State Department could also deny or take away the passport of someone convicted of the federal crime of knowingly selling a human organ for transplant, if that person is still in prison or on supervised release and used a passport or crossed a border while committing the crime.",
+ "who_it_affects": [
+  {
+   "group": "People and organizations, in the US or abroad, involved in forced organ harvesting or organ trafficking",
+   "how": "They would face frozen US-linked property and be barred from getting US visas or entering the US."
+  },
+  {
+   "group": "People convicted of the federal crime of selling human organs for transplant",
+   "how": "If they are still serving a sentence or on supervised release and used a passport or crossed a border in the crime, the State Department could deny or revoke their passport."
+  },
+  {
+   "group": "The President and the State Department",
+   "how": "They would have to identify and report a list of these people and groups to Congress and impose the required sanctions."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

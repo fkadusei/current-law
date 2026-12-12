@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would change how HHS places unaccompanied migrant children, adding safety checks on sponsors and requiring secure placement for some teens.",
+ "what_it_does": "The bill would require the Department of Health and Human Services (HHS) to consider a child's danger to self, danger to the community, and flight risk when choosing where to place unaccompanied migrant children in its custody; today these factors are optional. Children 13 or older with gang-related tattoos or markings, or a history of gang-related arrests or criminal conduct, would have to be placed in a secure facility. HHS would have to collect detailed information on all adults living in a sponsor's home and share it with the Department of Homeland Security (DHS). HHS could not place a child with a sponsor who is in the US unlawfully.",
+ "who_it_affects": [
+  {
+   "group": "Unaccompanied migrant children in HHS custody",
+   "how": "Their placement would depend on required safety and flight-risk reviews, and some teens 13 and older would have to be held in secure facilities."
+  },
+  {
+   "group": "People who apply to sponsor an unaccompanied migrant child",
+   "how": "Sponsors who are in the US unlawfully could not receive a child, and sponsors' information would be shared with DHS."
+  },
+  {
+   "group": "Adults living in a sponsor's household",
+   "how": "Their name, birth date, Social Security number, immigration status, contact details, and background check results would be collected and given to DHS."
+  },
+  {
+   "group": "Department of Health and Human Services",
+   "how": "It would have to follow new required placement factors and gather and share more sponsor household information."
+  },
+  {
+   "group": "Department of Homeland Security",
+   "how": "It would receive information from HHS about sponsors and the adults in their households."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

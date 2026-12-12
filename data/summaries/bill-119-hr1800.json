@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would make the Iran Sanctions Act of 1996 permanent by removing the date when it is set to expire.",
+ "what_it_does": "The Iran Sanctions Act of 1996 currently has an end date, called a sunset clause. This bill would remove that end date, so the law would stay in place permanently. That law requires the President, with some exceptions, to punish certain people or companies that take part in specific deals tied to Iran's energy industry or to Iran's efforts to get or build chemical, biological, or nuclear weapons.",
+ "who_it_affects": [
+  {
+   "group": "People and companies that do business tied to Iran's energy industry",
+   "how": "They would continue to face possible U.S. sanctions with no future end date."
+  },
+  {
+   "group": "People and companies that help Iran get or develop chemical, biological, or nuclear weapons",
+   "how": "They would remain subject to required U.S. sanctions permanently."
+  },
+  {
+   "group": "The President and federal agencies that carry out sanctions",
+   "how": "They would keep the legal duty to impose these sanctions, with the law's existing exceptions, without it expiring."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

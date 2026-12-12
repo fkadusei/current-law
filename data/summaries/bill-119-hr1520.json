@@ -1,0 +1,40 @@
+{
+ "headline": "Bill would fully fund Congress, military construction, and veterans programs for 2027 and keep other agencies funded through March 19, 2027.",
+ "what_it_does": "This bill would provide full-year 2027 funding for Congress and its agencies, military construction, and the Department of Veterans Affairs. It would keep the rest of the federal government funded, mostly at 2026 levels, through March 19, 2027, which would prevent a partial shutdown when current funding runs out on December 11, 2026. It would also extend several expiring programs, including ones related to public health, human services, Medicare, transportation, agriculture, cybersecurity, defense production, and veterans benefits. It would also ban organ transplant providers that get federal money, and state and local government programs, from denying or limiting transplants because of a person's disability, except in limited cases.",
+ "who_it_affects": [
+  {
+   "group": "Federal employees and contractors",
+   "how": "Agencies would stay funded through March 19, 2027, avoiding a partial government shutdown in December 2026."
+  },
+  {
+   "group": "Veterans",
+   "how": "VA programs would get full-year 2027 funding, and some expiring veterans benefits authorities would be extended."
+  },
+  {
+   "group": "Military families and service members",
+   "how": "Military construction projects would receive full-year 2027 funding."
+  },
+  {
+   "group": "People with disabilities who need organ transplants",
+   "how": "Federally funded transplant providers and state and local programs could not deny or restrict their access to transplants because of their disability, except in limited cases."
+  },
+  {
+   "group": "Medicare beneficiaries and health care providers",
+   "how": "Certain expiring Medicare and public health programs would be extended."
+  },
+  {
+   "group": "Farmers and agriculture programs",
+   "how": "Some expiring agriculture programs and authorities would be extended."
+  },
+  {
+   "group": "Librarian of Congress, Government Publishing Office Director, and Register of Copyrights",
+   "how": "The rules for how people in these jobs are appointed and removed would change."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, temporary funding for most agencies would last until March 19, 2027, or until their full-year funding bill is passed, whichever comes first.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

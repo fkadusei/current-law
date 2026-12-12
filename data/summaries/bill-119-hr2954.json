@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would let the VA directly approve apprenticeship programs that operate in several states so veterans can use education benefits for them.",
+ "what_it_does": "This bill would let the Department of Veterans Affairs (VA) act as a state approving agency for apprenticeship programs that operate in more than one state. Normally, agencies set up by each state decide which programs qualify for VA education benefits. Under this bill, the VA itself could approve these multi-state, non-federal apprenticeship programs so veterans could use their benefits for them. The bill's title points to trucking, but the summary does not limit it to trucking programs.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and others who use VA education benefits",
+   "how": "They could use their benefits for multi-state apprenticeship programs that the VA approves directly."
+  },
+  {
+   "group": "Employers and groups that run apprenticeship programs in more than one state, such as trucking companies",
+   "how": "They could seek approval from the VA itself instead of working through approving agencies in each state."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "It would gain the power to approve multi-state apprenticeship programs for VA education benefits."
+  },
+  {
+   "group": "State approving agencies",
+   "how": "The VA would be able to take on some of the approval role they normally handle for programs that cross state lines."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

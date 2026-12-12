@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would have the GAO study federal programs that help small businesses guard against cyberattacks.",
+ "what_it_does": "The bill would require the Government Accountability Office (GAO), Congress's investigative agency, to study current federal programs, tools, and services that help small businesses spot and prepare for cybersecurity threats. The study would have to describe the most common cyberattacks on small businesses. It would also have to recommend ways to make these federal programs more effective, better known, and better coordinated. The bill passed the House and is now waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small businesses",
+   "how": "Federal cybersecurity help available to them would be reviewed, which could lead to recommended changes, though the bill itself would not change any services."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would be required to carry out the study and report its findings and recommendations."
+  },
+  {
+   "group": "Federal agencies that offer cybersecurity help to small businesses",
+   "how": "Their programs and resources would be examined as part of the GAO study."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would let more well-run banks with under $6 billion in assets get federal safety exams less often.",
+ "what_it_does": "Federal regulators regularly examine banks and other insured institutions that hold deposits. Smaller institutions that are well-capitalized and well-managed can qualify for less frequent exams, but only if they have less than $3 billion in assets. This bill would raise that limit to less than $6 billion, so more institutions could qualify for less frequent exams.",
+ "who_it_affects": [
+  {
+   "group": "Insured banks and savings institutions with $3 billion to under $6 billion in assets",
+   "how": "Those rated well-capitalized and well-managed in their latest exam would become eligible for less frequent federal exams."
+  },
+  {
+   "group": "Federal financial regulators",
+   "how": "They would examine some mid-sized banks less often than they do now."
+  },
+  {
+   "group": "Customers of affected banks",
+   "how": "Their banks could be reviewed by federal examiners less often if they qualify."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

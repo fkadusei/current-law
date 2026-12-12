@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would end the advisory committee on congressional records and shift oversight to annual reports and regular meetings.",
+ "what_it_does": "This bill would eliminate the Advisory Committee on the Records of Congress 60 days after it becomes law. Instead, the National Archives' Center for Legislative Archives would have to send a yearly report on how congressional records were managed and preserved to the National Archives, the Senate, and the House. The Archivist of the United States, the Secretary of the Senate, and the Clerk of the House would have to meet regularly to review the care of these records. The bill has passed the House and is now in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Members of the Advisory Committee on the Records of Congress",
+   "how": "Their committee would be shut down 60 days after the bill becomes law."
+  },
+  {
+   "group": "Center for Legislative Archives at the National Archives",
+   "how": "It would have to write and send a yearly report on the management and preservation of congressional records."
+  },
+  {
+   "group": "The Archivist of the United States, the Secretary of the Senate, and the Clerk of the House",
+   "how": "They would be required to meet regularly to review how congressional records are managed and preserved."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; the advisory committee would end 60 days after the bill is enacted.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

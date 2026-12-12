@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would update federal law sections on inspectors general, advisory committees, and government ethics to reflect recent changes and fix technical errors.",
+ "what_it_does": "This bill would update three parts of Title 5 of the U.S. Code: the chapters on Inspectors General, Federal Advisory Committees, and Ethics in Government. It would fold in changes from laws passed after October 19, 2021, that amended or repealed parts of those chapters. It would also fix related technical errors. The summary does not describe any new rules or policy changes beyond keeping the text current.",
+ "who_it_affects": [
+  {
+   "group": "Federal inspectors general and their offices",
+   "how": "The written law that governs their work would be updated to match changes Congress has already made."
+  },
+  {
+   "group": "Federal advisory committees and their members",
+   "how": "The chapter of law covering these committees would be brought up to date and have technical errors corrected."
+  },
+  {
+   "group": "Federal officials covered by government ethics rules",
+   "how": "The ethics chapter of the code would be updated to reflect recent laws and fix technical mistakes."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

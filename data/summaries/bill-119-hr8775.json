@@ -1,0 +1,24 @@
+{
+ "headline": "Bill passed by the House would bar people convicted of sex offenses against minors from union leadership roles for 13 years.",
+ "what_it_does": "Current law already bars people convicted of certain serious crimes, such as robbery, bribery, murder, or rape, from holding certain union-related jobs for 13 years after their conviction or prison time. This bill would add sex offenses against a minor to that list of crimes. The bill has passed the House but is not law; it has been sent to the Senate.",
+ "who_it_affects": [
+  {
+   "group": "People convicted of a sex offense against a minor",
+   "how": "They would be barred for 13 years after conviction or imprisonment from serving as union leaders, union consultants or advisors, or employer labor consultants or representatives in collective bargaining."
+  },
+  {
+   "group": "Labor unions",
+   "how": "They could not place people with these convictions in leadership, consultant, or advisor roles during the 13-year period."
+  },
+  {
+   "group": "Employers and their labor relations consultants",
+   "how": "They could not use people with these convictions as labor consultants or representatives in collective bargaining during the 13-year period."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

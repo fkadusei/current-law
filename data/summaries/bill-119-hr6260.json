@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would treat groups that post bail, including charitable bail funds, as being in the insurance business under federal law.",
+ "what_it_does": "The bill would widen the federal definition of \"business of insurance\" used in insurance fraud crimes to include posting cash bail, criminal bail bonds, and federal immigration bail bonds. Groups that pay bail for defendants, such as charitable bail funds, would count as being in the insurance business. That would make them subject to federal insurance fraud laws, state licensing rules, and oversight by state insurance commissions. The bill has passed the House and is now with the Senate Judiciary Committee.",
+ "who_it_affects": [
+  {
+   "group": "Charitable bail funds and other nonprofits that pay bail",
+   "how": "They would be treated as insurance businesses, so they could need state insurance licenses and be regulated by state insurance commissions."
+  },
+  {
+   "group": "Bail bond companies and others who post bail for a fee",
+   "how": "Their bail activities would fall under federal criminal laws on insurance fraud."
+  },
+  {
+   "group": "Organizations that post federal immigration bail bonds",
+   "how": "Posting immigration bonds would count as the business of insurance under federal law, bringing the same fraud laws and state regulation."
+  },
+  {
+   "group": "People charged with crimes or held in immigration detention who rely on outside groups to pay bail",
+   "how": "The groups that help them post bail would face new licensing and regulatory requirements."
+  },
+  {
+   "group": "State insurance regulators",
+   "how": "They would gain oversight of organizations that post bail, including bail funds."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

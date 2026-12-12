@@ -1,0 +1,24 @@
+{
+ "headline": "Pending resolution would block a proposed US sale of military equipment and services to the United Arab Emirates.",
+ "what_it_does": "This joint resolution would let Congress formally reject a planned foreign military sale of certain defense items and services to the government of the United Arab Emirates. If it became law, the sale could not go forward. The title does not say which weapons or services are involved, and no official summary is available. A Senate vote to pull it out of committee failed 39 to 56 on June 11, 2025.",
+ "who_it_affects": [
+  {
+   "group": "Government of the United Arab Emirates",
+   "how": "It would not receive the defense items and services covered by the proposed sale."
+  },
+  {
+   "group": "US defense companies supplying the sale",
+   "how": "They could lose the business tied to this particular sale."
+  },
+  {
+   "group": "US State and Defense Departments",
+   "how": "They would be barred from carrying out this specific sale."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

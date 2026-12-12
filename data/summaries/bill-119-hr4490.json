@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would let the President grant diplomatic-style legal protections and tax breaks to ASEAN, Pacific Islands Forum, CARICOM, CERN, and the African Union's UN mission.",
+ "what_it_does": "The bill would allow the President to give four international groups the same protections other international organizations get under U.S. law, such as immunity from certain lawsuits and exemption from property taxes. The four groups are the Association of Southeast Asian Nations (ASEAN), the Pacific Islands Forum, the Caribbean Community (CARICOM), and the European Organization for Nuclear Research (CERN). It would also allow the President to give the African Union's observer mission to the United Nations the same privileges that member countries' UN missions receive. The bill passed the House and is now waiting in the Senate.",
+ "who_it_affects": [
+  {
+   "group": "ASEAN, the Pacific Islands Forum, CARICOM, and CERN",
+   "how": "These organizations and their offices in the U.S. could be shielded from certain lawsuits and freed from paying property taxes if the President chooses to extend these protections."
+  },
+  {
+   "group": "The African Union's observer mission to the United Nations",
+   "how": "The mission could receive the same privileges and immunities that member countries' missions to the UN receive."
+  },
+  {
+   "group": "People and businesses in the U.S. who deal with these organizations",
+   "how": "They could be limited in their ability to sue these organizations in U.S. courts over certain matters."
+  },
+  {
+   "group": "State and local governments where these organizations hold property",
+   "how": "They could lose property tax income from buildings or land owned by these organizations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

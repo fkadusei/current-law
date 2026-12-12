@@ -1,0 +1,24 @@
+{
+ "headline": "Pending bill would have an outside research center review VA claim forms and recommend ways to make them clearer.",
+ "what_it_does": "The Department of Veterans Affairs (VA) would have to try to reach an agreement with a federally funded research and development center to study the forms the VA sends to people filing claims. The center would give the VA a written report with recommendations for making the forms clearer and better organized. The VA would have to put certain of those recommendations into practice within two years after getting the report.",
+ "who_it_affects": [
+  {
+   "group": "Veterans and others who file claims with the VA",
+   "how": "They could receive VA forms that are reworded or reorganized to be easier to understand."
+  },
+  {
+   "group": "Department of Veterans Affairs",
+   "how": "The VA would have to arrange the outside review and carry out certain recommendations within two years of receiving the report."
+  },
+  {
+   "group": "Federally funded research and development centers",
+   "how": "One such center would be hired to study the VA's claim forms and write recommendations."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the VA would have two years after receiving the assessment to carry out certain recommendations.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

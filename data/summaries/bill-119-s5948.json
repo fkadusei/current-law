@@ -1,0 +1,20 @@
+{
+ "headline": "Senate-passed bill would extend the EPA's authority to collect fees under the Toxic Substances Control Act.",
+ "what_it_does": "This bill would change the Toxic Substances Control Act, the main federal law the EPA uses to review and regulate chemicals. Based on its title, it would extend the EPA's power to charge fees to companies whose chemicals it reviews. The title also says it covers \"other purposes,\" but no official summary is available to explain what those are. The bill passed the Senate but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Companies that make or import chemicals",
+   "how": "They would likely keep paying fees to the EPA for chemical reviews if the fee authority is extended."
+  },
+  {
+   "group": "The Environmental Protection Agency (EPA)",
+   "how": "The agency would keep its authority to collect fees that help pay for its chemical review work."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

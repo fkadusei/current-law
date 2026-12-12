@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would make FERC the sole lead agency for environmental reviews of natural gas pipelines and LNG terminals and speed up approvals.",
+ "what_it_does": "If it became law, this bill would make the Federal Energy Regulatory Commission (FERC) the only lead agency coordinating environmental reviews of natural gas pipelines and liquefied natural gas (LNG) import or export terminals, and other agencies would have to accept FERC's scope for those reviews. FERC would have to invite other federal, state, local, and tribal agencies to take part by set deadlines, and agencies would have to do their reviews at the same time. FERC could not set a final decision deadline more than 90 days after the environmental review is done. Project applicants would no longer need a state water quality certification under Section 401 of the Clean Water Act, though FERC would have to coordinate with affected states.",
+ "who_it_affects": [
+  {
+   "group": "Natural gas pipeline and LNG terminal companies",
+   "how": "They would face one lead reviewing agency, faster decision deadlines, and no need for state Clean Water Act Section 401 certifications."
+  },
+  {
+   "group": "State governments",
+   "how": "They would lose the power to grant or deny water quality certifications for these projects, but FERC would have to coordinate with them on possible water discharges."
+  },
+  {
+   "group": "Federal, local, and tribal agencies",
+   "how": "They would have to follow FERC's review scope, meet deadlines to join reviews, and run their reviews at the same time as others."
+  },
+  {
+   "group": "Federal Energy Regulatory Commission",
+   "how": "It would take on the sole lead role in these reviews and would have to consult with the Transportation Security Administration on pipeline security."
+  },
+  {
+   "group": "Landowners and communities near proposed projects",
+   "how": "Reviews could move faster, and agencies would have to consider data gathered by aerial or other remote methods, such as drones, when applicants submit it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

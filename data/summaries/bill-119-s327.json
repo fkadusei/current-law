@@ -1,0 +1,24 @@
+{
+ "headline": "Senate-passed bill would bar US taxpayers from using the foreign tax credit or a deduction for taxes paid to Russia.",
+ "what_it_does": "The bill would stop US taxpayers from claiming the foreign tax credit for taxes paid, accrued, or deemed paid to Russia. That credit normally lets people and companies reduce their US taxes by the amount of income taxes they paid to another country. The bill would also stop taxpayers from taking an itemized deduction for those Russian taxes. The credit ban would last until normal US trade relations with Russia are restored under an existing 2022 law.",
+ "who_it_affects": [
+  {
+   "group": "US companies with business or income in Russia",
+   "how": "They could no longer lower their US taxes by the amount of taxes they pay to Russia, which could raise their total tax bill."
+  },
+  {
+   "group": "US individuals who earn income in Russia and pay Russian taxes",
+   "how": "They would lose both the foreign tax credit and the itemized deduction for those Russian taxes."
+  },
+  {
+   "group": "The Russian government",
+   "how": "US taxpayers would have less tax reason to keep earning income that is taxed in Russia, according to the bill's stated aim."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law: the credit ban would start 30 days after enactment and the deduction ban 90 days after enactment.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

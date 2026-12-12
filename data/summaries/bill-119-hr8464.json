@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would require federal agencies to pause or hold back payments that show signs of a high risk of fraud.",
+ "what_it_does": "Federal agencies would have to pause, add conditions to, or split up payment requests before approving them if they have good reason to believe the payments carry a high risk of fraud or error. These actions would have to be based on documented fraud warning signs, apply only to the risky part of a payment, and last only as long as needed to check it. The Treasury Department would have to send approved payments back to agencies for review if its Do Not Pay system flags them as high risk. Federal workers would not be personally liable for actions taken in good faith under the bill.",
+ "who_it_affects": [
+  {
+   "group": "People, businesses, and organizations that receive federal payments",
+   "how": "Their payments could be delayed, conditioned, or partly held back if flagged as a high fraud risk while eligibility or accuracy is checked."
+  },
+  {
+   "group": "Federal agencies that make payments",
+   "how": "They would be required to take corrective action on payment requests that show documented signs of elevated fraud risk before approving them."
+  },
+  {
+   "group": "Treasury Department",
+   "how": "It would have to return approved payment requests to agencies when its Do Not Pay system flags them as high fraud risk."
+  },
+  {
+   "group": "Federal officers and employees",
+   "how": "They would be protected from personal liability for good-faith actions taken under the bill."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

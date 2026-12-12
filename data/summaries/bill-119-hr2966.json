@@ -1,0 +1,36 @@
+{
+ "headline": "House-passed bill would limit two SBA small business loan programs to U.S. citizens, nationals, and green card holders.",
+ "what_it_does": "This bill would change the application rules for the Small Business Administration's 7(a) and 504 loan programs. Applicants would have to give their date of birth and certify that they, or all beneficial owners of the business, are U.S. citizens, U.S. nationals, or lawful permanent residents. It would make certain people ineligible for these loans, including asylees, refugees, visa holders, nonimmigrants, DACA recipients, and people without lawful immigration status. The bill has passed the House but is not law; it is now with a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Small business owners applying for SBA 7(a) or 504 loans",
+   "how": "They would have to provide their date of birth and certify the citizenship or permanent resident status of the applicant or all beneficial owners."
+  },
+  {
+   "group": "Refugees and people granted asylum who own or want to start businesses",
+   "how": "They would no longer be eligible for SBA 7(a) or 504 loans."
+  },
+  {
+   "group": "DACA recipients",
+   "how": "They would be barred from getting SBA 7(a) or 504 loans."
+  },
+  {
+   "group": "Visa holders and others with nonimmigrant status",
+   "how": "They would be ineligible for these SBA loans, including as beneficial owners of an applying business."
+  },
+  {
+   "group": "People without lawful immigration status",
+   "how": "The bill would state that they are ineligible for SBA 7(a) and 504 loans."
+  },
+  {
+   "group": "Lenders that make SBA-backed loans",
+   "how": "They would be handling loan applications that include new date-of-birth and citizenship certification requirements."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

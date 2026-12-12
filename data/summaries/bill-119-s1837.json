@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would let people sue over sexually explicit deepfakes of them and raise damages for sharing intimate images without consent.",
+ "what_it_does": "The bill would let a person sue in federal court anyone who knowingly shares, makes or keeps to share, or asks for and receives a realistic fake intimate image of them made with AI or other technology, without their consent. It would also let victims of real intimate images shared without consent win punitive damages and the profits the wrongdoer made, on top of what current law allows. Victims would have 10 years to sue, starting when they discover the violation or turn 18, whichever is later.",
+ "who_it_affects": [
+  {
+   "group": "People shown in sexually explicit deepfakes without their consent",
+   "how": "They would gain a new right to sue in federal court for damages, costs, and court orders to stop the conduct."
+  },
+  {
+   "group": "People whose real intimate images are shared without consent",
+   "how": "They could recover punitive damages and the other side's profits, in addition to remedies already available."
+  },
+  {
+   "group": "People who make, share, or request fake intimate images of real people",
+   "how": "They could be sued and ordered to pay damages if they act knowingly and without the person's consent."
+  },
+  {
+   "group": "Minors depicted in such images",
+   "how": "Their 10-year window to sue would not start until they turn 18, or later if they discover the violation later."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

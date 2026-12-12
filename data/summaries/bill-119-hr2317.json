@@ -1,0 +1,40 @@
+{
+ "headline": "Pending bill would transfer some federal land in Nevada to state and local governments, protect other areas as wilderness, and add tribal trust land.",
+ "what_it_does": "This bill would move ownership of certain Forest Service and Bureau of Land Management land in Nevada to the state, several counties and cities, and local agencies for economic development, recreation, or public uses. It would also set aside some federal land as protected wilderness. It would let Nevada use the former Jean Prison site for other purposes and allow a shared federal office complex in Nevada. It would also place land into trust for the Washoe Tribe of Nevada and California.",
+ "who_it_affects": [
+  {
+   "group": "State of Nevada",
+   "how": "The state would receive some federal land and could use the Jean Prison site for purposes other than a prison."
+  },
+  {
+   "group": "Douglas, Clark, Pershing, and Elko Counties",
+   "how": "These counties would receive federal land for economic development, recreation, or public purposes."
+  },
+  {
+   "group": "Carson City and the cities of Elko, Fernley, and Sparks",
+   "how": "These cities would receive federal land for economic development, recreation, or public purposes."
+  },
+  {
+   "group": "Incline Village General Improvement District and Truckee River Flood Management Authority",
+   "how": "These local agencies would receive federal land for public uses."
+  },
+  {
+   "group": "Washoe Tribe of Nevada and California",
+   "how": "Land would be taken into trust by the federal government for the tribe."
+  },
+  {
+   "group": "Federal land agencies in Nevada",
+   "how": "The Bureau of Land Management, Forest Service, Fish and Wildlife Service, Bureau of Reclamation, and Bureau of Indian Affairs could get a shared office complex in Nevada."
+  },
+  {
+   "group": "People who use public lands in northern Nevada",
+   "how": "Some areas would become protected wilderness with stricter use rules, while other land would leave federal ownership."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

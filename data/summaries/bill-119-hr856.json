@@ -1,0 +1,24 @@
+{
+ "headline": "House-passed bill would have the White House budget office study whether buying from the lowest-priced acceptable bidder creates national security risks.",
+ "what_it_does": "The Office of Management and Budget (OMB) would review how federal agencies buy goods and services. It would check whether rules that let agencies pick the lowest-priced offer that meets minimum standards have created any national security risks. OMB would then report its findings to Congress. The bill passed the House and is waiting in a Senate committee.",
+ "who_it_affects": [
+  {
+   "group": "Office of Management and Budget",
+   "how": "It would have to carry out the review of agency purchasing and send a report to Congress."
+  },
+  {
+   "group": "Federal agencies that buy goods and services",
+   "how": "Their purchasing activities would be reviewed as part of OMB's study."
+  },
+  {
+   "group": "Companies that bid on federal contracts",
+   "how": "The contracting rules they compete under, which award deals to the lowest-priced acceptable offer, would be studied for security risks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

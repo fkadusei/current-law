@@ -1,0 +1,32 @@
+{
+ "headline": "Pending bill would bar US money given to global lenders like the IMF from funding shrimp farming, processing, or exports in other countries.",
+ "what_it_does": "If it became law, the Treasury Department would have to attach a condition to any federal money given to international financial institutions, such as the International Monetary Fund: the money could not be used for shrimp farming, shrimp processing, or shrimp exports in any foreign country. Current law already tells US leaders at these institutions to oppose loans for producing export goods that are in surplus worldwide and would seriously hurt US producers. The bill would also require the Government Accountability Office to check every year whether US leaders at these institutions are following that rule and report to Congress.",
+ "who_it_affects": [
+  {
+   "group": "US shrimpers and shrimp processors",
+   "how": "Foreign shrimp businesses they compete with could no longer get financing from global lenders that use US funds."
+  },
+  {
+   "group": "Shrimp farmers, processors, and exporters in other countries",
+   "how": "They would lose access to projects funded by international financial institutions using US money."
+  },
+  {
+   "group": "International financial institutions such as the IMF",
+   "how": "US funding to them would come with a ban on using that money for foreign shrimp-related activities."
+  },
+  {
+   "group": "US Treasury Department",
+   "how": "It would have to add the shrimp condition to any federal funds it provides to these institutions."
+  },
+  {
+   "group": "Government Accountability Office",
+   "how": "It would have to investigate and report to Congress each year on whether US leaders at these institutions follow Treasury's instructions on surplus commodities."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

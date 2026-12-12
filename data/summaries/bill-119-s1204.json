@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would let spouses of fallen, missing, or totally disabled service members use a Labor Department job-help program for disabled veterans.",
+ "what_it_does": "The Disabled Veterans' Outreach Program, run by the Department of Labor, gives career and job services mainly to disabled veterans. This bill would open that program to certain spouses. Eligible spouses would include those of service members or veterans who died in service or from a service-connected disability, those missing or held captive for more than 90 days, and those with a total permanent service-connected disability.",
+ "who_it_affects": [
+  {
+   "group": "Surviving spouses of service members who died while serving",
+   "how": "They would become eligible for career and employment services through the program."
+  },
+  {
+   "group": "Surviving spouses of veterans who died from a service-connected disability or while rated totally disabled",
+   "how": "They would become eligible for the same job and career help disabled veterans receive."
+  },
+  {
+   "group": "Spouses of active-duty members missing in action, captured, or detained by a foreign government for more than 90 days",
+   "how": "They would be able to get career and employment services from the program."
+  },
+  {
+   "group": "Spouses of veterans with a total permanent service-connected disability",
+   "how": "They would gain access to the program's job and career services."
+  },
+  {
+   "group": "Department of Labor",
+   "how": "It would need to serve these additional spouses through the Disabled Veterans' Outreach Program."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

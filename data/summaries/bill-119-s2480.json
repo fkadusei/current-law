@@ -1,0 +1,24 @@
+{
+ "headline": "Bill would require Homeland Security to publicly release a full unclassified 2022 report on threats to U.S. telecommunications networks.",
+ "what_it_does": "The bill would require the Department of Homeland Security to make public the complete unclassified report called \"U.S. Telecommunications Insecurity 2022.\" That report describes threats to U.S. telecommunications networks. The summary does not describe any new rules or spending beyond releasing the report.",
+ "who_it_affects": [
+  {
+   "group": "Department of Homeland Security",
+   "how": "The department would have to publicly release the full unclassified version of the 2022 telecom security report."
+  },
+  {
+   "group": "Telecommunications companies",
+   "how": "Phone and internet providers would see an assessment of threats to their networks made public."
+  },
+  {
+   "group": "Members of the public, including phone and internet users",
+   "how": "People would be able to read the government's unclassified report on threats to U.S. telecom networks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

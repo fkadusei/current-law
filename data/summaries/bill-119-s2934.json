@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would bar private lawsuits in U.S. courts to enforce certain foreign court rulings tied to U.S. sanctions or export controls.",
+ "what_it_does": "The bill would stop private parties from going to federal or state court to enforce some foreign court judgments or arbitration awards. This would apply when the foreign case came from a contract that couldn't be carried out because someone was following U.S. sanctions. It would also apply when the foreign court claimed authority over the case because of U.S. sanctions, export controls, or a foreign law passed in response to them. The federal government could still bring these kinds of claims.",
+ "who_it_affects": [
+  {
+   "group": "U.S. companies that follow U.S. sanctions or export controls",
+   "how": "They would be shielded from having certain foreign judgments against them enforced in U.S. courts by private parties."
+  },
+  {
+   "group": "Foreign parties holding judgments or arbitration awards tied to U.S. sanctions",
+   "how": "They would not be able to use federal or state courts to collect on those judgments or awards."
+  },
+  {
+   "group": "Federal and state courts",
+   "how": "They would have to turn away these private enforcement claims, including ones already pending when the bill becomes law."
+  },
+  {
+   "group": "The federal government",
+   "how": "It would still be allowed to file claims to enforce these foreign judgments or awards."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; if enacted, it would apply to claims pending on or after the date it becomes law.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

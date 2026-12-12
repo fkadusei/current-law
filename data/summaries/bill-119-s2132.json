@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would bar certain former top executive branch officials from lobbying for countries like China, Iran, North Korea, or Russia.",
+ "what_it_does": "The bill would make it illegal for certain former presidential appointees to knowingly represent, help, or advise a \"foreign country of concern\" with the goal of influencing decisions by U.S. government officials. Examples of these countries include China, Iran, North Korea, and Russia. The ban would cover only people appointed after the bill becomes law, and the ban itself would expire five years after enactment. The State Department could propose changes to the list of countries, and Congress would have to pass those changes.",
+ "who_it_affects": [
+  {
+   "group": "Heads and deputy heads of executive branch departments and agencies",
+   "how": "If appointed after the bill becomes law, they would be barred after leaving office from working to influence U.S. officials on behalf of countries of concern."
+  },
+  {
+   "group": "Other Senate-confirmed officials in executive branch departments and agencies",
+   "how": "If appointed after the bill becomes law, they would face the same ban on representing or advising countries of concern."
+  },
+  {
+   "group": "Governments of countries of concern, such as China, Iran, North Korea, and Russia",
+   "how": "They would be unable to legally hire covered former U.S. officials to help influence U.S. government decisions."
+  },
+  {
+   "group": "Department of State",
+   "how": "It would be allowed to propose changes to the list of countries of concern for Congress to consider."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If enacted, the ban would apply to people appointed on or after the date of enactment and would expire five years after that date.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}

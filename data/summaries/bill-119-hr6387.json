@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would widen which smoke and weather events states can exclude from federal air quality violation counts.",
+ "what_it_does": "Under the Clean Air Act, EPA can ignore air pollution readings caused by 'exceptional events' when deciding if an area breaks national air quality standards. This bill would count human actions meant to mimic natural events, such as prescribed burns, as exceptional events, and would stop excluding heat waves, droughts, and unusual stagnant air. It would require EPA to revise its rules for handling air monitoring data affected by efforts to reduce wildfire risk. When several states file petitions about the same event, EPA would have to do regional modeling and analysis.",
+ "who_it_affects": [
+  {
+   "group": "State air quality agencies",
+   "how": "They would have more types of events they could ask EPA to exclude from air quality violation decisions."
+  },
+  {
+   "group": "Land and forest managers who use prescribed burns",
+   "how": "Smoke from burns meant to reduce wildfire risk could more easily be left out of air quality violation counts."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "EPA would have to rewrite its exceptional events rules and do regional modeling when multiple states petition about the same event."
+  },
+  {
+   "group": "People living in areas with smoke or poor air quality",
+   "how": "Some high pollution readings in their area might not count toward whether the area is found to violate federal air standards."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-12"
+}
