@@ -23,10 +23,10 @@ const votes = [...bill.votes].reverse(); // newest first
 const actions = [...bill.actions].reverse();
 const KIND = { passage: "", cloture: "Vote to end debate", proceed: "Vote to take it up" };
 ---
-<Base title={title} kind="In Congress" description={s?.headline || bill.title}>
+<Base title={title} kind="Bills in Congress Now" description={s?.headline || bill.title}>
   <section slot="hero" class="law-hero" style={`--lc:${color.bg};--lf:${color.fg}`}>
     <div class="wrap">
-      <p class="crumbs"><a href={`${base}/in-congress/`}>In Congress</a> › {congressLabel(bill.congress)}</p>
+      <p class="crumbs"><a href={`${base}/in-congress/`}>Bills in Congress Now</a> › {congressLabel(bill.congress)}</p>
       <p class="eyebrow">{bill.bill} · {bill.stage_label}{bill.stage_date ? ` ${formatDate(bill.stage_date)}` : ""}{bill.policy_area ? ` · ${bill.policy_area}` : ""}</p>
       <h1>{title}</h1>
       {bill.short_title && bill.title !== bill.short_title && <p class="official-title">{bill.title}</p>}
