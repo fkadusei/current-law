@@ -18,24 +18,6 @@
   "control": {}
  },
  {
-  "id": "pl-119-161",
-  "congress": 119,
-  "public_law": "119-161",
-  "bill": "HR 9496",
-  "title": "End Tax Penalties on American Hostages Act",
-  "enacted": "2026-12-09",
-  "president": {
-   "id": "trump-2",
-   "name": "Donald Trump",
-   "party": "Republican"
-  },
-  "became_law": "signed",
-  "policy_area": "Taxation",
-  "recorded_vote": false,
-  "party_color": null,
-  "control": {}
- },
- {
   "id": "pl-119-160",
   "congress": 119,
   "public_law": "119-160",
@@ -49,6 +31,24 @@
   },
   "became_law": "signed",
   "policy_area": "Government Operations and Politics",
+  "recorded_vote": false,
+  "party_color": null,
+  "control": {}
+ },
+ {
+  "id": "pl-119-161",
+  "congress": 119,
+  "public_law": "119-161",
+  "bill": "HR 9496",
+  "title": "End Tax Penalties on American Hostages Act",
+  "enacted": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Taxation",
   "recorded_vote": false,
   "party_color": null,
   "control": {}
