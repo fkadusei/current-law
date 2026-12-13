@@ -1,5 +1,5 @@
 // Compact list of every bill pending in the current Congress. Read by the
-// "In Congress" page (bills still in committee) and by the chat assistant.
+// "Bills in Congress Now" page (bills still in committee) and by the chat assistant.
 // Each row: [id, bill, title, stage, stage_label, latest_action_date, topic,
 //            sponsor, sponsor_party, sponsor_state, headline, bipartisan, recorded_votes, origin]
 import { allBills, sponsorName, isBipartisan } from "../../lib/data.js";
