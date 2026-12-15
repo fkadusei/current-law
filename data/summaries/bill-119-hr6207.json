@@ -1,0 +1,28 @@
+{
+ "headline": "House-passed bill would bar companies getting CHIPS Act money from buying chipmaking equipment from Chinese, Iranian, North Korean, or Russian-linked firms.",
+ "what_it_does": "Companies that receive federal CHIPS Act funds would be barred from buying, installing, or using certain semiconductor manufacturing equipment made by \"foreign entities of concern\" or their subsidiaries for the funded project. These include companies owned or controlled by China, Iran, North Korea, or Russia. The Commerce Department would have to write this ban into each funding agreement, and it would last 10 years from the date the agreement is signed. Commerce could waive the ban in some cases, such as when the equipment is not made in the U.S. or allied countries in enough quantity or good enough quality.",
+ "who_it_affects": [
+  {
+   "group": "Semiconductor companies receiving CHIPS Act funding",
+   "how": "They would be barred from using certain chipmaking equipment from companies tied to China, Iran, North Korea, or Russia on federally funded projects for 10 years, unless they get a waiver."
+  },
+  {
+   "group": "Chipmaking equipment makers owned or controlled by China, Iran, North Korea, or Russia",
+   "how": "They would lose sales of certain equipment to CHIPS-funded projects in the United States."
+  },
+  {
+   "group": "Chipmaking equipment makers in the U.S. and allied or partner countries",
+   "how": "They could become the main suppliers for CHIPS-funded projects that can no longer buy from the restricted foreign companies."
+  },
+  {
+   "group": "Department of Commerce",
+   "how": "It would have to add these restrictions to each CHIPS funding agreement and decide whether to grant waivers."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, the restrictions in each funding agreement would last 10 years from the date that agreement is signed.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-15"
+}

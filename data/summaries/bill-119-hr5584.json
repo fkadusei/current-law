@@ -1,0 +1,28 @@
+{
+ "headline": "Bill would let the National Science Foundation give grants to build AI literacy lessons and teacher training for K-12 schools.",
+ "what_it_does": "The LIFT AI Act would allow the National Science Foundation to award competitive, merit-based grants to colleges and universities, nonprofit groups, and partnerships of these groups. The money would support teaching K-12 students and teachers about artificial intelligence (AI). Grants could pay for research and development of curricula, classroom materials, teacher training, and ways to measure how well students learn about AI. The bill passed the House but is not law.",
+ "who_it_affects": [
+  {
+   "group": "Colleges and universities",
+   "how": "They could apply for federal grants to develop AI literacy lessons, materials, and teacher training for K-12 schools."
+  },
+  {
+   "group": "Nonprofit organizations",
+   "how": "They could apply for grants, alone or in partnerships, to create and test AI education programs for K-12 schools."
+  },
+  {
+   "group": "K-12 teachers",
+   "how": "They could receive professional development and new teaching materials on artificial intelligence developed with grant funds."
+  },
+  {
+   "group": "K-12 students",
+   "how": "They could gain access to new lessons and materials designed to teach them about artificial intelligence."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-15"
+}

@@ -1,0 +1,32 @@
+{
+ "headline": "House-passed bill would require a national strategy to better coordinate federal programs that help expand high-speed internet access.",
+ "what_it_does": "The bill would require the National Telecommunications and Information Administration (NTIA) to create and carry out a national strategy to better coordinate federal broadband programs, with the goal of high-speed, affordable internet across the country. The strategy would also need to address costs, barriers, and paperwork burdens for state, local, and tribal governments that take part in these programs. NTIA would have to publish an implementation plan for public comment, spelling out agency roles and how agencies would be held accountable, and would report to and brief Congress on progress. The Government Accountability Office would then report to Congress on how well the strategy and plan work and suggest improvements.",
+ "who_it_affects": [
+  {
+   "group": "State, local, and tribal governments",
+   "how": "The strategy would have to address the barriers, costs, and administrative burdens they face when taking part in federal broadband programs."
+  },
+  {
+   "group": "Federal agencies that run broadband programs",
+   "how": "They would be assigned roles and responsibilities under the implementation plan and held accountable for meeting its objectives."
+  },
+  {
+   "group": "The National Telecommunications and Information Administration",
+   "how": "It would have to write the national strategy and implementation plan, seek public comment, and regularly brief Congress."
+  },
+  {
+   "group": "Members of the public interested in internet access policy",
+   "how": "They would get a chance to comment on the implementation plan before it is finalized."
+  },
+  {
+   "group": "The Government Accountability Office",
+   "how": "It would have to review the strategy and plan and report its findings and recommendations to Congress."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-15"
+}
