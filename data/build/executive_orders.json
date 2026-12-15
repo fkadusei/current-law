@@ -54737,5 +54737,32 @@
    "model": "claude-opus-5-5",
    "written": "2026-12-12"
   }
+ },
+ {
+  "id": "eo-14442",
+  "number": "14442",
+  "title": "Protecting Americans From Foreign Extremism",
+  "signed": "2026-12-09",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+  "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25588.pdf",
+  "citation": "91 FR 82959",
+  "status_notes": null,
+  "abstract": null,
+  "summary": {
+   "headline": "Executive order titled \"Protecting Americans From Foreign Extremism\" was signed on December 9, 2026; few details are available.",
+   "what_it_does": "Only the title of this executive order is available, with no summary or text. The title suggests it deals with how the federal government responds to extremism linked to foreign sources. The specific rules, agencies, and actions involved cannot be confirmed from the title alone.",
+   "who_it_affects": [],
+   "when_it_takes_effect": null,
+   "ceremonial": false,
+   "confidence": "low",
+   "ai_generated": true,
+   "model": "claude-opus-5-5",
+   "written": "2026-12-15"
+  }
  }
 ]
