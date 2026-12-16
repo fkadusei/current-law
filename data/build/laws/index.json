@@ -1,5 +1,37 @@
 [
  {
+  "id": "pl-119-163",
+  "congress": 119,
+  "public_law": "119-163",
+  "bill": "HR 1520",
+  "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+  "enacted": "2026-12-12",
+  "president": {
+   "id": "trump-2",
+   "name": "Donald Trump",
+   "party": "Republican"
+  },
+  "became_law": "signed",
+  "policy_area": "Economics and Public Finance",
+  "recorded_vote": true,
+  "party_color": {
+   "side": "R",
+   "share": 0.542,
+   "r_yeas": 230,
+   "d_yeas": 194,
+   "shade": 0.085,
+   "party_line": null,
+   "zero_yeas_by_chamber": {
+    "House": [],
+    "Senate": []
+   }
+  },
+  "control": {
+   "House": "R",
+   "Senate": "R"
+  }
+ },
+ {
   "id": "pl-119-162",
   "congress": 119,
   "public_law": "119-162",

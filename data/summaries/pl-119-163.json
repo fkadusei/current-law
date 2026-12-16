@@ -1,0 +1,40 @@
+{
+ "headline": "Law funds Congress, military construction, and veterans programs for 2027, keeps other agencies funded to March 19, 2027, and bars disability-based organ transplant denials.",
+ "what_it_does": "This law gives full-year 2027 funding to the legislative branch, military construction, and the Department of Veterans Affairs. It keeps the rest of the federal government funded, mostly at 2026 levels, until March 19, 2027, or until full-year funding passes, which prevents a partial shutdown after December 11, 2026. It extends several expiring programs, including ones for public health, human services, Medicare, surface transportation, agriculture, cybersecurity, defense production, and veterans benefits. It also changes how the Librarian of Congress, the head of the Government Publishing Office, and the Register of Copyrights are appointed and removed.",
+ "who_it_affects": [
+  {
+   "group": "Veterans",
+   "how": "The Department of Veterans Affairs gets full-year 2027 funding, and some expiring veterans benefit authorities are extended."
+  },
+  {
+   "group": "Federal employees and contractors at agencies outside the legislative branch, military construction, and VA",
+   "how": "Their agencies stay funded through March 19, 2027, avoiding a partial shutdown, but mostly at 2026 spending levels."
+  },
+  {
+   "group": "People with disabilities who need organ transplants",
+   "how": "Transplant providers that get federal money, as well as state and local government programs, generally cannot deny or limit their access to transplants because of a disability."
+  },
+  {
+   "group": "Organ transplant providers that receive federal funds",
+   "how": "They must not deny or restrict transplants based on a person's disability, except in limited circumstances."
+  },
+  {
+   "group": "Medicare beneficiaries and users of public health and human services programs",
+   "how": "Certain expiring Medicare, public health, and human services programs and authorities are extended."
+  },
+  {
+   "group": "Military service members and families",
+   "how": "Military construction projects receive full-year 2027 funding."
+  },
+  {
+   "group": "Congressional staff and legislative branch agencies",
+   "how": "They receive full-year 2027 funding, and the rules for appointing and removing the Librarian of Congress, Government Publishing Office Director, and Register of Copyrights change."
+  }
+ ],
+ "when_it_takes_effect": "Enacted December 12, 2026; temporary funding for most agencies runs through March 19, 2027, or until full-year funding is enacted, whichever comes first.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-16"
+}
