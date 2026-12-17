@@ -1,0 +1,40 @@
+{
+ "headline": "The House rejected the yearly defense policy bill for 2027, which would have set military programs, troop levels, pay policy, and more.",
+ "what_it_does": "This bill would have set the rules and spending limits for Defense Department programs in fiscal year 2027, including buying aircraft, ships, and armored vehicles, setting troop numbers, and shaping military pay and health care. It would also have covered military construction, nuclear weapons programs at the Energy Department, intelligence activities, and defense policy toward the Middle East, Europe, and the Indo-Pacific. It would have added sanctions on people and companies that help ships carrying Russian oil products. It also would have tightened aircraft tracking rules, changed water infrastructure programs, and set wildfire-related rules for managing federal forests.",
+ "who_it_affects": [
+  {
+   "group": "Active duty and reserve service members",
+   "how": "It would have set troop strength levels and policies on military pay and health care."
+  },
+  {
+   "group": "Military families",
+   "how": "It would have set policy for military health care and compensation that families rely on."
+  },
+  {
+   "group": "Defense contractors",
+   "how": "It would have authorized purchases of aircraft, ships, and vehicles and changed Defense Department contracting rules."
+  },
+  {
+   "group": "Foreign people and companies that service ships carrying Russian oil products",
+   "how": "They could have faced U.S. sanctions."
+  },
+  {
+   "group": "Pilots and aircraft owners",
+   "how": "They would have faced stricter requirements to use ADS-B tracking and communication technology."
+  },
+  {
+   "group": "States and local water systems",
+   "how": "It would have changed water infrastructure projects and the state revolving funds that pay for clean water and drinking water work."
+  },
+  {
+   "group": "Communities near federal forests",
+   "how": "It would have set new forest management rules aimed at reducing wildfire threats."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

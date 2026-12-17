@@ -1,0 +1,36 @@
+{
+ "headline": "Pending House bill would change rules for detaining immigrant children and speed up returning unaccompanied children to their home countries.",
+ "what_it_does": "The bill would remove any presumption against detaining children who arrive with a parent, override limits such as the 1997 Flores agreement, and require a parent facing only a misdemeanor illegal-entry charge to be held together with their child. It would extend fast-track return rules, now used for unaccompanied children from Canada and Mexico, to children from other countries who are not trafficking victims and lack a credible fear of persecution. It would also drop the check on whether a child can decide on their own to return. It would give the government 30 days instead of 72 hours to transfer certain unaccompanied children to the Department of Health and Human Services, require that any lawyers for these children come at no cost to the government, and limit special immigrant juvenile status.",
+ "who_it_affects": [
+  {
+   "group": "Immigrant children who arrive with a parent",
+   "how": "They could be detained with fewer legal limits, and held together with a parent charged with a misdemeanor illegal entry."
+  },
+  {
+   "group": "Parents who cross the border illegally with their children",
+   "how": "They would be detained together with their child if they face only a misdemeanor unlawful-entry charge."
+  },
+  {
+   "group": "Unaccompanied immigrant children from countries other than Canada and Mexico",
+   "how": "More of them could be quickly sent back to their home country without a finding that they chose to return on their own."
+  },
+  {
+   "group": "Unaccompanied children held by immigration authorities",
+   "how": "They could stay up to 30 days, instead of 72 hours, before being transferred to the Department of Health and Human Services."
+  },
+  {
+   "group": "Immigrant youth seeking special immigrant juvenile status",
+   "how": "They would face new limits on getting this status."
+  },
+  {
+   "group": "Lawyers and groups who represent unaccompanied children",
+   "how": "Their representation could not be paid for by the government."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

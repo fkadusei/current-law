@@ -1,0 +1,20 @@
+{
+ "headline": "Failed House bill would have changed who counts as a \"youth offender\" under District of Columbia law.",
+ "what_it_does": "This bill would have changed the legal definition of \"youth offender\" in Washington, D.C. That label can affect how people convicted of crimes are sentenced and whether their records can later be set aside. No official summary was available, so the exact change, such as any new age limit or excluded crimes, is not clear. The title says the bill also covered other, unnamed matters. It got a majority in the House (217 to 206) but fell short of the two-thirds needed under the fast-track voting process used.",
+ "who_it_affects": [
+  {
+   "group": "Young people charged with or convicted of crimes in Washington, D.C.",
+   "how": "Whether they qualified as \"youth offenders\" could have changed, which may have affected their sentencing or record options."
+  },
+  {
+   "group": "D.C. courts and prosecutors",
+   "how": "They would have applied a new definition when deciding how to handle cases involving young defendants."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "low",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

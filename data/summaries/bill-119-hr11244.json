@@ -1,0 +1,44 @@
+{
+ "headline": "Pending bill would set military policy and spending authority for fiscal year 2027, plus sanctions, aviation safety, water, and wildfire measures.",
+ "what_it_does": "This yearly defense bill would set policies and spending authority for the Department of Defense, military construction, nuclear weapons programs at the Department of Energy, intelligence agencies, and the State Department for fiscal year 2027. It would set troop levels, approve buying aircraft, ships, and armored vehicles, and set rules on military pay, health care, contracting, cybersecurity, and artificial intelligence. It would also allow sanctions on foreign people and companies that help ships carrying Russian oil products. It would tighten aircraft tracking rules using ADS-B technology, change some water projects and clean water and drinking water loan funds, and set rules for managing federal forests to reduce wildfire risk.",
+ "who_it_affects": [
+  {
+   "group": "Active-duty troops and reservists",
+   "how": "The bill would set how many people serve and change policies on military pay and health care."
+  },
+  {
+   "group": "Military families who use military health care",
+   "how": "Their health care coverage could change under new military health care policies."
+  },
+  {
+   "group": "Defense contractors",
+   "how": "They would face new rules on how the Defense Department buys goods and services."
+  },
+  {
+   "group": "Communities near military bases",
+   "how": "Specific military construction projects would be approved or extended."
+  },
+  {
+   "group": "Foreign people and companies that serve ships carrying Russian oil products",
+   "how": "They could face U.S. sanctions."
+  },
+  {
+   "group": "Pilots and aircraft operators",
+   "how": "They would face stronger requirements to use ADS-B tracking and communication equipment."
+  },
+  {
+   "group": "States and local water systems",
+   "how": "Certain water projects and state loan funds for clean water and drinking water would be approved or changed."
+  },
+  {
+   "group": "People living near federal forests",
+   "how": "New forest management rules would aim to reduce wildfire threats on federal land."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

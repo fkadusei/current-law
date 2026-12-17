@@ -1,0 +1,24 @@
+{
+ "headline": "Proposed constitutional amendment would say only U.S. citizens may vote in federal elections, including primaries.",
+ "what_it_does": "This resolution proposes adding an amendment to the U.S. Constitution. The amendment would say that only U.S. citizens may vote in any primary or other election for President, Vice President, presidential electors, U.S. Senator, or U.S. Representative. To become part of the Constitution, it would need approval by two-thirds of both the House and Senate and then ratification by three-fourths of the states.",
+ "who_it_affects": [
+  {
+   "group": "People living in the U.S. who are not citizens",
+   "how": "They would be barred by the Constitution from voting in federal elections and federal primaries."
+  },
+  {
+   "group": "State and local election officials",
+   "how": "They would run federal elections and primaries under a constitutional rule limiting voting to citizens."
+  },
+  {
+   "group": "State legislatures",
+   "how": "They would decide whether to ratify the amendment if Congress approves it."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law (for a constitutional amendment, this means approval by Congress and ratification by three-fourths of the states)",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

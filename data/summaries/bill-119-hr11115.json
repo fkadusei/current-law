@@ -1,0 +1,28 @@
+{
+ "headline": "Pending bill would end the federal requirement that US transportation fuel contain minimum amounts of total renewable fuel, such as corn ethanol.",
+ "what_it_does": "Under the Renewable Fuel Standard program, the Environmental Protection Agency sets yearly minimum amounts of renewable fuel that must be part of transportation fuel sold in the US. This bill would eliminate the minimum for total renewable fuel, which includes corn ethanol. It would not change the separate standards for advanced biofuel, cellulosic biofuel, or biomass-based diesel. The summary notes it is based on draft text, and the summary uses a different name (Corn Ethanol Mandate Elimination Act of 2026) than the bill's title.",
+ "who_it_affects": [
+  {
+   "group": "Fuel refiners and importers",
+   "how": "They would no longer have to meet a yearly minimum for total renewable fuel in the transportation fuel they sell."
+  },
+  {
+   "group": "Corn ethanol producers",
+   "how": "The federal requirement that sets a minimum amount of renewable fuel like corn ethanol in the fuel supply would be removed."
+  },
+  {
+   "group": "Corn farmers",
+   "how": "The rule that helps set demand for corn-based ethanol would no longer apply to total renewable fuel."
+  },
+  {
+   "group": "Environmental Protection Agency",
+   "how": "It would stop setting yearly standards for total renewable fuel but would keep setting the other three types of standards."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

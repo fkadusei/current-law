@@ -1,0 +1,36 @@
+{
+ "headline": "Failed House bill would have changed rules for detaining, transferring, and quickly returning immigrant children who are not U.S. nationals.",
+ "what_it_does": "The bill would have ended any presumption against detaining immigrant children who arrive with a parent or adult, overriding limits such as the 1997 Flores agreement, and would have required certain adults and their children to be held together. It would have expanded fast-track return, now used for children from Canada and Mexico, to unaccompanied children from other countries who are not trafficking victims and lack a credible fear of persecution. It would have extended the deadline to transfer certain unaccompanied children to the Department of Health and Human Services from 72 hours to 30 days. It would also have required that lawyers for unaccompanied children come at no cost to the government and would have restricted special immigrant juvenile status.",
+ "who_it_affects": [
+  {
+   "group": "Immigrant children who arrive with a parent or other adult",
+   "how": "They could have been detained without the current Flores limits, and held together with an adult facing only a misdemeanor illegal-entry charge."
+  },
+  {
+   "group": "Unaccompanied immigrant children from countries other than Canada and Mexico",
+   "how": "Those not at risk of trafficking and without a credible fear of persecution could have been quickly returned home, without a finding that they chose to go back on their own."
+  },
+  {
+   "group": "Unaccompanied immigrant children in border custody",
+   "how": "They could have been held up to 30 days, instead of 72 hours, before transfer to the Department of Health and Human Services."
+  },
+  {
+   "group": "Immigrant youth seeking special immigrant juvenile status",
+   "how": "Their access to this legal status would have been restricted."
+  },
+  {
+   "group": "Lawyers and groups that represent unaccompanied children",
+   "how": "Representation for these children would have had to be provided at no cost to the government."
+  },
+  {
+   "group": "Department of Health and Human Services and immigration agencies",
+   "how": "They would have followed new detention, transfer, and return rules for immigrant children."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

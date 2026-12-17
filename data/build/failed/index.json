@@ -1,5 +1,115 @@
 [
  {
+  "id": "119-hr11244",
+  "congress": 119,
+  "bill": "H.R. 11244",
+  "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+  "policy_area": "Armed Forces and National Security",
+  "failed_on": "2026-12-16",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.98,
+   "r_support": 200,
+   "d_support": 4,
+   "shade": 0.961,
+   "party_line": null
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "119-hr11158",
+  "congress": 119,
+  "bill": "H.R. 11158",
+  "title": "Unaccompanied Children Protection and Accountability Act",
+  "policy_area": "Immigration",
+  "failed_on": "2026-12-16",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 1.0,
+   "r_support": 203,
+   "d_support": 0,
+   "shade": 1.0,
+   "party_line": "R"
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "119-hr11115",
+  "congress": 119,
+  "bill": "H.R. 11115",
+  "title": "Fuel Freedom Act of 2026",
+  "policy_area": "Energy",
+  "failed_on": "2026-12-16",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.974,
+   "r_support": 114,
+   "d_support": 3,
+   "shade": 0.949,
+   "party_line": null
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "119-hjres152",
+  "congress": 119,
+  "bill": "H.J.Res. 152",
+  "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+  "policy_area": "Government Operations and Politics",
+  "failed_on": "2026-12-16",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.863,
+   "r_support": 215,
+   "d_support": 34,
+   "shade": 0.727,
+   "party_line": null
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
+  "id": "119-hr11346",
+  "congress": 119,
+  "bill": "H.R. 11346",
+  "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
+  "policy_area": null,
+  "failed_on": "2026-12-16",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.972,
+   "r_support": 210,
+   "d_support": 6,
+   "shade": 0.944,
+   "party_line": null
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
   "id": "119-hres1699",
   "congress": 119,
   "bill": "H.Res. 1699",

@@ -1,0 +1,20 @@
+{
+ "headline": "Proposed constitutional amendment that would have allowed only U.S. citizens to vote in federal elections, including primaries; it failed in the House.",
+ "what_it_does": "This resolution would have proposed adding an amendment to the U.S. Constitution. The amendment would have said that only U.S. citizens may vote in primaries or other elections for President, Vice President, presidential electors, U.S. Senators, and U.S. Representatives. A proposed amendment needs a two-thirds vote in both the House and Senate and then approval by three-fourths of the states. The House vote of 250 to 173 fell short of the two-thirds needed.",
+ "who_it_affects": [
+  {
+   "group": "People living in the U.S. who are not citizens, such as green card holders",
+   "how": "They would have been barred by the Constitution from voting in any federal election or federal primary."
+  },
+  {
+   "group": "State and local election officials",
+   "how": "They would have been required to follow a constitutional rule limiting voting in federal races and primaries to U.S. citizens."
+  }
+ ],
+ "when_it_takes_effect": "Did not take effect",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}
