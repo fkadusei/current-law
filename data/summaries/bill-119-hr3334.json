@@ -1,0 +1,32 @@
+{
+ "headline": "Bill would let the U.S. Capitol Police track, take over, or destroy drones that threaten the Capitol, Supreme Court, or members of Congress.",
+ "what_it_does": "The bill would allow the U.S. Capitol Police to detect, track, warn, seize, take control of, or use reasonable force to disable or destroy drones that pose a credible threat. This would cover the Capitol and Supreme Court buildings and grounds, plus members of Congress, congressional officers, and their immediate families. Police would have to consult aviation and communications regulators so these actions do not interfere with air safety. Police could share intercepted drone communications outside the agency only for law enforcement purposes approved by the Capitol Police Board.",
+ "who_it_affects": [
+  {
+   "group": "Drone operators near the Capitol or Supreme Court",
+   "how": "Their drones could be tracked, taken over, seized, or destroyed without their consent if police see a credible threat."
+  },
+  {
+   "group": "Members of Congress, congressional officers, and their immediate families",
+   "how": "They would gain added police protection against drone threats."
+  },
+  {
+   "group": "U.S. Capitol Police and the Capitol Police Board",
+   "how": "They would get new legal power to counter drones and could research, test, and train on anti-drone equipment."
+  },
+  {
+   "group": "Federal Aviation Administration and Federal Communications Commission",
+   "how": "They would be consulted to make sure police anti-drone actions do not harm aviation safety or interfere with communications."
+  },
+  {
+   "group": "Marshal of the Supreme Court",
+   "how": "The Capitol Police Board would have to coordinate with the Marshal on any drone actions affecting the Supreme Court building and grounds."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}
