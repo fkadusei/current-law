@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would have the federal government build a secure data system tracking college students' enrollment, costs, aid, and outcomes after college.",
+ "what_it_does": "The bill would require the National Center for Education Statistics (NCES) to create a secure, privacy-protected data system with information about college and other postsecondary students. The system would track enrollment, progress, graduation, results after college, costs, and financial aid, and would periodically be matched with other federal data systems. It would give students and families customizable information to compare schools and would aim to cut colleges' reporting requirements. It would also create an advisory committee and require the Department of Education to staff the effort and report to Congress every three months on progress.",
+ "who_it_affects": [
+  {
+   "group": "College and other postsecondary students",
+   "how": "Information about their enrollment, progress, completion, financial aid, and later outcomes would be collected in a federal data system with privacy protections."
+  },
+  {
+   "group": "Students and families choosing a college",
+   "how": "They would get access to detailed, customizable information about schools' costs, aid, graduation, and outcomes to help with decisions."
+  },
+  {
+   "group": "Colleges and universities",
+   "how": "They would report student data to the new system, which is meant to reduce their overall reporting requirements."
+  },
+  {
+   "group": "Department of Education and NCES",
+   "how": "They would have to build and run the system, provide dedicated staff, and give Congress progress reports every quarter."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}
