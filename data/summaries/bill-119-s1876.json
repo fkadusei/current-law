@@ -1,0 +1,28 @@
+{
+ "headline": "Senate-passed bill would let the Forest Service move a memorial to nine Air Force crew members killed in a 1982 North Carolina crash.",
+ "what_it_does": "This bill would allow the Forest Service to move a memorial honoring nine Air Force crew members who died in a 1982 training-flight crash in North Carolina's national forests. The memorial now sits on private land and could only be moved if the landowner agrees. The new spot would be at the Stratton Ridge rest area at mile marker 2 on the Cherohala Skyway in Graham County, in the Nantahala National Forest. The North Carolina Department of Transportation would have to approve the site, and so would the Federal Highway Administration if the site is next to a federal-aid highway.",
+ "who_it_affects": [
+  {
+   "group": "Owner of the private land where the memorial now stands",
+   "how": "The memorial could only be moved off their land if they give consent."
+  },
+  {
+   "group": "U.S. Forest Service",
+   "how": "It would be allowed, but not required, to relocate the memorial to the Stratton Ridge rest area."
+  },
+  {
+   "group": "North Carolina Department of Transportation and the Federal Highway Administration",
+   "how": "They would need to approve the new memorial site, with federal approval needed only if the site is next to a federal-aid highway."
+  },
+  {
+   "group": "Families of the crew members and visitors to the Cherohala Skyway",
+   "how": "The memorial could be moved to a public rest area on national forest land."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}

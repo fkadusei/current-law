@@ -1,0 +1,24 @@
+{
+ "headline": "Pending Senate-passed bill would let tribal governments ask FEMA directly for wildfire management grants instead of going through states.",
+ "what_it_does": "Right now, only states can ask FEMA to approve Fire Management Assistance Grants, and tribal governments hit by a fire must get help through a state's approval. This bill would let tribal governments send these requests straight to FEMA and get grant money under their own approval. Tribes could still choose to get help through a state's request instead. FEMA would have to update its rules for the program within one year after the bill became law.",
+ "who_it_affects": [
+  {
+   "group": "Indian tribal governments",
+   "how": "They would be able to request and receive federal wildfire grant money directly from FEMA, or keep using a state's request if they prefer."
+  },
+  {
+   "group": "Federal Emergency Management Agency (FEMA)",
+   "how": "It would have to accept fire grant requests from tribal governments and update its program rules within one year."
+  },
+  {
+   "group": "State governments",
+   "how": "They would no longer be the only path for tribes to get these fire grants, though tribes could still choose to go through them."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law. If it does, FEMA would have one year after enactment to update its rules.",
+ "ceremonial": false,
+ "confidence": "high",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-17"
+}
