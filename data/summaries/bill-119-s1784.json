@@ -1,0 +1,32 @@
+{
+ "headline": "Senate-passed bill would require the FDA to keep an updated essential medicines list and study risks in how those drugs are supplied.",
+ "what_it_does": "The bill would require the FDA to update its list of essential medicines at least every two years, including drugs needed for public health emergencies, drugs at high risk of shortage, drugs patients with chronic conditions rely on, and drugs the Defense Department says the military needs. The FDA would have to assess risks in the supply chains for these drugs, such as reliance on foreign suppliers and limited manufacturing capacity, and report to Congress each year. The Department of Health and Human Services would map and monitor these supply chains with other agencies. The Defense Department would report to Congress every 180 days on drugs it bought that were made in or sourced from China.",
+ "who_it_affects": [
+  {
+   "group": "Food and Drug Administration",
+   "how": "It would have to maintain the essential medicines list, assess supply chain risks, and report yearly to Congress."
+  },
+  {
+   "group": "Department of Health and Human Services",
+   "how": "It would have to map and monitor medicine supply chains and send Congress a yearly status report."
+  },
+  {
+   "group": "Department of Defense",
+   "how": "It would help decide which drugs are critical for the military and report every 180 days on drugs it bought from China."
+  },
+  {
+   "group": "Drug makers and suppliers of drug ingredients",
+   "how": "Their supply chains for essential medicines would be studied and monitored by federal agencies."
+  },
+  {
+   "group": "Patients with chronic conditions",
+   "how": "Drugs whose shortage would harm them would be included on the list the government tracks for supply risks."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-18"
+}
