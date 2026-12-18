@@ -1,5 +1,33 @@
 [
  {
+  "id": "pl-119-164",
+  "congress": 119,
+  "public_law": "119-164",
+  "bill": "HR 185",
+  "title": "Epstein Files Transparency Act II",
+  "enacted": "2026-12-17",
+  "president": null,
+  "became_law": "veto override",
+  "policy_area": "Law",
+  "recorded_vote": true,
+  "party_color": {
+   "side": "tie",
+   "share": 0.5,
+   "r_yeas": 255,
+   "d_yeas": 255,
+   "shade": 0.0,
+   "party_line": null,
+   "zero_yeas_by_chamber": {
+    "House": [],
+    "Senate": []
+   }
+  },
+  "control": {
+   "House": "R",
+   "Senate": "R"
+  }
+ },
+ {
   "id": "pl-119-163",
   "congress": 119,
   "public_law": "119-163",
