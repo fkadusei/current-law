@@ -1,4 +1,5 @@
 """Shared helpers for the Current Law data pipeline (standard library only)."""
+import http.client
 import json
 import os
 import time
@@ -38,7 +39,9 @@ def fetch(url: str, *, retries: int = 4, timeout: int = 60, headers: dict | None
                 delay *= 2
                 continue
             raise
-        except (urllib.error.URLError, TimeoutError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError):
+            # OSError covers timeouts and dropped connections; HTTPException covers
+            # a body cut off partway (IncompleteRead), which GovInfo's big zips hit.
             if attempt < retries:
                 time.sleep(delay)
                 delay *= 2
