@@ -58,7 +58,15 @@ def main() -> None:
             zip_time = modified(zips[0])
             zip_path = out / f"{btype}.zip"
             if meta.get("zip_modified") != zip_time or not zip_path.exists():
-                cached(zip_path, zips[0]["link"], refresh=True)
+                try:
+                    cached(zip_path, zips[0]["link"], refresh=True)
+                except Exception as e:
+                    if not zip_path.exists():
+                        raise
+                    # Keep the previous zip (and its updates) and try again next run,
+                    # so a flaky download doesn't hold back votes and laws.
+                    print(f"bills: could not download {zips[0]['name']} ({e!r}); keeping the previous copy")
+                    continue
                 meta = {"zip_modified": zip_time}
                 # The new zip already holds every earlier one-by-one update.
                 for old in updates.glob(f"BILLSTATUS-{congress}{btype}[0-9]*.xml"):
