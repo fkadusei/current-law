@@ -33,6 +33,78 @@ export function memberContacts() {
   return _contacts;
 }
 
+// Every member's terms in office (fetch_terms.py), keyed by bioguide id.
+let _terms;
+function memberTerms() {
+  if (!_terms) _terms = fs.existsSync(path.join(BUILD, "members/terms.json")) ? read("members/terms.json") : {};
+  return _terms;
+}
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+// "2025-03-13" -> "Mar 13, 2025"
+export const shortDate = (d) => `${MONTHS[+d.slice(5, 7) - 1]} ${+d.slice(8, 10)}, ${d.slice(0, 4)}`;
+// Terms end on January 3 (a few days later, in a few cases). Anything else means the
+// member left partway through: resigned, died, or was appointed to another office.
+const endedEarly = (end) => !/^\d{4}-01-0[1-9]$/.test(end);
+
+/**
+ * Where a member stands today, worked out from their terms when the site is built:
+ *   status  "serving" | "incoming" | "former"
+ *   role    the seat they hold now, will hold, or last held: {chamber, state, district, party, start, end}
+ *   roles   every seat they have held, oldest first
+ *   first / last  first day in Congress, and last (or scheduled last) day
+ *   years   "2013–now", "2013–2025", or "From 2027"
+ *   badge   short label: "In office", "Former", "Incoming"
+ *   note    one line for the politician page
+ * Falls back to the Voteview record (chamber, party, congresses) if the member is missing.
+ */
+export function memberStatus(m, today = new Date().toISOString().slice(0, 10)) {
+  const t = memberTerms()[m.bioguide];
+  if (!t?.roles?.length) {
+    const cs = m.congresses ?? [];
+    const a = 1787 + 2 * Math.min(...cs), b = 1789 + 2 * Math.max(...cs);
+    const serving = b >= +today.slice(0, 4);
+    return { status: serving ? "serving" : "former", badge: serving ? "In office" : "Former",
+      role: { chamber: m.chamber, state: m.state, district: m.district, party: m.party }, roles: [],
+      years: cs.length ? (serving ? `${a}–now` : `${a}–${b}`) : "", note: "" };
+  }
+  const roles = t.roles;
+  const now = roles.find((r) => r.start <= today && today < r.end);
+  const next = roles.find((r) => r.start > today);
+  const lastRole = roles[roles.length - 1];
+  const first = roles[0].start, last = lastRole.end;
+  const seat = (r) => (r.chamber === "Senate" ? "senator" : "representative");
+  if (now) {
+    // The seat they hold now, and when they started in it without a break.
+    let since = now.start;
+    for (let i = roles.indexOf(now) - 1; i >= 0 && roles[i].chamber === now.chamber && roles[i].state === now.state; i--) since = roles[i].start;
+    return { status: "serving", badge: "In office", role: now, roles, first, last,
+      years: `${first.slice(0, 4)}–now`,
+      note: `In office as ${seat(now)} since ${shortDate(since)}. Current term ends ${shortDate(now.end)}.` };
+  }
+  if (next) {
+    const returning = roles.indexOf(next) > 0;
+    return { status: "incoming", badge: "Incoming", role: next, roles, first, last,
+      years: `From ${next.start.slice(0, 4)}`,
+      note: `${returning ? "Returning to Congress" : "Elected"} as ${seat(next)}; takes office ${shortDate(next.start)}.` };
+  }
+  return { status: "former", badge: "Former", role: lastRole, roles, first, last,
+    years: `${first.slice(0, 4)}–${last.slice(0, 4)}`,
+    note: endedEarly(last)
+      ? `No longer in Congress. Left office on ${shortDate(last)}, before the end of their term.`
+      : `No longer in Congress. Last term ended ${shortDate(last)}.` };
+}
+
+// "Rep., AZ-9" / "Senator, AZ", with "Former" in front for anyone who has left.
+export function seatLabel(st, { long = false } = {}) {
+  const r = st.role;
+  const dist = r.district && String(r.district) !== "0" ? r.district : null;
+  const seat = r.chamber === "House"
+    ? (long ? `Representative, ${r.state}${dist ? " district " + dist : ""}` : `Rep., ${r.state}${dist ? "-" + dist : ""}`)
+    : `Senator, ${r.state}`;
+  return st.status === "former" ? `Former ${seat}` : seat;
+}
+
 // "ROGERS, Harold Dallas (Hal)" -> "Hal Rogers"
 export function displayName(raw) {
   if (!raw) return "Unknown";

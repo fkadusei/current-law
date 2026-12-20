@@ -1,16 +1,22 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Avatar from "../../components/Avatar.astro";
-import { membersIndex, memberContacts, memberRecords, displayName, PARTY_NAME, lawColor, formatDate } from "../../lib/data.js";
+import { membersIndex, memberContacts, memberRecords, memberStatus, seatLabel, shortDate, displayName, PARTY_NAME, lawColor, formatDate } from "../../lib/data.js";
 export function getStaticPaths() {
   return membersIndex().filter((m) => m.bioguide).map((m) => ({ params: { id: m.bioguide }, props: { m } }));
 }
-const { m } = Astro.props;
+const { m: raw } = Astro.props;
+// Party and seat come from the seat they hold now (or last held).
+const st = memberStatus(raw);
+const m = { ...raw, ...st.role };
+const roleLine = (r) => `${r.chamber === "Senate" ? "Senator" : "Representative"}, ${r.state}${r.chamber === "House" && r.district && String(r.district) !== "0" ? " district " + r.district : ""}`;
+const today = new Date().toISOString().slice(0, 10);
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const rec = memberRecords().get(m.bioguide) ?? [];
 const count = (v) => rec.filter((r) => r.vote === v).length;
-const withParty = rec.filter((r) => r.law.party_color && r.vote === "yea" && r.law.party_color.side === m.party).length;
-const contact = memberContacts()[m.bioguide];
+const withParty = rec.filter((r) => r.law.party_color && r.vote === "yea" && r.law.party_color.side === raw.party).length;
+// Only people in office now get a contact card.
+const contact = st.status === "serving" ? memberContacts()[m.bioguide] : undefined;
 // The Capitol switchboard connects to any member's office; used for anyone just sworn in.
 const SWITCHBOARD = "202-224-3121";
 const phone = contact?.phone ?? (contact ? SWITCHBOARD : null);
@@ -26,7 +32,8 @@ const label = { yea: "Yes", nay: "No", present: "Present", "not voting": "Didn't
       <div>
         <p class="crumbs"><a href={`${base}/politicians/`}>Politicians</a></p>
         <h1>{displayName(m.name)}</h1>
-        <p class="role"><span class={`pdot bg-${m.party}`}></span>{PARTY_NAME[m.party]} · {m.chamber === "House" ? `Representative, ${m.state}${m.district && m.district !== "0" ? " district " + m.district : ""}` : `Senator, ${m.state}`}</p>
+        <p class="role"><span class={`pdot bg-${m.party}`}></span>{PARTY_NAME[m.party]} · {seatLabel(st, { long: true })}</p>
+        <p class={`status-line s-${st.status}`}><span class="status">{st.badge}</span>{st.note && <span>{st.note}</span>}</p>
         {rec.length > 0 && <p class="sided">Voted with their party's majority side on {Math.round(withParty / Math.max(1, count("yea")) * 100)}% of the laws they supported.</p>}
       </div>
     </div>
@@ -62,6 +69,20 @@ const label = { yea: "Yes", nay: "No", present: "Present", "not voting": "Didn't
       <p class="muted c-note">Members of Congress don't publish email addresses; messages go through the contact form on their official website. Most offices only reply to people they represent, so you may be asked for your address. Contact details come from the public congress-legislators dataset and are checked every two hours.</p>
     </section>
   )}
+  {st.roles.length > 0 && (
+    <section class="card career" aria-labelledby="career-h">
+      <h2 id="career-h" class="eyebrow-label">Time in Congress</h2>
+      <ol>
+        {[...st.roles].reverse().map((r) => (
+          <li>
+            <span class={`pdot bg-${r.party}`}></span>
+            <span class="c-role">{roleLine(r)} <span class="muted">· {PARTY_NAME[r.party]}</span></span>
+            <span class="muted c-dates">{r.start > today ? `Starts ${shortDate(r.start)}` : `${shortDate(r.start)} – ${r.end > today ? "now" : shortDate(r.end)}`}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
   <div class="stats">
     <div class="card stat"><strong>{rec.length}</strong><span class="muted">laws voted on</span></div>
     <div class="card stat"><strong class="yea">{count("yea")}</strong><span class="muted">voted yes</span></div>
@@ -95,6 +116,19 @@ const label = { yea: "Yes", nay: "No", present: "Present", "not voting": "Didn't
   .crumbs { font-size: .85rem; margin: 0 0 6px; } .crumbs a { color: var(--muted); }
   .role { font-weight: 600; margin: 4px 0 0; display: flex; align-items: center; gap: 8px; color: var(--text) !important; }
   .sided { font-size: .9rem; margin: 8px 0 0; }
+  /* Status: neutral colors only, since red and blue mean party on this site. */
+  .status-line { margin: 8px 0 0; font-size: .9rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .status { font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--muted); background: var(--surface); display: inline-flex; align-items: center; gap: 5px; }
+  .s-serving .status { color: var(--yea); border-color: color-mix(in srgb, var(--yea) 45%, transparent); }
+  .s-serving .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .s-incoming .status { color: var(--gold-ink); border-color: var(--gold); }
+  .career { margin: 18px 0 6px; padding: 16px 18px; }
+  .career h2 { margin: 0 0 10px; }
+  .career ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .career li { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 10px; }
+  .c-dates { font-size: .85rem; white-space: nowrap; }
+  @media (max-width: 560px) { .career li { grid-template-columns: 10px 1fr; } .c-dates { grid-column: 2; white-space: normal; } }
   .pdot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
   .bg-D { background: var(--dem); } .bg-R { background: var(--rep); } .bg-I { background: var(--ind); } .bg-Other { background: var(--muted); }
   .hero-R { background: linear-gradient(180deg, color-mix(in srgb, var(--rep) 10%, var(--paper)), var(--paper) 75%); border-bottom: 4px solid var(--rep); }

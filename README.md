@@ -31,6 +31,7 @@ python pipeline/build_failed.py                 # bills and motions that failed 
 python pipeline/summarize.py --failed           # plain-language summaries of those
 python pipeline/fetch_bills.py                  # status of every bill in the current Congress (GovInfo, no key)
 python pipeline/fetch_contacts.py               # DC phone, office and contact form for current members
+python pipeline/fetch_terms.py                  # each member's terms: in office, former, or incoming
 python pipeline/build_bills.py                  # bills not yet law -> data/build/bills/
 python pipeline/summarize.py --bills --congress 119  # summaries of pending bills that passed a chamber
 ```

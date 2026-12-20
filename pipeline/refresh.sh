@@ -13,6 +13,8 @@ python3 pipeline/fetch_executive_orders.py
 python3 pipeline/fetch_bills.py "$C"
 # Phone numbers and contact forms; a failed download keeps yesterday's file.
 python3 pipeline/fetch_contacts.py || echo "refresh: contact details not updated"
+# Terms in office (who is serving, who has left, who is not sworn in yet); same fallback.
+python3 pipeline/fetch_terms.py || echo "refresh: terms in office not updated"
 python3 pipeline/build.py "$C" "$C"
 python3 pipeline/build_failed.py "$C" "$C"
 python3 pipeline/build_bills.py "$C"
