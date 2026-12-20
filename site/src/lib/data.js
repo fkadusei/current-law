@@ -26,6 +26,13 @@ export const executiveOrders = () =>
 
 export const membersIndex = () => read("members/index.json");
 
+// Official DC phone, office and contact form for current members (fetch_contacts.py).
+let _contacts;
+export function memberContacts() {
+  if (!_contacts) _contacts = fs.existsSync(path.join(BUILD, "members/contacts.json")) ? read("members/contacts.json") : {};
+  return _contacts;
+}
+
 // "ROGERS, Harold Dallas (Hal)" -> "Hal Rogers"
 export function displayName(raw) {
   if (!raw) return "Unknown";

@@ -11,6 +11,7 @@ orders are included too.
 | Laws, bill details, official (CRS) summaries, text links | [Congress.gov API](https://api.congress.gov/) | Yes, `CONGRESS_API_KEY` ([free](https://api.data.gov/signup/)) |
 | Every House and Senate roll-call vote, by member | [Voteview](https://voteview.com/data) | No |
 | Public laws and bill status, 2013 onward (fallback, used when the Congress.gov API is down) | [GovInfo bulk data](https://www.govinfo.gov/bulkdata) | No |
+| Current members' DC phone numbers, offices, websites and contact forms | [congress-legislators](https://github.com/unitedstates/congress-legislators) (public domain) | No |
 | Executive orders (1994 onward) | [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1) | No |
 
 ## Pipeline
@@ -29,6 +30,7 @@ python pipeline/fetch_recent_votes.py           # House/Senate votes too new for
 python pipeline/build_failed.py                 # bills and motions that failed a floor vote -> data/build/failed/
 python pipeline/summarize.py --failed           # plain-language summaries of those
 python pipeline/fetch_bills.py                  # status of every bill in the current Congress (GovInfo, no key)
+python pipeline/fetch_contacts.py               # DC phone, office and contact form for current members
 python pipeline/build_bills.py                  # bills not yet law -> data/build/bills/
 python pipeline/summarize.py --bills --congress 119  # summaries of pending bills that passed a chamber
 ```

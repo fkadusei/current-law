@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Avatar from "../../components/Avatar.astro";
-import { membersIndex, memberRecords, displayName, PARTY_NAME, lawColor, formatDate } from "../../lib/data.js";
+import { membersIndex, memberContacts, memberRecords, displayName, PARTY_NAME, lawColor, formatDate } from "../../lib/data.js";
 export function getStaticPaths() {
   return membersIndex().filter((m) => m.bioguide).map((m) => ({ params: { id: m.bioguide }, props: { m } }));
 }
@@ -10,6 +10,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const rec = memberRecords().get(m.bioguide) ?? [];
 const count = (v) => rec.filter((r) => r.vote === v).length;
 const withParty = rec.filter((r) => r.law.party_color && r.vote === "yea" && r.law.party_color.side === m.party).length;
+const contact = memberContacts()[m.bioguide];
+// The Capitol switchboard connects to any member's office; used for anyone just sworn in.
+const SWITCHBOARD = "202-224-3121";
+const phone = contact?.phone ?? (contact ? SWITCHBOARD : null);
+const tel = (p) => `tel:+1${p.replace(/\D/g, "")}`;
+const fmtPhone = (p) => p.replace(/^(\d{3})-(\d{3})-(\d{4})$/, "($1) $2-$3");
+const site = contact?.website?.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 const label = { yea: "Yes", nay: "No", present: "Present", "not voting": "Didn't vote" };
 ---
 <Base title={displayName(m.name)} kind="Politician">
@@ -24,6 +31,37 @@ const label = { yea: "Yes", nay: "No", present: "Present", "not voting": "Didn't
       </div>
     </div>
   </section>
+  {contact && (
+    <section class="card contact" aria-labelledby="contact-h">
+      <h2 id="contact-h" class="eyebrow-label">Contact {m.chamber === "House" ? "this representative" : "this senator"}</h2>
+      <div class="contact-grid">
+        <a class="c-item" href={tel(phone)}>
+          <span class="c-label">{contact.phone ? "Washington, DC office" : "Capitol switchboard"}</span>
+          <strong class="c-main">{fmtPhone(phone)}</strong>
+          {!contact.phone && <span class="muted c-sub">Ask for {displayName(m.name)}'s office</span>}
+        </a>
+        <a class="c-item" href={contact.contact_form ?? contact.website} target="_blank" rel="noopener">
+          <span class="c-label">Email</span>
+          <strong class="c-main">{contact.contact_form ? "Send a message" : "Contact via website"} ↗</strong>
+          <span class="muted c-sub">{contact.contact_form ? "Official contact form" : "Use the contact form on their official site"}</span>
+        </a>
+        {contact.website && (
+          <a class="c-item" href={contact.website} target="_blank" rel="noopener">
+            <span class="c-label">Official website</span>
+            <strong class="c-main">{site} ↗</strong>
+          </a>
+        )}
+        {contact.office && (
+          <div class="c-item">
+            <span class="c-label">Office</span>
+            <strong class="c-main c-addr">{contact.office}</strong>
+            <span class="muted c-sub">Washington, DC {m.chamber === "House" ? "20515" : "20510"}</span>
+          </div>
+        )}
+      </div>
+      <p class="muted c-note">Members of Congress don't publish email addresses; messages go through the contact form on their official website. Most offices only reply to people they represent, so you may be asked for your address. Contact details come from the public congress-legislators dataset and are checked every two hours.</p>
+    </section>
+  )}
   <div class="stats">
     <div class="card stat"><strong>{rec.length}</strong><span class="muted">laws voted on</span></div>
     <div class="card stat"><strong class="yea">{count("yea")}</strong><span class="muted">voted yes</span></div>
@@ -68,6 +106,17 @@ const label = { yea: "Yes", nay: "No", present: "Present", "not voting": "Didn't
   .yea, .v-yea { color: var(--yea); } .nay, .v-nay { color: var(--nay); }
   .v-yea, .v-nay { font-weight: 600; }
   .note { font-size: .85rem; }
+  .contact { margin: 18px 0 6px; padding: 16px 18px; }
+  .contact h2 { margin: 0 0 12px; }
+  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+  .c-item { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; color: var(--text); text-decoration: none; min-width: 0; }
+  a.c-item:hover { border-color: var(--gold); }
+  a.c-item:hover .c-main { color: var(--gold-ink); }
+  .c-label { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .c-main { font-size: 1.05rem; overflow-wrap: anywhere; }
+  .c-addr { font-size: .95rem; }
+  .c-sub { font-size: .8rem; }
+  .c-note { font-size: .8rem; margin: 12px 0 0; }
   .table-wrap { overflow-x: auto; }
   .nowrap { white-space: nowrap; }
   .chip { padding: 2px 8px; border-radius: 999px; font-size: .78rem; font-weight: 600; white-space: nowrap; }
