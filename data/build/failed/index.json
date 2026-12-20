@@ -1,5 +1,27 @@
 [
  {
+  "id": "119-s4784",
+  "congress": 119,
+  "bill": "S. 4784",
+  "title": "National Defense Authorization Act for Fiscal Year 2027",
+  "policy_area": "Armed Forces and National Security",
+  "failed_on": "2026-12-20",
+  "kind": "blocked",
+  "chamber": "Senate",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 0.927,
+   "r_support": 51,
+   "d_support": 4,
+   "shade": 0.855,
+   "party_line": null
+  },
+  "control": {
+   "Senate": "R"
+  }
+ },
+ {
   "id": "119-hr11244",
   "congress": 119,
   "bill": "H.R. 11244",
@@ -698,28 +720,6 @@
    "d_support": 44,
    "shade": 1.0,
    "party_line": "D"
-  },
-  "control": {
-   "Senate": "R"
-  }
- },
- {
-  "id": "119-s4784",
-  "congress": 119,
-  "bill": "S. 4784",
-  "title": "National Defense Authorization Act for Fiscal Year 2027",
-  "policy_area": "Armed Forces and National Security",
-  "failed_on": "2026-07-14",
-  "kind": "blocked",
-  "chamber": "Senate",
-  "later_became_law": null,
-  "support_color": {
-   "side": "R",
-   "share": 1.0,
-   "r_support": 50,
-   "d_support": 0,
-   "shade": 1.0,
-   "party_line": "R"
   },
   "control": {
    "Senate": "R"
