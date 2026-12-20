@@ -51,7 +51,7 @@ const TOOLS = [
     input_schema: { type: "object", properties: {
       from: { type: "string", description: "Start date, YYYY-MM-DD." },
       to: { type: "string", description: "End date, YYYY-MM-DD. Same as from for a single day." } }, required: ["from", "to"], additionalProperties: false } },
-  { name: "find_politicians", description: "Find members of Congress on the site by name or state. Returns their page url, party, state and chamber.",
+  { name: "find_politicians", description: "Find members of Congress on the site by name or state. Returns their page url, party, state, chamber, whether they are in office now, and a status line (in office since, left office on, or takes office on).",
     input_schema: { type: "object", properties: { query: { type: "string", description: "A name, a two-letter state code, or a state name." } }, required: ["query"], additionalProperties: false } },
   { name: "search_failed", description: "Search bills, resolutions and motions that failed a recorded House or Senate floor vote (voted down, blocked by filibuster, tabled, veto sustained). Returns up to 8 matches with how it failed, which party backed it and the vote by party.",
     input_schema: { type: "object", properties: {
@@ -140,7 +140,8 @@ async function runTool(env, name, input) {
     const terms = st ? [] : words(input.query);
     return rows.filter(([, n, , s]) => (st ? s === st : terms.length && terms.every((t) => n.toLowerCase().includes(t))))
       .sort((a, b) => Math.max(...b[6]) - Math.max(...a[6])).slice(0, st ? 60 : 8)
-      .map(([bio, n, p, s, ch, d, cs]) => ({ name: n, url: `/politicians/${bio}/`, party: p, state: s, chamber: ch, district: d || null, congresses: cs }));
+      .map(([bio, n, p, s, ch, d, cs, status, note]) => ({ name: n, url: `/politicians/${bio}/`, party: p, state: s, chamber: ch, district: d || null,
+        congresses: cs, in_office: status ? status === "serving" : undefined, status: note || undefined }));
   }
   if (name === "search_failed") {
     const rows = await asset(env, "/data/failed.json");
