@@ -1,0 +1,36 @@
+{
+ "headline": "Senate-passed bill would extend and update federal programs that help train, recruit, and keep health care workers through 2031.",
+ "what_it_does": "The bill would renew funding for health workforce programs run by the Health Resources and Services Administration (HRSA) through fiscal year 2031 and change some of them. It would update a student loan repayment program for pediatric specialists who work in areas that have too few of them. It would also allow grants to help states and schools address nursing shortages, and it would let public health career outreach grants reach middle school students as well as high school students.",
+ "who_it_affects": [
+  {
+   "group": "Pediatric health specialists with student loans",
+   "how": "They could get help repaying loans for working in shortage areas, but at least half of their required service hours would have to be direct patient care."
+  },
+  {
+   "group": "Pediatric mental and behavioral health workers",
+   "how": "More of these fields could qualify for the loan repayment program if HRSA decides they should be included."
+  },
+  {
+   "group": "Children enrolled in Medicaid",
+   "how": "The loan repayment program would be allowed to focus specialists' care on these children."
+  },
+  {
+   "group": "States and health professions schools",
+   "how": "They could get grants to study nursing shortages and share technical help and best practices for easing them."
+  },
+  {
+   "group": "Middle school students",
+   "how": "They could be reached by federally funded programs that encourage young people to consider public health careers."
+  },
+  {
+   "group": "Students and workers in health professions",
+   "how": "Training, recruiting, and retention programs that support them would keep receiving funding through 2031."
+  }
+ ],
+ "when_it_takes_effect": "Only if it becomes law; program funding would then run through fiscal year 2031.",
+ "ceremonial": false,
+ "confidence": "medium",
+ "ai_generated": true,
+ "model": "claude-opus-5-5",
+ "written": "2026-12-20"
+}
