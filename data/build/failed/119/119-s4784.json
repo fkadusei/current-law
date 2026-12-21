@@ -858,18 +858,18 @@
    "nay": 42,
    "support": "yea",
    "by_party": {
-    "D": {
-     "nay": 41,
-     "yea": 4,
-     "not voting": 1
-    },
     "R": {
      "yea": 51,
      "not voting": 1
     },
+    "D": {
+     "nay": 41,
+     "not voting": 1,
+     "yea": 4
+    },
     "I": {
-     "yea": 1,
-     "nay": 1
+     "nay": 1,
+     "yea": 1
     }
    },
    "majority_party": "R",
@@ -1014,6 +1014,14 @@
      "icpsr": "20930",
      "bioguide": "H001046",
      "name": "HEINRICH, Martin",
+     "party": "D",
+     "state": "NM",
+     "vote": "nay"
+    },
+    {
+     "icpsr": "20932",
+     "bioguide": "L000570",
+     "name": "LUJÁN, Ben Ray",
      "party": "D",
      "state": "NM",
      "vote": "nay"
@@ -1665,14 +1673,6 @@
      "party": "R",
      "state": "ME",
      "vote": "yea"
-    },
-    {
-     "icpsr": "new-S409",
-     "bioguide": null,
-     "name": "LUJAN, Ben",
-     "party": "D",
-     "state": "NM",
-     "vote": "nay"
     }
    ]
   }
