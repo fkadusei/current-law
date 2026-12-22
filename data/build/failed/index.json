@@ -1,5 +1,27 @@
 [
  {
+  "id": "119-s2440",
+  "congress": 119,
+  "bill": "S. 2440",
+  "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
+  "policy_area": "Public Lands and Natural Resources",
+  "failed_on": "2026-12-21",
+  "kind": "defeated",
+  "chamber": "House",
+  "later_became_law": null,
+  "support_color": {
+   "side": "R",
+   "share": 1.0,
+   "r_support": 159,
+   "d_support": 0,
+   "shade": 1.0,
+   "party_line": "R"
+  },
+  "control": {
+   "House": "R"
+  }
+ },
+ {
   "id": "119-s4784",
   "congress": 119,
   "bill": "S. 4784",
