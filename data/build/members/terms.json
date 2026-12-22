@@ -491,7 +491,7 @@
   ]
  },
  "B000825": {
-  "current": true,
+  "current": false,
   "roles": [
    {
     "chamber": "House",
@@ -507,7 +507,7 @@
     "district": 4,
     "party": "R",
     "start": "2025-01-03",
-    "end": "2027-01-03"
+    "end": "2026-12-21"
    }
   ]
  },
@@ -5655,7 +5655,7 @@
   ]
  },
  "G000585": {
-  "current": true,
+  "current": false,
   "roles": [
    {
     "chamber": "House",
@@ -5663,7 +5663,7 @@
     "district": 34,
     "party": "D",
     "start": "2017-07-11",
-    "end": "2027-01-03"
+    "end": "2026-12-03"
    }
   ]
  },
