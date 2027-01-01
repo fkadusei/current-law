@@ -9,7 +9,7 @@ Usage: python pipeline/fetch_laws.py [first_congress] [last_congress]
 import sys
 import time
 
-from common import (FIRST_CONGRESS, RAW, congress_api_key, current_congress,
+from common import (FIRST_CONGRESS, RAW, congress_api_key, current_congress, refresh_congresses,
                     fetch_json, write_json)
 import json
 
@@ -41,7 +41,7 @@ def main() -> None:
     for congress in range(first, last + 1):
         out_dir = RAW / "congress_gov" / str(congress)
         index_path = out_dir / "laws.json"
-        if index_path.exists() and congress != current_congress():
+        if index_path.exists() and congress not in refresh_congresses():
             laws = json.loads(index_path.read_text())
         else:
             laws = list_laws(congress, key)

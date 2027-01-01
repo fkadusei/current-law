@@ -20,9 +20,28 @@ def congress_years(congress: int) -> tuple[int, int]:
     return start, start + 1
 
 
-def current_congress(year: int | None = None) -> int:
-    year = year or time.gmtime().tm_year
-    return (year - 1789) // 2 + 1
+def current_congress(when: time.struct_time | None = None) -> int:
+    """The Congress in session at `when` (default now, UTC).
+
+    A new Congress starts at noon Eastern on January 3 of odd years (20th
+    Amendment), so January 1-3 still belong to the previous one.
+    """
+    t = when or time.gmtime()
+    congress = (t.tm_year - 1789) // 2 + 1
+    if t.tm_year % 2 == 1 and (t.tm_mon, t.tm_mday, t.tm_hour) < (1, 3, 17):  # 17:00 UTC = noon EST
+        congress -= 1
+    return congress
+
+
+def refresh_congresses(when: time.struct_time | None = None) -> list[int]:
+    """Congresses whose data is still changing: the current one, plus the previous
+    one for the first weeks of a new Congress, while the President can still sign
+    its last bills and Voteview finishes its final votes."""
+    t = when or time.gmtime()
+    current = current_congress(t)
+    if t.tm_year % 2 == 1 and t.tm_mon <= 2 and current == (t.tm_year - 1789) // 2 + 1:
+        return [current - 1, current]
+    return [current]
 
 
 def fetch(url: str, *, retries: int = 4, timeout: int = 60, headers: dict | None = None) -> bytes:
