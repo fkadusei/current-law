@@ -12,7 +12,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-from common import RAW, cached, current_congress, fetch, write_json
+from common import RAW, cached, current_congress, fetch, refresh_congresses, write_json
 
 BULK = "https://www.govinfo.gov/bulkdata"
 FIRST = 113
@@ -87,7 +87,7 @@ def main() -> None:
     first = max(int(sys.argv[1]) if len(sys.argv) > 1 else FIRST, FIRST)
     last = int(sys.argv[2]) if len(sys.argv) > 2 else current_congress()
     for congress in range(first, last + 1):
-        refresh = congress == current_congress()
+        refresh = congress in refresh_congresses()
         files = [f for f in listing(f"PLAW/{congress}/public") if f["name"].endswith(".xml")]
         files.sort(key=lambda f: int(re.search(r"publ(\d+)", f["name"]).group(1)))
         out_dir = RAW / "congress_gov" / str(congress)
